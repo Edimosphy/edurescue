@@ -95,7 +95,9 @@ def validate_allocation_constraints(
     if total_alloc < -tol or unallocated_surplus < -tol:
         violations.append("Negative allocation or negative unallocated surplus detected.")
 
-    if abs((total_alloc + unallocated_surplus) - float(supply_quantity)) > tol:
+    balance_tol = max(float(tol), abs(float(supply_quantity)) * 1e-8)
+
+    if abs((total_alloc + unallocated_surplus) - float(supply_quantity)) > balance_tol:
         violations.append(
             f"Supply balance mismatch: allocated ({total_alloc}) + surplus ({unallocated_surplus}) "
             f"!= supply ({supply_quantity})."

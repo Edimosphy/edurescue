@@ -1,0 +1,14 @@
+indicator_id,status,features_total,features_with_latest_value,features_missing,features_with_zero_latest,latest_year_min,latest_year_max,distinct_latest_years,MUS_SYC_with_data_not_drawn,different_years_across_countries
+no_formal_education_share,supplied,54,44,10,0,2020,2020,1,1,False
+some_formal_education_share,supplied,54,44,10,0,2020,2020,1,1,False
+lays,supplied,54,44,10,0,2020,2020,1,2,False
+oos_children_male,supplied,54,43,11,0,1976,2019,19,2,True
+oos_children_female,supplied,54,43,11,0,1976,2019,19,2,True
+net_enrolment_primary_female,supplied,54,51,3,0,1980,2019,17,2,True
+net_enrolment_primary_male,supplied,54,51,3,0,1980,2019,17,2,True
+net_enrolment_secondary_female,supplied,54,48,6,0,1980,2019,20,2,True
+net_enrolment_secondary_male,supplied,54,48,6,0,1980,2019,20,2,True
+gross_enrolment_tertiary_female,supplied,54,52,2,0,1987,2021,16,2,True
+gross_enrolment_tertiary_male,supplied,54,52,2,0,1987,2021,16,2,True
+pre_primary_age_UNVERIFIED,unverified,54,45,9,0,2002,2025,11,2,True
+oos_children_total,derived,54,43,11,0,1976,2019,19,0,True

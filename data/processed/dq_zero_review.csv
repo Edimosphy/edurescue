@@ -1,0 +1,1408 @@
+iso3,country,year,indicator_id,value,source_file,status,derived,is_zero_value,review_flag
+BEN,Benin,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1965,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1970,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+BEN,Benin,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CIV,Ivory Coast,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+CMR,Cameroon,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1865,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1870,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1875,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1880,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1885,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1890,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+COD,Democratic Republic of the Congo,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+DZA,Algeria,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+EGY,Egypt,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GHA,Ghana,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1965,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1970,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1975,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1980,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+GMB,The Gambia,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+KEN,Kenya,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBR,Liberia,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LBY,Libya,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+LSO,Lesotho,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MAR,Morocco,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1865,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1870,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1875,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1880,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MLI,Mali,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MOZ,Mozambique,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1965,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+MWI,Malawi,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1965,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1970,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+NER,Niger,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SDN,Sudan,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1930,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1935,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1940,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SEN,Senegal,1945,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SLE,Sierra Leone,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1965,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1865,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1870,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1875,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1880,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1885,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1890,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1895,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1900,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+SWZ,Eswatini,1925,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TGO,Togo,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+TUN,Tunisia,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1865,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1870,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1875,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1880,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1885,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1890,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1895,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1900,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1905,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1910,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1915,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1920,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1925,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1930,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1935,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1940,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1945,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+UGA,Uganda,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZAF,South Africa,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1960,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1965,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1865,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1870,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1875,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1880,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1885,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1890,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1895,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1900,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1905,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1910,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZMB,Zambia,1920,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1820,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1825,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1830,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1835,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1840,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1845,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1850,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1855,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1860,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1865,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1870,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1875,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1880,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1885,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1890,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1895,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1900,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1905,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1910,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1915,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1920,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1925,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1930,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1935,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1940,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1945,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1950,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1955,gross_enrolment_tertiary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1820,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1825,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1830,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1835,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1840,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1845,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1850,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1855,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1860,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1865,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1870,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1875,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1880,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1885,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1890,net_enrolment_primary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1820,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1825,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1830,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1835,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1840,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1845,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1850,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1855,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1860,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1865,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1870,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1875,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1880,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1885,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1890,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1895,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1900,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1905,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1910,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year
+ZWE,Zimbabwe,1915,net_enrolment_secondary_female,0.0,gender_edu_gap.csv,supplied,False,True,zero_while_other_sex_nonzero_same_year

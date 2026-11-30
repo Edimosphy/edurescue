@@ -1,0 +1,22 @@
+map_id,kind,indicator,year,coloured,genuine_zero,missing,years_shown,file,png
+E01,exact year,lays,2020,44,0,10,2020,E01_lays_year2020.html,E01_lays_year2020.png
+E02,exact year,lays,2010,23,0,31,2010,E02_lays_year2010.html,E02_lays_year2010.png
+E03,exact year,no_formal_education_share,2015,44,0,10,2015,E03_no_formal_education_share_year2015.html,E03_no_formal_education_share_year2015.png
+E04,exact year,no_formal_education_share,2020,44,0,10,2020,E04_no_formal_education_share_year2020.html,E04_no_formal_education_share_year2020.png
+E05,exact year,net_enrolment_primary_female,2000,31,0,23,2000,E05_net_enrolment_primary_female_year2000.html,E05_net_enrolment_primary_female_year2000.png
+E06,exact year,net_enrolment_primary_female,1820,12,15,27,1820,E06_net_enrolment_primary_female_year1820.html,E06_net_enrolment_primary_female_year1820.png
+E07,exact year,gross_enrolment_tertiary_female,1900,2,25,27,1900,E07_gross_enrolment_tertiary_female_year1900.html,E07_gross_enrolment_tertiary_female_year1900.png
+E08,exact year,oos_children_total,2015,17,0,37,2015,E08_oos_children_total_year2015.html,E08_oos_children_total_year2015.png
+L01,latest per country,no_formal_education_share,varies,44,0,10,2020-2020 (1 years),L01_no_formal_education_share_latest.html,L01_no_formal_education_share_latest.png
+L02,latest per country,some_formal_education_share,varies,44,0,10,2020-2020 (1 years),L02_some_formal_education_share_latest.html,L02_some_formal_education_share_latest.png
+L03,latest per country,lays,varies,44,0,10,2020-2020 (1 years),L03_lays_latest.html,L03_lays_latest.png
+L04,latest per country,oos_children_male,varies,43,0,11,1976-2019 (19 years),L04_oos_children_male_latest.html,L04_oos_children_male_latest.png
+L05,latest per country,oos_children_female,varies,43,0,11,1976-2019 (19 years),L05_oos_children_female_latest.html,L05_oos_children_female_latest.png
+L06,latest per country,net_enrolment_primary_female,varies,51,0,3,1980-2019 (17 years),L06_net_enrolment_primary_female_latest.html,L06_net_enrolment_primary_female_latest.png
+L07,latest per country,net_enrolment_primary_male,varies,51,0,3,1980-2019 (17 years),L07_net_enrolment_primary_male_latest.html,L07_net_enrolment_primary_male_latest.png
+L08,latest per country,net_enrolment_secondary_female,varies,48,0,6,1980-2019 (20 years),L08_net_enrolment_secondary_female_latest.html,L08_net_enrolment_secondary_female_latest.png
+L09,latest per country,net_enrolment_secondary_male,varies,48,0,6,1980-2019 (20 years),L09_net_enrolment_secondary_male_latest.html,L09_net_enrolment_secondary_male_latest.png
+L10,latest per country,gross_enrolment_tertiary_female,varies,52,0,2,1987-2021 (16 years),L10_gross_enrolment_tertiary_female_latest.html,L10_gross_enrolment_tertiary_female_latest.png
+L11,latest per country,gross_enrolment_tertiary_male,varies,52,0,2,1987-2021 (16 years),L11_gross_enrolment_tertiary_male_latest.html,L11_gross_enrolment_tertiary_male_latest.png
+L12,latest per country,pre_primary_age_UNVERIFIED (UNVERIFIED),varies,45,0,9,2002-2025 (11 years),L12_pre_primary_age_UNVERIFIED_latest_UNVERIFIED.html,L12_pre_primary_age_UNVERIFIED_latest_UNVERIFIED.png
+L13,latest per country,oos_children_total,varies,43,0,11,1976-2019 (19 years),L13_oos_children_total_latest.html,L13_oos_children_total_latest.png

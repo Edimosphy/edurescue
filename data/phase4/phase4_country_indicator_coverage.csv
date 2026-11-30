@@ -1,0 +1,729 @@
+iso3,country,in_geojson,indicator_id,status,observations,first_year,last_year,latest_value,zero_values
+AGO,Angola,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+AGO,Angola,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+AGO,Angola,True,lays,observed,3,2017.0,2020.0,4.2349777,0
+AGO,Angola,True,oos_children_male,observed,3,2008.0,2010.0,931213.0,0
+AGO,Angola,True,oos_children_female,observed,3,2008.0,2010.0,1469212.0,0
+AGO,Angola,True,net_enrolment_primary_female,observed,5,1998.0,2011.0,67.27698,0
+AGO,Angola,True,net_enrolment_primary_male,observed,5,1998.0,2011.0,88.90347,0
+AGO,Angola,True,net_enrolment_secondary_female,observed,3,2008.0,2010.0,10.07569,0
+AGO,Angola,True,net_enrolment_secondary_male,observed,3,2008.0,2010.0,12.52422,0
+AGO,Angola,True,gross_enrolment_tertiary_female,observed,11,1990.0,2019.0,10.012447,0
+AGO,Angola,True,gross_enrolment_tertiary_male,observed,11,1990.0,2019.0,11.261231,0
+AGO,Angola,True,pre_primary_age_UNVERIFIED,observed,6,2008.0,2023.0,48.464355,0
+AGO,Angola,True,oos_children_total,observed,3,2008.0,2010.0,2400425.0,0
+BDI,Burundi,True,no_formal_education_share,observed,2,2015.0,2020.0,34.0,0
+BDI,Burundi,True,some_formal_education_share,observed,2,2015.0,2020.0,66.0,0
+BDI,Burundi,True,lays,observed,4,2010.0,2020.0,5.1646743,0
+BDI,Burundi,True,oos_children_male,observed,5,2009.0,2019.0,451964.0,0
+BDI,Burundi,True,oos_children_female,observed,5,2009.0,2019.0,385769.0,0
+BDI,Burundi,True,net_enrolment_primary_female,observed,18,1985.0,2018.0,94.09198,0
+BDI,Burundi,True,net_enrolment_primary_male,observed,18,1985.0,2018.0,91.52725,0
+BDI,Burundi,True,net_enrolment_secondary_female,observed,14,1985.0,2018.0,31.01462,0
+BDI,Burundi,True,net_enrolment_secondary_male,observed,14,1985.0,2018.0,24.03288,0
+BDI,Burundi,True,gross_enrolment_tertiary_female,observed,28,1985.0,2021.0,5.1876144,0
+BDI,Burundi,True,gross_enrolment_tertiary_male,observed,28,1985.0,2021.0,6.7198544,0
+BDI,Burundi,True,pre_primary_age_UNVERIFIED,observed,13,2009.0,2025.0,71.79744,0
+BDI,Burundi,True,oos_children_total,observed,5,2009.0,2019.0,837733.0,0
+BEN,Benin,True,no_formal_education_share,observed,2,2015.0,2020.0,41.0,0
+BEN,Benin,True,some_formal_education_share,observed,2,2015.0,2020.0,59.0,0
+BEN,Benin,True,lays,observed,4,2010.0,2020.0,5.6664166,0
+BEN,Benin,True,oos_children_male,observed,1,2013.0,2013.0,276931.0,0
+BEN,Benin,True,oos_children_female,observed,1,2013.0,2013.0,475346.0,0
+BEN,Benin,True,net_enrolment_primary_female,observed,46,1820.0,2008.0,83.58132,0
+BEN,Benin,True,net_enrolment_primary_male,observed,46,1820.0,2008.0,96.51784,0
+BEN,Benin,True,net_enrolment_secondary_female,observed,37,1820.0,2015.0,39.81058,8
+BEN,Benin,True,net_enrolment_secondary_male,observed,37,1820.0,2015.0,53.18202,0
+BEN,Benin,True,gross_enrolment_tertiary_female,observed,62,1820.0,2020.0,7.50968,31
+BEN,Benin,True,gross_enrolment_tertiary_male,observed,62,1820.0,2020.0,14.59722,0
+BEN,Benin,True,pre_primary_age_UNVERIFIED,observed,7,2003.0,2018.0,23.47216,0
+BEN,Benin,True,oos_children_total,observed,1,2013.0,2013.0,752277.0,0
+BFA,Burkina Faso,True,no_formal_education_share,observed,2,2015.0,2020.0,64.0,0
+BFA,Burkina Faso,True,some_formal_education_share,observed,2,2015.0,2020.0,36.0,0
+BFA,Burkina Faso,True,lays,observed,4,2010.0,2020.0,4.5330615,0
+BFA,Burkina Faso,True,oos_children_male,observed,18,1999.0,2019.0,1291645.0,0
+BFA,Burkina Faso,True,oos_children_female,observed,18,1999.0,2019.0,1213740.0,0
+BFA,Burkina Faso,True,net_enrolment_primary_female,observed,31,1985.0,2018.0,77.69237,0
+BFA,Burkina Faso,True,net_enrolment_primary_male,observed,31,1985.0,2018.0,79.56541,0
+BFA,Burkina Faso,True,net_enrolment_secondary_female,observed,22,1986.0,2018.0,31.69258,0
+BFA,Burkina Faso,True,net_enrolment_secondary_male,observed,22,1986.0,2018.0,30.33627,0
+BFA,Burkina Faso,True,gross_enrolment_tertiary_female,observed,33,1985.0,2021.0,7.10178,0
+BFA,Burkina Faso,True,gross_enrolment_tertiary_male,observed,33,1985.0,2021.0,11.90295,0
+BFA,Burkina Faso,True,pre_primary_age_UNVERIFIED,observed,15,2001.0,2024.0,83.967926,0
+BFA,Burkina Faso,True,oos_children_total,observed,18,1999.0,2019.0,2505385.0,0
+BWA,Botswana,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+BWA,Botswana,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+BWA,Botswana,True,lays,observed,4,2010.0,2020.0,5.0830455,0
+BWA,Botswana,True,oos_children_male,observed,17,1971.0,2003.0,29328.0,0
+BWA,Botswana,True,oos_children_female,observed,17,1971.0,2003.0,22310.0,0
+BWA,Botswana,True,net_enrolment_primary_female,observed,27,1985.0,2014.0,88.10205,0
+BWA,Botswana,True,net_enrolment_primary_male,observed,27,1985.0,2014.0,87.22083,0
+BWA,Botswana,True,net_enrolment_secondary_female,observed,14,1985.0,2003.0,63.7512,0
+BWA,Botswana,True,net_enrolment_secondary_male,observed,14,1985.0,2003.0,55.83538,0
+BWA,Botswana,True,gross_enrolment_tertiary_female,observed,24,1985.0,2021.0,30.34745,0
+BWA,Botswana,True,gross_enrolment_tertiary_male,observed,24,1985.0,2021.0,19.23387,0
+BWA,Botswana,True,pre_primary_age_UNVERIFIED,observed,9,2005.0,2022.0,44.105255,0
+BWA,Botswana,True,oos_children_total,observed,17,1971.0,2003.0,51638.0,0
+CAF,Central African Republic,True,no_formal_education_share,observed,2,2015.0,2020.0,21.0,0
+CAF,Central African Republic,True,some_formal_education_share,observed,2,2015.0,2020.0,79.0,0
+CAF,Central African Republic,True,lays,observed,1,2020.0,2020.0,2.6961548,0
+CAF,Central African Republic,True,oos_children_male,observed,3,2009.0,2012.0,311008.0,0
+CAF,Central African Republic,True,oos_children_female,observed,3,2009.0,2012.0,427369.0,0
+CAF,Central African Republic,True,net_enrolment_primary_female,observed,14,1986.0,2012.0,58.95938,0
+CAF,Central African Republic,True,net_enrolment_primary_male,observed,14,1986.0,2012.0,73.58041,0
+CAF,Central African Republic,True,net_enrolment_secondary_female,observed,4,2009.0,2017.0,9.70857,0
+CAF,Central African Republic,True,net_enrolment_secondary_male,observed,4,2009.0,2017.0,15.72045,0
+CAF,Central African Republic,True,gross_enrolment_tertiary_female,observed,12,1986.0,2012.0,1.60102,0
+CAF,Central African Republic,True,gross_enrolment_tertiary_male,observed,12,1986.0,2012.0,4.36418,0
+CAF,Central African Republic,True,pre_primary_age_UNVERIFIED,observed,3,2008.0,2011.0,94.16714,0
+CAF,Central African Republic,True,oos_children_total,observed,3,2009.0,2012.0,738377.0,0
+CIV,Ivory Coast,True,no_formal_education_share,observed,2,2015.0,2020.0,35.0,0
+CIV,Ivory Coast,True,some_formal_education_share,observed,2,2015.0,2020.0,65.0,0
+CIV,Ivory Coast,True,lays,observed,4,2010.0,2020.0,4.811591,0
+CIV,Ivory Coast,True,oos_children_male,observed,5,2014.0,2019.0,957509.0,0
+CIV,Ivory Coast,True,oos_children_female,observed,5,2014.0,2019.0,1284320.0,0
+CIV,Ivory Coast,True,net_enrolment_primary_female,observed,47,1820.0,2018.0,86.60521,0
+CIV,Ivory Coast,True,net_enrolment_primary_male,observed,47,1820.0,2018.0,94.02388,0
+CIV,Ivory Coast,True,net_enrolment_secondary_female,observed,37,1820.0,2018.0,35.05883,22
+CIV,Ivory Coast,True,net_enrolment_secondary_male,observed,37,1820.0,2018.0,45.34263,0
+CIV,Ivory Coast,True,gross_enrolment_tertiary_female,observed,50,1820.0,2020.0,8.71262,28
+CIV,Ivory Coast,True,gross_enrolment_tertiary_male,observed,50,1820.0,2020.0,11.12261,0
+CIV,Ivory Coast,True,pre_primary_age_UNVERIFIED,observed,16,2000.0,2024.0,79.380974,0
+CIV,Ivory Coast,True,oos_children_total,observed,5,2014.0,2019.0,2241829.0,0
+CMR,Cameroon,True,no_formal_education_share,observed,2,2015.0,2020.0,12.0,0
+CMR,Cameroon,True,some_formal_education_share,observed,2,2015.0,2020.0,88.0,0
+CMR,Cameroon,True,lays,observed,4,2010.0,2020.0,5.2868743,0
+CMR,Cameroon,True,oos_children_male,observed,5,1971.0,2015.0,695517.0,0
+CMR,Cameroon,True,oos_children_female,observed,5,1971.0,2015.0,1001515.0,0
+CMR,Cameroon,True,net_enrolment_primary_female,observed,39,1820.0,2017.0,88.71914,0
+CMR,Cameroon,True,net_enrolment_primary_male,observed,39,1820.0,2017.0,96.96492,0
+CMR,Cameroon,True,net_enrolment_secondary_female,observed,38,1820.0,2016.0,43.0281,25
+CMR,Cameroon,True,net_enrolment_secondary_male,observed,38,1820.0,2016.0,48.92577,0
+CMR,Cameroon,True,gross_enrolment_tertiary_female,observed,50,1820.0,2018.0,13.40384,29
+CMR,Cameroon,True,gross_enrolment_tertiary_male,observed,50,1820.0,2018.0,15.12481,0
+CMR,Cameroon,True,pre_primary_age_UNVERIFIED,observed,13,2008.0,2024.0,58.972008,0
+CMR,Cameroon,True,oos_children_total,observed,5,1971.0,2015.0,1697032.0,0
+COD,Democratic Republic of the Congo,True,no_formal_education_share,observed,2,2015.0,2020.0,10.0,0
+COD,Democratic Republic of the Congo,True,some_formal_education_share,observed,2,2015.0,2020.0,90.0,0
+COD,Democratic Republic of the Congo,True,lays,observed,3,2017.0,2020.0,4.5322757,0
+COD,Democratic Republic of the Congo,True,oos_children_male,observed,3,1992.0,1994.0,2446191.0,0
+COD,Democratic Republic of the Congo,True,oos_children_female,observed,3,1992.0,1994.0,3436165.0,0
+COD,Democratic Republic of the Congo,True,net_enrolment_primary_female,observed,40,1820.0,1999.0,35.88598,15
+COD,Democratic Republic of the Congo,True,net_enrolment_primary_male,observed,40,1820.0,1999.0,37.71416,0
+COD,Democratic Republic of the Congo,True,net_enrolment_secondary_female,observed,36,1820.0,1994.0,12.35144,26
+COD,Democratic Republic of the Congo,True,net_enrolment_secondary_male,observed,36,1820.0,1994.0,24.23003,0
+COD,Democratic Republic of the Congo,True,gross_enrolment_tertiary_female,observed,41,1820.0,2020.0,5.23194,29
+COD,Democratic Republic of the Congo,True,gross_enrolment_tertiary_male,observed,41,1820.0,2020.0,8.76297,0
+COD,Democratic Republic of the Congo,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+COD,Democratic Republic of the Congo,True,oos_children_total,observed,3,1992.0,1994.0,5882356.0,0
+COG,Republic of the Congo,True,no_formal_education_share,observed,2,2015.0,2020.0,4.0,0
+COG,Republic of the Congo,True,some_formal_education_share,observed,2,2015.0,2020.0,96.0,0
+COG,Republic of the Congo,True,lays,observed,4,2010.0,2020.0,5.2851167,0
+COG,Republic of the Congo,True,oos_children_male,observed,2,1974.0,1976.0,25821.0,0
+COG,Republic of the Congo,True,oos_children_female,observed,2,1974.0,1976.0,69259.0,0
+COG,Republic of the Congo,True,net_enrolment_primary_female,observed,4,2005.0,2012.0,91.64617,0
+COG,Republic of the Congo,True,net_enrolment_primary_male,observed,4,2005.0,2012.0,84.16448,0
+COG,Republic of the Congo,True,net_enrolment_secondary_female,MISSING: country in source file but every value blank,0,,,,0
+COG,Republic of the Congo,True,net_enrolment_secondary_male,MISSING: country in source file but every value blank,0,,,,0
+COG,Republic of the Congo,True,gross_enrolment_tertiary_female,observed,18,1985.0,2017.0,10.1462,0
+COG,Republic of the Congo,True,gross_enrolment_tertiary_male,observed,18,1985.0,2017.0,15.17202,0
+COG,Republic of the Congo,True,pre_primary_age_UNVERIFIED,observed,6,2005.0,2023.0,95.96867,0
+COG,Republic of the Congo,True,oos_children_total,observed,2,1974.0,1976.0,95080.0,0
+COM,Comoros,True,no_formal_education_share,observed,2,2015.0,2020.0,19.0,0
+COM,Comoros,True,some_formal_education_share,observed,2,2015.0,2020.0,81.0,0
+COM,Comoros,True,lays,observed,3,2017.0,2020.0,5.12939,0
+COM,Comoros,True,oos_children_male,observed,4,2013.0,2018.0,32280.0,0
+COM,Comoros,True,oos_children_female,observed,4,2013.0,2018.0,29705.0,0
+COM,Comoros,True,net_enrolment_primary_female,observed,9,1987.0,2018.0,80.68777,0
+COM,Comoros,True,net_enrolment_primary_male,observed,9,1987.0,2018.0,80.81761,0
+COM,Comoros,True,net_enrolment_secondary_female,observed,4,2013.0,2018.0,51.66721,0
+COM,Comoros,True,net_enrolment_secondary_male,observed,4,2013.0,2018.0,49.09022,0
+COM,Comoros,True,gross_enrolment_tertiary_female,observed,11,1990.0,2014.0,8.04879,0
+COM,Comoros,True,gross_enrolment_tertiary_male,observed,11,1990.0,2014.0,9.91274,0
+COM,Comoros,True,pre_primary_age_UNVERIFIED,observed,8,1999.0,2024.0,59.31466,0
+COM,Comoros,True,oos_children_total,observed,4,2013.0,2018.0,61985.0,0
+CPV,Cape Verde,True,no_formal_education_share,observed,2,2015.0,2020.0,9.0,0
+CPV,Cape Verde,True,some_formal_education_share,observed,2,2015.0,2020.0,91.0,0
+CPV,Cape Verde,True,lays,MISSING: country absent from source file,0,,,,0
+CPV,Cape Verde,True,oos_children_male,observed,14,2002.0,2018.0,8281.0,0
+CPV,Cape Verde,True,oos_children_female,observed,14,2002.0,2018.0,7782.0,0
+CPV,Cape Verde,True,net_enrolment_primary_female,observed,21,1985.0,2018.0,92.55145,0
+CPV,Cape Verde,True,net_enrolment_primary_male,observed,21,1985.0,2018.0,94.27525,0
+CPV,Cape Verde,True,net_enrolment_secondary_female,observed,16,1987.0,2018.0,74.47218,0
+CPV,Cape Verde,True,net_enrolment_secondary_male,observed,16,1987.0,2018.0,66.42105,0
+CPV,Cape Verde,True,gross_enrolment_tertiary_female,observed,19,2000.0,2018.0,28.34652,0
+CPV,Cape Verde,True,gross_enrolment_tertiary_male,observed,19,2000.0,2018.0,19.04477,0
+CPV,Cape Verde,True,pre_primary_age_UNVERIFIED,observed,21,2001.0,2022.0,15.55668,0
+CPV,Cape Verde,True,oos_children_total,observed,14,2002.0,2018.0,16063.0,0
+DJI,Djibouti,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+DJI,Djibouti,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+DJI,Djibouti,True,lays,MISSING: country absent from source file,0,,,,0
+DJI,Djibouti,True,oos_children_male,observed,6,2001.0,2015.0,58868.0,0
+DJI,Djibouti,True,oos_children_female,observed,6,2001.0,2015.0,47111.0,0
+DJI,Djibouti,True,net_enrolment_primary_female,observed,30,1985.0,2019.0,66.478,0
+DJI,Djibouti,True,net_enrolment_primary_male,observed,30,1985.0,2019.0,66.48243,0
+DJI,Djibouti,True,net_enrolment_secondary_female,observed,11,1985.0,2015.0,37.27547,0
+DJI,Djibouti,True,net_enrolment_secondary_male,observed,11,1985.0,2015.0,38.26583,0
+DJI,Djibouti,True,gross_enrolment_tertiary_female,observed,20,1986.0,2011.0,4.56802,2
+DJI,Djibouti,True,gross_enrolment_tertiary_male,observed,20,1986.0,2011.0,6.02587,2
+DJI,Djibouti,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+DJI,Djibouti,True,oos_children_total,observed,6,2001.0,2015.0,105979.0,0
+DZA,Algeria,True,no_formal_education_share,observed,2,2015.0,2020.0,13.0,0
+DZA,Algeria,True,some_formal_education_share,observed,2,2015.0,2020.0,87.0,0
+DZA,Algeria,True,lays,observed,4,2010.0,2020.0,7.0915527,0
+DZA,Algeria,True,oos_children_male,observed,1,1984.0,1984.0,957435.0,0
+DZA,Algeria,True,oos_children_female,observed,1,1984.0,1984.0,1537060.0,0
+DZA,Algeria,True,net_enrolment_primary_female,observed,56,1820.0,2008.0,95.52681,0
+DZA,Algeria,True,net_enrolment_primary_male,observed,56,1820.0,2008.0,97.16469,0
+DZA,Algeria,True,net_enrolment_secondary_female,observed,36,1820.0,1997.0,51.31181,6
+DZA,Algeria,True,net_enrolment_secondary_male,observed,36,1820.0,1997.0,54.49118,0
+DZA,Algeria,True,gross_enrolment_tertiary_female,observed,50,1820.0,2021.0,67.41158,15
+DZA,Algeria,True,gross_enrolment_tertiary_male,observed,50,1820.0,2021.0,40.64025,0
+DZA,Algeria,True,pre_primary_age_UNVERIFIED,observed,14,1999.0,2025.0,24.06079,0
+DZA,Algeria,True,oos_children_total,observed,1,1984.0,1984.0,2494495.0,0
+EGY,Egypt,True,no_formal_education_share,observed,2,2015.0,2020.0,23.0,0
+EGY,Egypt,True,some_formal_education_share,observed,2,2015.0,2020.0,77.0,0
+EGY,Egypt,True,lays,observed,4,2010.0,2020.0,6.5293627,0
+EGY,Egypt,True,oos_children_male,observed,5,2014.0,2019.0,780760.0,0
+EGY,Egypt,True,oos_children_female,observed,5,2014.0,2019.0,646941.0,0
+EGY,Egypt,True,net_enrolment_primary_female,observed,42,1820.0,2012.0,98.77074,0
+EGY,Egypt,True,net_enrolment_primary_male,observed,42,1820.0,2012.0,98.31666,0
+EGY,Egypt,True,net_enrolment_secondary_female,observed,38,1820.0,2018.0,83.12511,7
+EGY,Egypt,True,net_enrolment_secondary_male,observed,38,1820.0,2018.0,82.44713,0
+EGY,Egypt,True,gross_enrolment_tertiary_female,observed,58,1820.0,2018.0,39.81048,14
+EGY,Egypt,True,gross_enrolment_tertiary_male,observed,58,1820.0,2018.0,38.04088,0
+EGY,Egypt,True,pre_primary_age_UNVERIFIED,observed,20,1999.0,2024.0,62.151928,0
+EGY,Egypt,True,oos_children_total,observed,5,2014.0,2019.0,1427701.0,0
+ERI,Eritrea,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+ERI,Eritrea,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+ERI,Eritrea,True,lays,MISSING: country absent from source file,0,,,,0
+ERI,Eritrea,True,oos_children_male,observed,22,1994.0,2018.0,224986.0,0
+ERI,Eritrea,True,oos_children_female,observed,22,1994.0,2018.0,249653.0,0
+ERI,Eritrea,True,net_enrolment_primary_female,observed,24,1992.0,2018.0,48.97839,0
+ERI,Eritrea,True,net_enrolment_primary_male,observed,24,1992.0,2018.0,53.82856,0
+ERI,Eritrea,True,net_enrolment_secondary_female,observed,22,1994.0,2018.0,40.25675,0
+ERI,Eritrea,True,net_enrolment_secondary_male,observed,22,1994.0,2018.0,42.8463,0
+ERI,Eritrea,True,gross_enrolment_tertiary_female,observed,13,1995.0,2016.0,2.78561,0
+ERI,Eritrea,True,gross_enrolment_tertiary_male,observed,13,1995.0,2016.0,3.92878,0
+ERI,Eritrea,True,pre_primary_age_UNVERIFIED,observed,20,1999.0,2022.0,62.21358,0
+ERI,Eritrea,True,oos_children_total,observed,22,1994.0,2018.0,474639.0,0
+ESH,Western Sahara,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,lays,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,net_enrolment_primary_female,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,net_enrolment_primary_male,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,net_enrolment_secondary_female,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,net_enrolment_secondary_male,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,gross_enrolment_tertiary_female,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,gross_enrolment_tertiary_male,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+ESH,Western Sahara,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+ETH,Ethiopia,True,no_formal_education_share,observed,2,2015.0,2020.0,38.0,0
+ETH,Ethiopia,True,some_formal_education_share,observed,2,2015.0,2020.0,62.0,0
+ETH,Ethiopia,True,lays,observed,3,2017.0,2020.0,4.3491125,0
+ETH,Ethiopia,True,oos_children_male,observed,6,1999.0,2015.0,4822492.0,0
+ETH,Ethiopia,True,oos_children_female,observed,6,1999.0,2015.0,5478146.0,0
+ETH,Ethiopia,True,net_enrolment_primary_female,observed,23,1987.0,2015.0,81.45238,0
+ETH,Ethiopia,True,net_enrolment_primary_male,observed,23,1987.0,2015.0,87.73222,0
+ETH,Ethiopia,True,net_enrolment_secondary_female,observed,6,1999.0,2015.0,30.3126,0
+ETH,Ethiopia,True,net_enrolment_secondary_male,observed,6,1999.0,2015.0,31.30377,0
+ETH,Ethiopia,True,gross_enrolment_tertiary_female,observed,29,1986.0,2018.0,7.76219,0
+ETH,Ethiopia,True,gross_enrolment_tertiary_male,observed,29,1986.0,2018.0,13.03159,0
+ETH,Ethiopia,True,pre_primary_age_UNVERIFIED,observed,8,2010.0,2024.0,37.410145,0
+ETH,Ethiopia,True,oos_children_total,observed,6,1999.0,2015.0,10300638.0,0
+GAB,Gabon,True,no_formal_education_share,observed,2,2015.0,2020.0,5.0,0
+GAB,Gabon,True,some_formal_education_share,observed,2,2015.0,2020.0,95.0,0
+GAB,Gabon,True,lays,observed,3,2017.0,2020.0,6.024927,0
+GAB,Gabon,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+GAB,Gabon,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+GAB,Gabon,True,net_enrolment_primary_female,observed,1,1997.0,1997.0,90.83163,0
+GAB,Gabon,True,net_enrolment_primary_male,observed,1,1997.0,1997.0,90.98443,0
+GAB,Gabon,True,net_enrolment_secondary_female,MISSING: country in source file but every value blank,0,,,,0
+GAB,Gabon,True,net_enrolment_secondary_male,MISSING: country in source file but every value blank,0,,,,0
+GAB,Gabon,True,gross_enrolment_tertiary_female,observed,8,1987.0,2019.0,23.36967,0
+GAB,Gabon,True,gross_enrolment_tertiary_male,observed,8,1987.0,2019.0,18.79263,0
+GAB,Gabon,True,pre_primary_age_UNVERIFIED,observed,1,2019.0,2019.0,46.46916,0
+GAB,Gabon,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+GHA,Ghana,True,no_formal_education_share,observed,2,2015.0,2020.0,29.0,0
+GHA,Ghana,True,some_formal_education_share,observed,2,2015.0,2020.0,71.0,0
+GHA,Ghana,True,lays,observed,3,2017.0,2020.0,5.9587283,0
+GHA,Ghana,True,oos_children_male,observed,13,1999.0,2019.0,418221.0,0
+GHA,Ghana,True,oos_children_female,observed,13,1999.0,2019.0,342031.0,0
+GHA,Ghana,True,net_enrolment_primary_female,observed,51,1820.0,2019.0,86.60582,0
+GHA,Ghana,True,net_enrolment_primary_male,observed,51,1820.0,2019.0,85.72872,0
+GHA,Ghana,True,net_enrolment_secondary_female,observed,50,1820.0,2019.0,57.88249,18
+GHA,Ghana,True,net_enrolment_secondary_male,observed,50,1820.0,2019.0,56.6328,0
+GHA,Ghana,True,gross_enrolment_tertiary_female,observed,52,1820.0,2020.0,17.71556,27
+GHA,Ghana,True,gross_enrolment_tertiary_male,observed,52,1820.0,2020.0,19.61675,0
+GHA,Ghana,True,pre_primary_age_UNVERIFIED,observed,15,2007.0,2024.0,0.96394,0
+GHA,Ghana,True,oos_children_total,observed,13,1999.0,2019.0,760252.0,0
+GIN,Guinea,True,no_formal_education_share,observed,2,2015.0,2020.0,58.0,0
+GIN,Guinea,True,some_formal_education_share,observed,2,2015.0,2020.0,42.0,0
+GIN,Guinea,True,lays,observed,3,2017.0,2020.0,4.56822,0
+GIN,Guinea,True,oos_children_male,observed,8,1999.0,2014.0,589276.0,0
+GIN,Guinea,True,oos_children_female,observed,8,1999.0,2014.0,842734.0,0
+GIN,Guinea,True,net_enrolment_primary_female,observed,25,1985.0,2016.0,68.77121,0
+GIN,Guinea,True,net_enrolment_primary_male,observed,25,1985.0,2016.0,83.15577,0
+GIN,Guinea,True,net_enrolment_secondary_female,observed,12,1986.0,2014.0,25.56081,0
+GIN,Guinea,True,net_enrolment_secondary_male,observed,12,1986.0,2014.0,38.73981,0
+GIN,Guinea,True,gross_enrolment_tertiary_female,observed,31,1985.0,2021.0,4.2093744,0
+GIN,Guinea,True,gross_enrolment_tertiary_male,observed,31,1985.0,2021.0,9.180296,0
+GIN,Guinea,True,pre_primary_age_UNVERIFIED,observed,12,2004.0,2020.0,53.13165,0
+GIN,Guinea,True,oos_children_total,observed,8,1999.0,2014.0,1432010.0,0
+GMB,The Gambia,True,no_formal_education_share,observed,2,2015.0,2020.0,31.0,0
+GMB,The Gambia,True,some_formal_education_share,observed,2,2015.0,2020.0,69.0,0
+GMB,The Gambia,True,lays,observed,4,2010.0,2020.0,5.3754196,0
+GMB,The Gambia,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+GMB,The Gambia,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+GMB,The Gambia,True,net_enrolment_primary_female,observed,58,1820.0,2018.0,80.63495,5
+GMB,The Gambia,True,net_enrolment_primary_male,observed,58,1820.0,2018.0,73.06389,0
+GMB,The Gambia,True,net_enrolment_secondary_female,observed,35,1820.0,1986.0,8.91362,26
+GMB,The Gambia,True,net_enrolment_secondary_male,observed,35,1820.0,1986.0,20.36067,0
+GMB,The Gambia,True,gross_enrolment_tertiary_female,observed,39,1820.0,2012.0,2.24482,33
+GMB,The Gambia,True,gross_enrolment_tertiary_male,observed,39,1820.0,2012.0,3.20948,0
+GMB,The Gambia,True,pre_primary_age_UNVERIFIED,observed,15,2007.0,2025.0,37.309265,0
+GMB,The Gambia,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+GNB,Guinea-Bissau,True,no_formal_education_share,observed,2,2015.0,2020.0,41.0,0
+GNB,Guinea-Bissau,True,some_formal_education_share,observed,2,2015.0,2020.0,59.0,0
+GNB,Guinea-Bissau,True,lays,MISSING: country absent from source file,0,,,,0
+GNB,Guinea-Bissau,True,oos_children_male,observed,1,2000.0,2000.0,74083.0,0
+GNB,Guinea-Bissau,True,oos_children_female,observed,1,2000.0,2000.0,109064.0,0
+GNB,Guinea-Bissau,True,net_enrolment_primary_female,observed,5,1985.0,2010.0,69.51317,0
+GNB,Guinea-Bissau,True,net_enrolment_primary_male,observed,5,1985.0,2010.0,73.00194,0
+GNB,Guinea-Bissau,True,net_enrolment_secondary_female,observed,1,2000.0,2000.0,6.12355,0
+GNB,Guinea-Bissau,True,net_enrolment_secondary_male,observed,1,2000.0,2000.0,11.04925,0
+GNB,Guinea-Bissau,True,gross_enrolment_tertiary_female,observed,1,1989.0,1989.0,0.06071,0
+GNB,Guinea-Bissau,True,gross_enrolment_tertiary_male,observed,1,1989.0,1989.0,0.97378,0
+GNB,Guinea-Bissau,True,pre_primary_age_UNVERIFIED,observed,2,2000.0,2010.0,72.61562,0
+GNB,Guinea-Bissau,True,oos_children_total,observed,1,2000.0,2000.0,183147.0,0
+GNQ,Equatorial Guinea,True,no_formal_education_share,observed,2,2015.0,2020.0,6.0,0
+GNQ,Equatorial Guinea,True,some_formal_education_share,observed,2,2015.0,2020.0,94.0,0
+GNQ,Equatorial Guinea,True,lays,MISSING: country absent from source file,0,,,,0
+GNQ,Equatorial Guinea,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+GNQ,Equatorial Guinea,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+GNQ,Equatorial Guinea,True,net_enrolment_primary_female,observed,11,1994.0,2015.0,44.00494,0
+GNQ,Equatorial Guinea,True,net_enrolment_primary_male,observed,11,1994.0,2015.0,42.97704,0
+GNQ,Equatorial Guinea,True,net_enrolment_secondary_female,observed,2,1999.0,2005.0,17.87846,0
+GNQ,Equatorial Guinea,True,net_enrolment_secondary_male,observed,2,1999.0,2005.0,22.77325,0
+GNQ,Equatorial Guinea,True,gross_enrolment_tertiary_female,observed,2,1991.0,2000.0,1.22457,0
+GNQ,Equatorial Guinea,True,gross_enrolment_tertiary_male,observed,2,1991.0,2000.0,2.3851,0
+GNQ,Equatorial Guinea,True,pre_primary_age_UNVERIFIED,observed,5,2000.0,2015.0,66.44269,0
+GNQ,Equatorial Guinea,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+KEN,Kenya,True,no_formal_education_share,observed,2,2015.0,2020.0,6.0,0
+KEN,Kenya,True,some_formal_education_share,observed,2,2015.0,2020.0,94.0,0
+KEN,Kenya,True,lays,observed,3,2017.0,2020.0,8.469239,0
+KEN,Kenya,True,oos_children_male,observed,9,2000.0,2009.0,837895.0,0
+KEN,Kenya,True,oos_children_female,observed,9,2000.0,2009.0,1086070.0,0
+KEN,Kenya,True,net_enrolment_primary_female,observed,45,1820.0,2012.0,81.68963,0
+KEN,Kenya,True,net_enrolment_primary_male,observed,45,1820.0,2012.0,78.2704,0
+KEN,Kenya,True,net_enrolment_secondary_female,observed,42,1820.0,2009.0,45.79807,23
+KEN,Kenya,True,net_enrolment_secondary_male,observed,42,1820.0,2009.0,49.04343,0
+KEN,Kenya,True,gross_enrolment_tertiary_female,observed,44,1820.0,2017.0,9.73054,28
+KEN,Kenya,True,gross_enrolment_tertiary_male,observed,44,1820.0,2017.0,13.20053,0
+KEN,Kenya,True,pre_primary_age_UNVERIFIED,observed,10,2001.0,2023.0,7.8786035,0
+KEN,Kenya,True,oos_children_total,observed,9,2000.0,2009.0,1923965.0,0
+LBR,Liberia,True,no_formal_education_share,observed,2,2015.0,2020.0,65.0,0
+LBR,Liberia,True,some_formal_education_share,observed,2,2015.0,2020.0,35.0,0
+LBR,Liberia,True,lays,observed,3,2017.0,2020.0,2.2065024,0
+LBR,Liberia,True,oos_children_male,observed,1,2014.0,2014.0,75390.0,0
+LBR,Liberia,True,oos_children_female,observed,1,2014.0,2014.0,106675.0,0
+LBR,Liberia,True,net_enrolment_primary_female,observed,38,1820.0,2017.0,44.40058,0
+LBR,Liberia,True,net_enrolment_primary_male,observed,38,1820.0,2017.0,44.11589,0
+LBR,Liberia,True,net_enrolment_secondary_female,observed,35,1820.0,2015.0,14.61057,25
+LBR,Liberia,True,net_enrolment_secondary_male,observed,35,1820.0,2015.0,16.74498,0
+LBR,Liberia,True,gross_enrolment_tertiary_female,observed,38,1820.0,2012.0,9.15192,28
+LBR,Liberia,True,gross_enrolment_tertiary_male,observed,38,1820.0,2012.0,14.65242,0
+LBR,Liberia,True,pre_primary_age_UNVERIFIED,observed,9,2000.0,2022.0,34.80123,0
+LBR,Liberia,True,oos_children_total,observed,1,2014.0,2014.0,182065.0,0
+LBY,Libya,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+LBY,Libya,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+LBY,Libya,True,lays,MISSING: country absent from source file,0,,,,0
+LBY,Libya,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+LBY,Libya,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+LBY,Libya,True,net_enrolment_primary_female,observed,33,1820.0,1980.0,80.66,5
+LBY,Libya,True,net_enrolment_primary_male,observed,33,1820.0,1980.0,99.99,0
+LBY,Libya,True,net_enrolment_secondary_female,observed,33,1820.0,1980.0,27.47,26
+LBY,Libya,True,net_enrolment_secondary_male,observed,33,1820.0,1980.0,85.92,0
+LBY,Libya,True,gross_enrolment_tertiary_female,observed,39,1820.0,2003.0,63.63853,27
+LBY,Libya,True,gross_enrolment_tertiary_male,observed,39,1820.0,2003.0,57.49722,0
+LBY,Libya,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+LBY,Libya,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+LSO,Lesotho,True,no_formal_education_share,observed,2,2015.0,2020.0,6.0,0
+LSO,Lesotho,True,some_formal_education_share,observed,2,2015.0,2020.0,94.0,0
+LSO,Lesotho,True,lays,observed,4,2010.0,2020.0,6.314051,0
+LSO,Lesotho,True,oos_children_male,observed,35,1973.0,2016.0,40321.0,0
+LSO,Lesotho,True,oos_children_female,observed,36,1972.0,2016.0,28565.0,0
+LSO,Lesotho,True,net_enrolment_primary_female,observed,65,1820.0,2017.0,93.38934,3
+LSO,Lesotho,True,net_enrolment_primary_male,observed,65,1820.0,2017.0,93.23133,0
+LSO,Lesotho,True,net_enrolment_secondary_female,observed,59,1820.0,2016.0,50.02598,26
+LSO,Lesotho,True,net_enrolment_secondary_male,observed,59,1820.0,2016.0,32.73142,0
+LSO,Lesotho,True,gross_enrolment_tertiary_female,observed,59,1820.0,2018.0,12.39755,26
+LSO,Lesotho,True,gross_enrolment_tertiary_male,observed,59,1820.0,2018.0,8.01804,0
+LSO,Lesotho,True,pre_primary_age_UNVERIFIED,observed,9,2005.0,2020.0,69.485344,0
+LSO,Lesotho,True,oos_children_total,observed,35,1973.0,2016.0,68886.0,0
+MAR,Morocco,True,no_formal_education_share,observed,2,2015.0,2020.0,34.0,0
+MAR,Morocco,True,some_formal_education_share,observed,2,2015.0,2020.0,66.0,0
+MAR,Morocco,True,lays,observed,4,2010.0,2020.0,6.3176813,0
+MAR,Morocco,True,oos_children_male,observed,10,2005.0,2019.0,319949.0,0
+MAR,Morocco,True,oos_children_female,observed,10,2005.0,2019.0,362544.0,0
+MAR,Morocco,True,net_enrolment_primary_female,observed,65,1820.0,2017.0,96.96158,0
+MAR,Morocco,True,net_enrolment_primary_male,observed,65,1820.0,2017.0,96.83048,0
+MAR,Morocco,True,net_enrolment_secondary_female,observed,42,1820.0,2018.0,64.49911,19
+MAR,Morocco,True,net_enrolment_secondary_male,observed,42,1820.0,2018.0,64.48602,0
+MAR,Morocco,True,gross_enrolment_tertiary_female,observed,68,1820.0,2021.0,45.81198,27
+MAR,Morocco,True,gross_enrolment_tertiary_male,observed,68,1820.0,2021.0,41.17854,0
+MAR,Morocco,True,pre_primary_age_UNVERIFIED,observed,24,1999.0,2024.0,12.4578285,0
+MAR,Morocco,True,oos_children_total,observed,10,2005.0,2019.0,682493.0,0
+MDG,Madagascar,True,no_formal_education_share,observed,2,2015.0,2020.0,19.0,0
+MDG,Madagascar,True,some_formal_education_share,observed,2,2015.0,2020.0,81.0,0
+MDG,Madagascar,True,lays,observed,4,2010.0,2020.0,4.713441,0
+MDG,Madagascar,True,oos_children_male,observed,4,2001.0,2019.0,1039626.0,0
+MDG,Madagascar,True,oos_children_female,observed,4,2001.0,2019.0,937437.0,0
+MDG,Madagascar,True,net_enrolment_primary_female,observed,9,1989.0,2003.0,77.78632,0
+MDG,Madagascar,True,net_enrolment_primary_male,observed,9,1989.0,2003.0,77.65787,0
+MDG,Madagascar,True,net_enrolment_secondary_female,observed,11,2005.0,2018.0,31.03119,0
+MDG,Madagascar,True,net_enrolment_secondary_male,observed,11,2005.0,2018.0,28.66958,0
+MDG,Madagascar,True,gross_enrolment_tertiary_female,observed,31,1986.0,2020.0,5.43273,0
+MDG,Madagascar,True,gross_enrolment_tertiary_male,observed,31,1986.0,2020.0,5.62195,0
+MDG,Madagascar,True,pre_primary_age_UNVERIFIED,observed,16,2000.0,2024.0,34.097042,0
+MDG,Madagascar,True,oos_children_total,observed,4,2001.0,2019.0,1977063.0,0
+MLI,Mali,True,no_formal_education_share,observed,2,2015.0,2020.0,70.0,0
+MLI,Mali,True,some_formal_education_share,observed,2,2015.0,2020.0,30.0,0
+MLI,Mali,True,lays,observed,3,2017.0,2020.0,2.5783932,0
+MLI,Mali,True,oos_children_male,observed,8,2009.0,2018.0,1402072.0,0
+MLI,Mali,True,oos_children_female,observed,8,2009.0,2018.0,1552808.0,0
+MLI,Mali,True,net_enrolment_primary_female,observed,49,1820.0,2018.0,55.75683,13
+MLI,Mali,True,net_enrolment_primary_male,observed,49,1820.0,2018.0,62.02415,0
+MLI,Mali,True,net_enrolment_secondary_female,observed,44,1820.0,2018.0,26.81248,26
+MLI,Mali,True,net_enrolment_secondary_male,observed,44,1820.0,2018.0,32.95999,0
+MLI,Mali,True,gross_enrolment_tertiary_female,observed,61,1820.0,2019.0,3.2689745,29
+MLI,Mali,True,gross_enrolment_tertiary_male,observed,61,1820.0,2019.0,6.511772,0
+MLI,Mali,True,pre_primary_age_UNVERIFIED,observed,10,2009.0,2023.0,70.963135,0
+MLI,Mali,True,oos_children_total,observed,8,2009.0,2018.0,2954880.0,0
+MOZ,Mozambique,True,no_formal_education_share,observed,2,2015.0,2020.0,54.000004,0
+MOZ,Mozambique,True,some_formal_education_share,observed,2,2015.0,2020.0,45.999996,0
+MOZ,Mozambique,True,lays,observed,3,2017.0,2020.0,4.471788,0
+MOZ,Mozambique,True,oos_children_male,observed,18,1994.0,2015.0,927356.0,0
+MOZ,Mozambique,True,oos_children_female,observed,18,1994.0,2015.0,1220965.0,0
+MOZ,Mozambique,True,net_enrolment_primary_female,observed,62,1820.0,2018.0,92.4766,0
+MOZ,Mozambique,True,net_enrolment_primary_male,observed,62,1820.0,2018.0,95.37994,0
+MOZ,Mozambique,True,net_enrolment_secondary_female,observed,53,1820.0,2015.0,19.3244,22
+MOZ,Mozambique,True,net_enrolment_secondary_male,observed,53,1820.0,2015.0,19.23149,0
+MOZ,Mozambique,True,gross_enrolment_tertiary_female,observed,59,1820.0,2018.0,6.53364,29
+MOZ,Mozambique,True,gross_enrolment_tertiary_male,observed,59,1820.0,2018.0,8.10823,0
+MOZ,Mozambique,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+MOZ,Mozambique,True,oos_children_total,observed,18,1994.0,2015.0,2148321.0,0
+MRT,Mauritania,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+MRT,Mauritania,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+MRT,Mauritania,True,lays,observed,3,2017.0,2020.0,4.2314367,0
+MRT,Mauritania,True,oos_children_male,observed,12,2001.0,2019.0,232506.0,0
+MRT,Mauritania,True,oos_children_female,observed,12,2001.0,2019.0,197743.0,0
+MRT,Mauritania,True,net_enrolment_primary_female,observed,23,1994.0,2018.0,80.85963,0
+MRT,Mauritania,True,net_enrolment_primary_male,observed,23,1994.0,2018.0,78.32501,0
+MRT,Mauritania,True,net_enrolment_secondary_female,observed,12,2001.0,2018.0,31.72382,0
+MRT,Mauritania,True,net_enrolment_secondary_male,observed,12,2001.0,2018.0,30.24987,0
+MRT,Mauritania,True,gross_enrolment_tertiary_female,observed,30,1988.0,2020.0,4.4849,0
+MRT,Mauritania,True,gross_enrolment_tertiary_male,observed,30,1988.0,2020.0,7.2271,0
+MRT,Mauritania,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+MRT,Mauritania,True,oos_children_total,observed,12,2001.0,2019.0,430249.0,0
+MWI,Malawi,True,no_formal_education_share,observed,2,2015.0,2020.0,18.0,0
+MWI,Malawi,True,some_formal_education_share,observed,2,2015.0,2020.0,82.0,0
+MWI,Malawi,True,lays,observed,4,2010.0,2020.0,5.5056524,0
+MWI,Malawi,True,oos_children_male,observed,14,1999.0,2019.0,491046.0,0
+MWI,Malawi,True,oos_children_female,observed,14,1999.0,2019.0,480930.0,0
+MWI,Malawi,True,net_enrolment_primary_female,observed,34,1820.0,2007.0,97.08693,8
+MWI,Malawi,True,net_enrolment_primary_male,observed,34,1820.0,2007.0,91.94948,0
+MWI,Malawi,True,net_enrolment_secondary_female,observed,51,1820.0,2018.0,34.76096,26
+MWI,Malawi,True,net_enrolment_secondary_male,observed,51,1820.0,2018.0,33.7171,0
+MWI,Malawi,True,gross_enrolment_tertiary_female,observed,58,1820.0,2018.0,1.28562,30
+MWI,Malawi,True,gross_enrolment_tertiary_male,observed,58,1820.0,2018.0,2.16699,0
+MWI,Malawi,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+MWI,Malawi,True,oos_children_total,observed,14,1999.0,2019.0,971976.0,0
+MYT,Mayotte,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,lays,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,net_enrolment_primary_female,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,net_enrolment_primary_male,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,net_enrolment_secondary_female,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,net_enrolment_secondary_male,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,gross_enrolment_tertiary_female,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,gross_enrolment_tertiary_male,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+MYT,Mayotte,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+NAM,Namibia,True,no_formal_education_share,observed,2,2015.0,2020.0,7.0,0
+NAM,Namibia,True,some_formal_education_share,observed,2,2015.0,2020.0,93.0,0
+NAM,Namibia,True,lays,observed,4,2010.0,2020.0,6.106065,0
+NAM,Namibia,True,oos_children_male,observed,10,1998.0,2007.0,40961.0,0
+NAM,Namibia,True,oos_children_female,observed,10,1998.0,2007.0,32276.0,0
+NAM,Namibia,True,net_enrolment_primary_female,observed,17,1989.0,2012.0,96.14792,0
+NAM,Namibia,True,net_enrolment_primary_male,observed,17,1989.0,2012.0,94.28818,0
+NAM,Namibia,True,net_enrolment_secondary_female,observed,10,1998.0,2007.0,57.81182,0
+NAM,Namibia,True,net_enrolment_secondary_male,observed,10,1998.0,2007.0,46.12255,0
+NAM,Namibia,True,gross_enrolment_tertiary_female,observed,18,1991.0,2020.0,35.55529,0
+NAM,Namibia,True,gross_enrolment_tertiary_male,observed,18,1991.0,2020.0,18.78235,0
+NAM,Namibia,True,pre_primary_age_UNVERIFIED,observed,10,2010.0,2024.0,7.197276,0
+NAM,Namibia,True,oos_children_total,observed,10,1998.0,2007.0,73237.0,0
+NER,Niger,True,no_formal_education_share,observed,2,2015.0,2020.0,67.0,0
+NER,Niger,True,some_formal_education_share,observed,2,2015.0,2020.0,33.0,0
+NER,Niger,True,lays,observed,3,2017.0,2020.0,2.682462,0
+NER,Niger,True,oos_children_male,observed,14,1999.0,2017.0,1690609.0,0
+NER,Niger,True,oos_children_female,observed,14,1999.0,2017.0,1924405.0,0
+NER,Niger,True,net_enrolment_primary_female,observed,59,1820.0,2017.0,60.19768,9
+NER,Niger,True,net_enrolment_primary_male,observed,59,1820.0,2017.0,69.89238,0
+NER,Niger,True,net_enrolment_secondary_female,observed,50,1820.0,2017.0,17.06071,26
+NER,Niger,True,net_enrolment_secondary_male,observed,50,1820.0,2017.0,22.96816,0
+NER,Niger,True,gross_enrolment_tertiary_female,observed,53,1820.0,2020.0,2.82232,31
+NER,Niger,True,gross_enrolment_tertiary_male,observed,53,1820.0,2020.0,5.86553,0
+NER,Niger,True,pre_primary_age_UNVERIFIED,observed,22,1999.0,2024.0,79.98047,0
+NER,Niger,True,oos_children_total,observed,14,1999.0,2017.0,3615014.0,0
+NGA,Nigeria,True,no_formal_education_share,observed,2,2015.0,2020.0,23.0,0
+NGA,Nigeria,True,some_formal_education_share,observed,2,2015.0,2020.0,77.0,0
+NGA,Nigeria,True,lays,observed,3,2017.0,2020.0,5.0383425,0
+NGA,Nigeria,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+NGA,Nigeria,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+NGA,Nigeria,True,net_enrolment_primary_female,observed,9,1999.0,2010.0,58.10557,0
+NGA,Nigeria,True,net_enrolment_primary_male,observed,9,1999.0,2010.0,69.94699,0
+NGA,Nigeria,True,net_enrolment_secondary_female,MISSING: country in source file but every value blank,0,,,,0
+NGA,Nigeria,True,net_enrolment_secondary_male,MISSING: country in source file but every value blank,0,,,,0
+NGA,Nigeria,True,gross_enrolment_tertiary_female,observed,13,1985.0,2018.0,10.13487,0
+NGA,Nigeria,True,gross_enrolment_tertiary_male,observed,13,1985.0,2018.0,14.00782,0
+NGA,Nigeria,True,pre_primary_age_UNVERIFIED,observed,1,2023.0,2023.0,42.74806,0
+NGA,Nigeria,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+RWA,Rwanda,True,no_formal_education_share,observed,2,2015.0,2020.0,20.0,0
+RWA,Rwanda,True,some_formal_education_share,observed,2,2015.0,2020.0,80.0,0
+RWA,Rwanda,True,lays,observed,3,2017.0,2020.0,3.9257712,0
+RWA,Rwanda,True,oos_children_male,observed,3,2017.0,2019.0,283222.0,0
+RWA,Rwanda,True,oos_children_female,observed,3,2017.0,2019.0,264054.0,0
+RWA,Rwanda,True,net_enrolment_primary_female,observed,6,1999.0,2018.0,95.13837,0
+RWA,Rwanda,True,net_enrolment_primary_male,observed,6,1999.0,2018.0,94.44055,0
+RWA,Rwanda,True,net_enrolment_secondary_female,observed,3,2015.0,2018.0,38.78909,0
+RWA,Rwanda,True,net_enrolment_secondary_male,observed,3,2015.0,2018.0,32.92642,0
+RWA,Rwanda,True,gross_enrolment_tertiary_female,observed,23,1985.0,2021.0,6.473346,0
+RWA,Rwanda,True,gross_enrolment_tertiary_male,observed,23,1985.0,2021.0,8.070774,0
+RWA,Rwanda,True,pre_primary_age_UNVERIFIED,observed,6,2016.0,2024.0,19.649307,0
+RWA,Rwanda,True,oos_children_total,observed,3,2017.0,2019.0,547276.0,0
+SDN,Sudan,True,no_formal_education_share,observed,2,2015.0,2020.0,50.0,0
+SDN,Sudan,True,some_formal_education_share,observed,2,2015.0,2020.0,50.0,0
+SDN,Sudan,True,lays,observed,3,2017.0,2020.0,4.301438,0
+SDN,Sudan,True,oos_children_male,observed,1,2011.0,2011.0,2225281.0,0
+SDN,Sudan,True,oos_children_female,observed,1,2011.0,2011.0,2434313.0,0
+SDN,Sudan,True,net_enrolment_primary_female,observed,40,1820.0,2017.0,58.91671,0
+SDN,Sudan,True,net_enrolment_primary_male,observed,40,1820.0,2017.0,61.06519,0
+SDN,Sudan,True,net_enrolment_secondary_female,observed,34,1820.0,2011.0,30.72621,20
+SDN,Sudan,True,net_enrolment_secondary_male,observed,34,1820.0,2011.0,32.25343,0
+SDN,Sudan,True,gross_enrolment_tertiary_female,observed,50,1820.0,2015.0,17.06071,28
+SDN,Sudan,True,gross_enrolment_tertiary_male,observed,50,1820.0,2015.0,16.78053,0
+SDN,Sudan,True,pre_primary_age_UNVERIFIED,observed,2,2018.0,2019.0,62.03894,0
+SDN,Sudan,True,oos_children_total,observed,1,2011.0,2011.0,4659594.0,0
+SEN,Senegal,True,no_formal_education_share,observed,2,2015.0,2020.0,47.0,0
+SEN,Senegal,True,some_formal_education_share,observed,2,2015.0,2020.0,53.0,0
+SEN,Senegal,True,lays,observed,4,2010.0,2020.0,4.838319,0
+SEN,Senegal,True,oos_children_male,observed,3,2004.0,2006.0,889034.0,0
+SEN,Senegal,True,oos_children_female,observed,3,2004.0,2006.0,935590.0,0
+SEN,Senegal,True,net_enrolment_primary_female,observed,58,1820.0,2017.0,79.59276,2
+SEN,Senegal,True,net_enrolment_primary_male,observed,58,1820.0,2017.0,71.27036,0
+SEN,Senegal,True,net_enrolment_secondary_female,observed,37,1820.0,2017.0,39.42459,26
+SEN,Senegal,True,net_enrolment_secondary_male,observed,37,1820.0,2017.0,35.9396,0
+SEN,Senegal,True,gross_enrolment_tertiary_female,observed,51,1820.0,2021.0,14.934,27
+SEN,Senegal,True,gross_enrolment_tertiary_male,observed,51,1820.0,2021.0,16.3146,0
+SEN,Senegal,True,pre_primary_age_UNVERIFIED,observed,20,2000.0,2024.0,74.60711,0
+SEN,Senegal,True,oos_children_total,observed,3,2004.0,2006.0,1824624.0,0
+SLE,Sierra Leone,True,no_formal_education_share,observed,2,2015.0,2020.0,49.0,0
+SLE,Sierra Leone,True,some_formal_education_share,observed,2,2015.0,2020.0,51.0,0
+SLE,Sierra Leone,True,lays,observed,3,2017.0,2020.0,4.8547077,0
+SLE,Sierra Leone,True,oos_children_male,observed,4,2013.0,2018.0,365971.0,0
+SLE,Sierra Leone,True,oos_children_female,observed,4,2013.0,2018.0,353779.0,0
+SLE,Sierra Leone,True,net_enrolment_primary_female,observed,35,1820.0,2015.0,95.49615,2
+SLE,Sierra Leone,True,net_enrolment_primary_male,observed,35,1820.0,2015.0,94.74157,0
+SLE,Sierra Leone,True,net_enrolment_secondary_female,observed,37,1820.0,2018.0,41.00903,14
+SLE,Sierra Leone,True,net_enrolment_secondary_male,observed,37,1820.0,2018.0,42.52242,0
+SLE,Sierra Leone,True,gross_enrolment_tertiary_female,observed,37,1820.0,2002.0,1.14281,23
+SLE,Sierra Leone,True,gross_enrolment_tertiary_male,observed,37,1820.0,2002.0,2.75314,0
+SLE,Sierra Leone,True,pre_primary_age_UNVERIFIED,observed,10,2012.0,2024.0,37.18146,0
+SLE,Sierra Leone,True,oos_children_total,observed,4,2013.0,2018.0,719750.0,0
+SOM,Somalia,True,no_formal_education_share,observed,2,2015.0,2020.0,43.0,0
+SOM,Somalia,True,some_formal_education_share,observed,2,2015.0,2020.0,57.0,0
+SOM,Somalia,True,lays,MISSING: country absent from source file,0,,,,0
+SOM,Somalia,True,oos_children_male,observed,4,1977.0,1980.0,602615.0,0
+SOM,Somalia,True,oos_children_female,observed,4,1977.0,1980.0,655523.0,0
+SOM,Somalia,True,net_enrolment_primary_female,MISSING: country in source file but every value blank,0,,,,0
+SOM,Somalia,True,net_enrolment_primary_male,MISSING: country in source file but every value blank,0,,,,0
+SOM,Somalia,True,net_enrolment_secondary_female,MISSING: country in source file but every value blank,0,,,,0
+SOM,Somalia,True,net_enrolment_secondary_male,MISSING: country in source file but every value blank,0,,,,0
+SOM,Somalia,True,gross_enrolment_tertiary_female,observed,1,1987.0,1987.0,0.97591,0
+SOM,Somalia,True,gross_enrolment_tertiary_male,observed,1,1987.0,1987.0,3.93056,0
+SOM,Somalia,True,pre_primary_age_UNVERIFIED,MISSING: country absent from source file,0,,,,0
+SOM,Somalia,True,oos_children_total,observed,4,1977.0,1980.0,1258138.0,0
+SSD,South Sudan,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+SSD,South Sudan,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+SSD,South Sudan,True,lays,observed,3,2017.0,2020.0,2.5113463,0
+SSD,South Sudan,True,oos_children_male,observed,2,2011.0,2015.0,915255.0,0
+SSD,South Sudan,True,oos_children_female,observed,2,2011.0,2015.0,1088315.0,0
+SSD,South Sudan,True,net_enrolment_primary_female,observed,2,2011.0,2015.0,30.38834,0
+SSD,South Sudan,True,net_enrolment_primary_male,observed,2,2011.0,2015.0,39.91466,0
+SSD,South Sudan,True,net_enrolment_secondary_female,observed,2,2011.0,2015.0,4.49366,0
+SSD,South Sudan,True,net_enrolment_secondary_male,observed,2,2011.0,2015.0,6.45559,0
+SSD,South Sudan,True,gross_enrolment_tertiary_female,observed,2,2016.0,2018.0,0.34375,0
+SSD,South Sudan,True,gross_enrolment_tertiary_male,observed,2,2016.0,2018.0,1.15057,0
+SSD,South Sudan,True,pre_primary_age_UNVERIFIED,observed,3,2011.0,2024.0,90.54765,0
+SSD,South Sudan,True,oos_children_total,observed,2,2011.0,2015.0,2003570.0,0
+STP,São Tomé and Príncipe,True,no_formal_education_share,observed,2,2015.0,2020.0,7.0,0
+STP,São Tomé and Príncipe,True,some_formal_education_share,observed,2,2015.0,2020.0,93.0,0
+STP,São Tomé and Príncipe,True,lays,MISSING: country absent from source file,0,,,,0
+STP,São Tomé and Príncipe,True,oos_children_male,observed,10,2003.0,2015.0,3861.0,0
+STP,São Tomé and Príncipe,True,oos_children_female,observed,10,2003.0,2015.0,3484.0,0
+STP,São Tomé and Príncipe,True,net_enrolment_primary_female,observed,15,1988.0,2017.0,93.00099,0
+STP,São Tomé and Príncipe,True,net_enrolment_primary_male,observed,15,1988.0,2017.0,93.15014,0
+STP,São Tomé and Príncipe,True,net_enrolment_secondary_female,observed,12,1988.0,2015.0,68.83567,0
+STP,São Tomé and Príncipe,True,net_enrolment_secondary_male,observed,12,1988.0,2015.0,61.7004,0
+STP,São Tomé and Príncipe,True,gross_enrolment_tertiary_female,observed,7,2009.0,2016.0,19.34273,0
+STP,São Tomé and Príncipe,True,gross_enrolment_tertiary_male,observed,7,2009.0,2016.0,16.88543,0
+STP,São Tomé and Príncipe,True,pre_primary_age_UNVERIFIED,observed,13,1999.0,2015.0,45.18272,0
+STP,São Tomé and Príncipe,True,oos_children_total,observed,10,2003.0,2015.0,7345.0,0
+SWZ,Eswatini,True,no_formal_education_share,observed,2,2015.0,2020.0,6.0,0
+SWZ,Eswatini,True,some_formal_education_share,observed,2,2015.0,2020.0,94.0,0
+SWZ,Eswatini,True,lays,observed,4,2010.0,2020.0,4.5254297,0
+SWZ,Eswatini,True,oos_children_male,observed,13,1971.0,2015.0,20111.0,0
+SWZ,Eswatini,True,oos_children_female,observed,13,1971.0,2015.0,22280.0,0
+SWZ,Eswatini,True,net_enrolment_primary_female,observed,54,1820.0,2017.0,82.37601,17
+SWZ,Eswatini,True,net_enrolment_primary_male,observed,54,1820.0,2017.0,82.66946,0
+SWZ,Eswatini,True,net_enrolment_secondary_female,observed,50,1820.0,2015.0,47.09057,22
+SWZ,Eswatini,True,net_enrolment_secondary_male,observed,50,1820.0,2015.0,36.35775,0
+SWZ,Eswatini,True,gross_enrolment_tertiary_female,observed,46,1820.0,2013.0,6.56377,30
+SWZ,Eswatini,True,gross_enrolment_tertiary_male,observed,46,1820.0,2013.0,6.95045,0
+SWZ,Eswatini,True,pre_primary_age_UNVERIFIED,observed,1,2011.0,2011.0,81.31773,0
+SWZ,Eswatini,True,oos_children_total,observed,13,1971.0,2015.0,42391.0,0
+TCD,Chad,True,no_formal_education_share,observed,2,2015.0,2020.0,56.0,0
+TCD,Chad,True,some_formal_education_share,observed,2,2015.0,2020.0,44.0,0
+TCD,Chad,True,lays,observed,4,2010.0,2020.0,2.830429,0
+TCD,Chad,True,oos_children_male,observed,11,1998.0,2019.0,1041447.0,0
+TCD,Chad,True,oos_children_female,observed,11,1998.0,2019.0,1472056.0,0
+TCD,Chad,True,net_enrolment_primary_female,observed,12,1988.0,2016.0,64.07191,0
+TCD,Chad,True,net_enrolment_primary_male,observed,12,1988.0,2016.0,82.19736,0
+TCD,Chad,True,net_enrolment_secondary_female,observed,8,1998.0,2016.0,12.28557,0
+TCD,Chad,True,net_enrolment_secondary_male,observed,8,1998.0,2016.0,25.37613,0
+TCD,Chad,True,gross_enrolment_tertiary_female,observed,15,1985.0,2015.0,1.45916,0
+TCD,Chad,True,gross_enrolment_tertiary_male,observed,15,1985.0,2015.0,5.03183,0
+TCD,Chad,True,pre_primary_age_UNVERIFIED,observed,10,2011.0,2024.0,81.6551,0
+TCD,Chad,True,oos_children_total,observed,11,1998.0,2019.0,2513503.0,0
+TGO,Togo,True,no_formal_education_share,MISSING: country absent from source file,0,,,,0
+TGO,Togo,True,some_formal_education_share,MISSING: country absent from source file,0,,,,0
+TGO,Togo,True,lays,observed,4,2010.0,2020.0,5.9727387,0
+TGO,Togo,True,oos_children_male,observed,2,1999.0,2017.0,192353.0,0
+TGO,Togo,True,oos_children_female,observed,2,1999.0,2017.0,314972.0,0
+TGO,Togo,True,net_enrolment_primary_female,observed,54,1820.0,2018.0,88.30915,1
+TGO,Togo,True,net_enrolment_primary_male,observed,54,1820.0,2018.0,93.13954,0
+TGO,Togo,True,net_enrolment_secondary_female,observed,37,1820.0,2017.0,33.45215,21
+TGO,Togo,True,net_enrolment_secondary_male,observed,37,1820.0,2017.0,48.52573,0
+TGO,Togo,True,gross_enrolment_tertiary_female,observed,53,1820.0,2020.0,11.05786,29
+TGO,Togo,True,gross_enrolment_tertiary_male,observed,53,1820.0,2020.0,19.71367,0
+TGO,Togo,True,pre_primary_age_UNVERIFIED,observed,15,1999.0,2024.0,33.523964,0
+TGO,Togo,True,oos_children_total,observed,2,1999.0,2017.0,507325.0,0
+TUN,Tunisia,True,no_formal_education_share,observed,2,2015.0,2020.0,16.0,0
+TUN,Tunisia,True,some_formal_education_share,observed,2,2015.0,2020.0,84.0,0
+TUN,Tunisia,True,lays,observed,4,2010.0,2020.0,6.494052,0
+TUN,Tunisia,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+TUN,Tunisia,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+TUN,Tunisia,True,net_enrolment_primary_female,observed,51,1820.0,2009.0,98.60494,2
+TUN,Tunisia,True,net_enrolment_primary_male,observed,51,1820.0,2009.0,96.53894,0
+TUN,Tunisia,True,net_enrolment_secondary_female,observed,34,1820.0,1985.0,26.18833,16
+TUN,Tunisia,True,net_enrolment_secondary_male,observed,34,1820.0,1985.0,38.35517,0
+TUN,Tunisia,True,gross_enrolment_tertiary_female,observed,69,1820.0,2020.0,43.04579,20
+TUN,Tunisia,True,gross_enrolment_tertiary_male,observed,69,1820.0,2020.0,23.2106,0
+TUN,Tunisia,True,pre_primary_age_UNVERIFIED,observed,4,1999.0,2002.0,58.87258,0
+TUN,Tunisia,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+TZA,Tanzania,True,no_formal_education_share,observed,2,2015.0,2020.0,12.0,0
+TZA,Tanzania,True,some_formal_education_share,observed,2,2015.0,2020.0,88.0,0
+TZA,Tanzania,True,lays,observed,3,2017.0,2020.0,4.4849176,0
+TZA,Tanzania,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+TZA,Tanzania,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+TZA,Tanzania,True,net_enrolment_primary_female,observed,30,1985.0,2018.0,82.84537,0
+TZA,Tanzania,True,net_enrolment_primary_male,observed,30,1985.0,2018.0,79.84613,0
+TZA,Tanzania,True,net_enrolment_secondary_female,observed,3,2016.0,2018.0,27.31307,0
+TZA,Tanzania,True,net_enrolment_secondary_male,observed,3,2016.0,2018.0,25.79293,0
+TZA,Tanzania,True,gross_enrolment_tertiary_female,observed,27,1985.0,2020.0,7.12773,0
+TZA,Tanzania,True,gross_enrolment_tertiary_male,observed,27,1985.0,2020.0,8.52907,0
+TZA,Tanzania,True,pre_primary_age_UNVERIFIED,observed,18,2004.0,2024.0,32.034325,0
+TZA,Tanzania,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+UGA,Uganda,True,no_formal_education_share,observed,2,2015.0,2020.0,15.000001,0
+UGA,Uganda,True,some_formal_education_share,observed,2,2015.0,2020.0,85.0,0
+UGA,Uganda,True,lays,observed,4,2010.0,2020.0,4.335872,0
+UGA,Uganda,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+UGA,Uganda,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+UGA,Uganda,True,net_enrolment_primary_female,observed,38,1820.0,2013.0,96.90298,26
+UGA,Uganda,True,net_enrolment_primary_male,observed,38,1820.0,2013.0,94.10053,0
+UGA,Uganda,True,net_enrolment_secondary_female,observed,37,1820.0,2008.0,21.04045,19
+UGA,Uganda,True,net_enrolment_secondary_male,observed,37,1820.0,2008.0,23.74499,0
+UGA,Uganda,True,gross_enrolment_tertiary_female,observed,60,1820.0,2016.0,4.32645,27
+UGA,Uganda,True,gross_enrolment_tertiary_male,observed,60,1820.0,2016.0,5.84143,0
+UGA,Uganda,True,pre_primary_age_UNVERIFIED,observed,1,2010.0,2010.0,65.57758,0
+UGA,Uganda,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+ZAF,South Africa,True,no_formal_education_share,observed,2,2015.0,2020.0,4.0,0
+ZAF,South Africa,True,some_formal_education_share,observed,2,2015.0,2020.0,96.0,0
+ZAF,South Africa,True,lays,observed,4,2010.0,2020.0,5.603404,0
+ZAF,South Africa,True,oos_children_male,observed,11,1994.0,2018.0,926772.0,0
+ZAF,South Africa,True,oos_children_female,observed,11,1994.0,2018.0,797795.0,0
+ZAF,South Africa,True,net_enrolment_primary_female,observed,45,1820.0,2017.0,86.70383,0
+ZAF,South Africa,True,net_enrolment_primary_male,observed,45,1820.0,2017.0,87.31522,0
+ZAF,South Africa,True,net_enrolment_secondary_female,observed,43,1820.0,2017.0,78.52272,8
+ZAF,South Africa,True,net_enrolment_secondary_male,observed,43,1820.0,2017.0,65.42324,0
+ZAF,South Africa,True,gross_enrolment_tertiary_female,observed,48,1820.0,2020.0,29.60361,18
+ZAF,South Africa,True,gross_enrolment_tertiary_male,observed,48,1820.0,2020.0,18.93135,0
+ZAF,South Africa,True,pre_primary_age_UNVERIFIED,observed,10,1998.0,2023.0,21.220095,0
+ZAF,South Africa,True,oos_children_total,observed,11,1994.0,2018.0,1724567.0,0
+ZMB,Zambia,True,no_formal_education_share,observed,2,2015.0,2020.0,5.0,0
+ZMB,Zambia,True,some_formal_education_share,observed,2,2015.0,2020.0,95.0,0
+ZMB,Zambia,True,lays,observed,3,2017.0,2020.0,5.036293,0
+ZMB,Zambia,True,oos_children_male,MISSING: country absent from source file,0,,,,0
+ZMB,Zambia,True,oos_children_female,MISSING: country absent from source file,0,,,,0
+ZMB,Zambia,True,net_enrolment_primary_female,observed,52,1820.0,2017.0,84.92941,19
+ZMB,Zambia,True,net_enrolment_primary_male,observed,52,1820.0,2017.0,81.42986,0
+ZMB,Zambia,True,net_enrolment_secondary_female,observed,33,1820.0,1980.0,10.29,21
+ZMB,Zambia,True,net_enrolment_secondary_male,observed,33,1820.0,1980.0,16.92,0
+ZMB,Zambia,True,gross_enrolment_tertiary_female,observed,39,1820.0,2012.0,3.50167,30
+ZMB,Zambia,True,gross_enrolment_tertiary_male,observed,39,1820.0,2012.0,4.75029,0
+ZMB,Zambia,True,pre_primary_age_UNVERIFIED,observed,1,2024.0,2024.0,53.39283,0
+ZMB,Zambia,True,oos_children_total,MISSING: no year with both male and female counts,0,,,,0
+ZWE,Zimbabwe,True,no_formal_education_share,observed,2,2015.0,2020.0,3.0,0
+ZWE,Zimbabwe,True,some_formal_education_share,observed,2,2015.0,2020.0,97.0,0
+ZWE,Zimbabwe,True,lays,observed,4,2010.0,2020.0,7.0066104,0
+ZWE,Zimbabwe,True,oos_children_male,observed,7,1999.0,2013.0,277406.0,0
+ZWE,Zimbabwe,True,oos_children_female,observed,7,1999.0,2013.0,320425.0,0
+ZWE,Zimbabwe,True,net_enrolment_primary_female,observed,39,1820.0,2003.0,89.42919,15
+ZWE,Zimbabwe,True,net_enrolment_primary_male,observed,39,1820.0,2003.0,88.45444,0
+ZWE,Zimbabwe,True,net_enrolment_secondary_female,observed,40,1820.0,2013.0,48.51255,20
+ZWE,Zimbabwe,True,net_enrolment_secondary_male,observed,40,1820.0,2013.0,48.96004,0
+ZWE,Zimbabwe,True,gross_enrolment_tertiary_female,observed,42,1820.0,2017.0,9.68927,28
+ZWE,Zimbabwe,True,gross_enrolment_tertiary_male,observed,42,1820.0,2017.0,8.00596,0
+ZWE,Zimbabwe,True,pre_primary_age_UNVERIFIED,observed,13,2012.0,2024.0,43.498768,0
+ZWE,Zimbabwe,True,oos_children_total,observed,7,1999.0,2013.0,597831.0,0
+MUS,Mauritius,False,no_formal_education_share,observed,2,2015.0,2020.0,4.0,0
+MUS,Mauritius,False,some_formal_education_share,observed,2,2015.0,2020.0,96.0,0
+MUS,Mauritius,False,lays,observed,4,2010.0,2020.0,9.405725,0
+MUS,Mauritius,False,oos_children_male,observed,11,1998.0,2019.0,12166.0,0
+MUS,Mauritius,False,oos_children_female,observed,11,1998.0,2019.0,7254.0,0
+MUS,Mauritius,False,net_enrolment_primary_female,observed,46,1820.0,2013.0,97.22058,0
+MUS,Mauritius,False,net_enrolment_primary_male,observed,46,1820.0,2013.0,94.88678,0
+MUS,Mauritius,False,net_enrolment_secondary_female,observed,43,1820.0,2018.0,87.0561,7
+MUS,Mauritius,False,net_enrolment_secondary_male,observed,43,1820.0,2018.0,81.66395,0
+MUS,Mauritius,False,gross_enrolment_tertiary_female,observed,63,1820.0,2020.0,52.60554,30
+MUS,Mauritius,False,gross_enrolment_tertiary_male,observed,63,1820.0,2020.0,36.10531,0
+MUS,Mauritius,False,pre_primary_age_UNVERIFIED,observed,26,1998.0,2024.0,7.902665,0
+MUS,Mauritius,False,oos_children_total,MISSING: no derived total for unmapped countries (Phase 3 keeps unmapped raw observations only),0,,,,0
+SYC,Seychelles,False,no_formal_education_share,MISSING: no observation in raw files,0,,,,0
+SYC,Seychelles,False,some_formal_education_share,MISSING: no observation in raw files,0,,,,0
+SYC,Seychelles,False,lays,observed,4,2010.0,2020.0,9.700825,0
+SYC,Seychelles,False,oos_children_male,observed,15,1998.0,2019.0,868.0,0
+SYC,Seychelles,False,oos_children_female,observed,15,1998.0,2019.0,301.0,0
+SYC,Seychelles,False,net_enrolment_primary_female,observed,6,1993.0,2002.0,93.32138,0
+SYC,Seychelles,False,net_enrolment_primary_male,observed,6,1993.0,2002.0,93.52348,0
+SYC,Seychelles,False,net_enrolment_secondary_female,observed,22,1993.0,2018.0,82.59028,0
+SYC,Seychelles,False,net_enrolment_secondary_male,observed,22,1993.0,2018.0,77.63271,0
+SYC,Seychelles,False,gross_enrolment_tertiary_female,observed,11,2011.0,2021.0,27.56009,0
+SYC,Seychelles,False,gross_enrolment_tertiary_male,observed,11,2011.0,2021.0,7.47163,0
+SYC,Seychelles,False,pre_primary_age_UNVERIFIED,observed,25,1998.0,2024.0,13.91753,0
+SYC,Seychelles,False,oos_children_total,MISSING: no derived total for unmapped countries (Phase 3 keeps unmapped raw observations only),0,,,,0

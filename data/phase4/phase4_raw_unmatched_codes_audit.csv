@@ -1,0 +1,753 @@
+source_file,entity,code,classification,source_rows
+basic_edu_share.csv,Albania,ALB,Non-African country or territory,2
+basic_edu_share.csv,Argentina,ARG,Non-African country or territory,2
+basic_edu_share.csv,Armenia,ARM,Non-African country or territory,2
+basic_edu_share.csv,Aruba,ABW,Non-African country or territory,2
+basic_edu_share.csv,Australia,AUS,Non-African country or territory,2
+basic_edu_share.csv,Austria,AUT,Non-African country or territory,2
+basic_edu_share.csv,Azerbaijan,AZE,Non-African country or territory,2
+basic_edu_share.csv,Bahamas,BHS,Non-African country or territory,2
+basic_edu_share.csv,Bahrain,BHR,Non-African country or territory,2
+basic_edu_share.csv,Bangladesh,BGD,Non-African country or territory,2
+basic_edu_share.csv,Belarus,BLR,Non-African country or territory,2
+basic_edu_share.csv,Belgium,BEL,Non-African country or territory,2
+basic_edu_share.csv,Belize,BLZ,Non-African country or territory,2
+basic_edu_share.csv,Bhutan,BTN,Non-African country or territory,2
+basic_edu_share.csv,Bolivia,BOL,Non-African country or territory,2
+basic_edu_share.csv,Bosnia and Herzegovina,BIH,Non-African country or territory,2
+basic_edu_share.csv,Brazil,BRA,Non-African country or territory,2
+basic_edu_share.csv,Bulgaria,BGR,Non-African country or territory,2
+basic_edu_share.csv,Cambodia,KHM,Non-African country or territory,2
+basic_edu_share.csv,Canada,CAN,Non-African country or territory,2
+basic_edu_share.csv,Chile,CHL,Non-African country or territory,2
+basic_edu_share.csv,China,CHN,Non-African country or territory,2
+basic_edu_share.csv,Colombia,COL,Non-African country or territory,2
+basic_edu_share.csv,Costa Rica,CRI,Non-African country or territory,2
+basic_edu_share.csv,Croatia,HRV,Non-African country or territory,2
+basic_edu_share.csv,Cuba,CUB,Non-African country or territory,2
+basic_edu_share.csv,Cyprus,CYP,Non-African country or territory,2
+basic_edu_share.csv,Czechia,CZE,Non-African country or territory,2
+basic_edu_share.csv,Denmark,DNK,Non-African country or territory,2
+basic_edu_share.csv,Dominican Republic,DOM,Non-African country or territory,2
+basic_edu_share.csv,East Asia (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,East Timor,TLS,Non-African country or territory,2
+basic_edu_share.csv,Eastern Europe (OECD),(none),Aggregate / region (not a country),13
+basic_edu_share.csv,Ecuador,ECU,Non-African country or territory,2
+basic_edu_share.csv,El Salvador,SLV,Non-African country or territory,2
+basic_edu_share.csv,Estonia,EST,Non-African country or territory,2
+basic_edu_share.csv,Finland,FIN,Non-African country or territory,2
+basic_edu_share.csv,France,FRA,Non-African country or territory,2
+basic_edu_share.csv,French Polynesia,PYF,Non-African country or territory,2
+basic_edu_share.csv,Georgia,GEO,Non-African country or territory,2
+basic_edu_share.csv,Germany,DEU,Non-African country or territory,2
+basic_edu_share.csv,Greece,GRC,Non-African country or territory,2
+basic_edu_share.csv,Guatemala,GTM,Non-African country or territory,2
+basic_edu_share.csv,Guyana,GUY,Non-African country or territory,2
+basic_edu_share.csv,Haiti,HTI,Non-African country or territory,2
+basic_edu_share.csv,Honduras,HND,Non-African country or territory,2
+basic_edu_share.csv,Hong Kong,HKG,Non-African country or territory,2
+basic_edu_share.csv,Hungary,HUN,Non-African country or territory,2
+basic_edu_share.csv,Iceland,ISL,Non-African country or territory,2
+basic_edu_share.csv,India,IND,Non-African country or territory,2
+basic_edu_share.csv,Indonesia,IDN,Non-African country or territory,2
+basic_edu_share.csv,Iran,IRN,Non-African country or territory,2
+basic_edu_share.csv,Iraq,IRQ,Non-African country or territory,2
+basic_edu_share.csv,Ireland,IRL,Non-African country or territory,2
+basic_edu_share.csv,Israel,ISR,Non-African country or territory,2
+basic_edu_share.csv,Italy,ITA,Non-African country or territory,2
+basic_edu_share.csv,Jamaica,JAM,Non-African country or territory,2
+basic_edu_share.csv,Japan,JPN,Non-African country or territory,2
+basic_edu_share.csv,Jordan,JOR,Non-African country or territory,2
+basic_edu_share.csv,Kazakhstan,KAZ,Non-African country or territory,2
+basic_edu_share.csv,Kuwait,KWT,Non-African country or territory,2
+basic_edu_share.csv,Kyrgyzstan,KGZ,Non-African country or territory,2
+basic_edu_share.csv,Laos,LAO,Non-African country or territory,2
+basic_edu_share.csv,Latin America and Caribbean (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,Latvia,LVA,Non-African country or territory,2
+basic_edu_share.csv,Lebanon,LBN,Non-African country or territory,2
+basic_edu_share.csv,Lithuania,LTU,Non-African country or territory,2
+basic_edu_share.csv,Luxembourg,LUX,Non-African country or territory,2
+basic_edu_share.csv,Macao,MAC,Non-African country or territory,2
+basic_edu_share.csv,Malaysia,MYS,Non-African country or territory,2
+basic_edu_share.csv,Maldives,MDV,Non-African country or territory,2
+basic_edu_share.csv,Malta,MLT,Non-African country or territory,2
+basic_edu_share.csv,Mauritius,MUS,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),2
+basic_edu_share.csv,Mexico,MEX,Non-African country or territory,2
+basic_edu_share.csv,Middle East and North Africa (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,Moldova,MDA,Non-African country or territory,2
+basic_edu_share.csv,Mongolia,MNG,Non-African country or territory,2
+basic_edu_share.csv,Montenegro,MNE,Non-African country or territory,2
+basic_edu_share.csv,Myanmar,MMR,Non-African country or territory,2
+basic_edu_share.csv,Nepal,NPL,Non-African country or territory,2
+basic_edu_share.csv,Netherlands,NLD,Non-African country or territory,2
+basic_edu_share.csv,New Caledonia,NCL,Non-African country or territory,2
+basic_edu_share.csv,New Zealand,NZL,Non-African country or territory,2
+basic_edu_share.csv,Nicaragua,NIC,Non-African country or territory,2
+basic_edu_share.csv,North Macedonia,MKD,Non-African country or territory,2
+basic_edu_share.csv,Norway,NOR,Non-African country or territory,2
+basic_edu_share.csv,Pakistan,PAK,Non-African country or territory,2
+basic_edu_share.csv,Palestine,PSE,Non-African country or territory,2
+basic_edu_share.csv,Panama,PAN,Non-African country or territory,2
+basic_edu_share.csv,Paraguay,PRY,Non-African country or territory,2
+basic_edu_share.csv,Peru,PER,Non-African country or territory,2
+basic_edu_share.csv,Philippines,PHL,Non-African country or territory,2
+basic_edu_share.csv,Poland,POL,Non-African country or territory,2
+basic_edu_share.csv,Portugal,PRT,Non-African country or territory,2
+basic_edu_share.csv,Puerto Rico,PRI,Non-African country or territory,2
+basic_edu_share.csv,Qatar,QAT,Non-African country or territory,2
+basic_edu_share.csv,Romania,ROU,Non-African country or territory,2
+basic_edu_share.csv,Russia,RUS,Non-African country or territory,2
+basic_edu_share.csv,Saint Lucia,LCA,Non-African country or territory,2
+basic_edu_share.csv,Saint Vincent and the Grenadines,VCT,Non-African country or territory,2
+basic_edu_share.csv,Samoa,WSM,Non-African country or territory,2
+basic_edu_share.csv,Saudi Arabia,SAU,Non-African country or territory,2
+basic_edu_share.csv,Serbia,SRB,Non-African country or territory,2
+basic_edu_share.csv,Singapore,SGP,Non-African country or territory,2
+basic_edu_share.csv,Slovakia,SVK,Non-African country or territory,2
+basic_edu_share.csv,Slovenia,SVN,Non-African country or territory,2
+basic_edu_share.csv,South Korea,KOR,Non-African country or territory,2
+basic_edu_share.csv,South and South-East Asia (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,Spain,ESP,Non-African country or territory,2
+basic_edu_share.csv,Sub-Sahara Africa (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,Suriname,SUR,Non-African country or territory,2
+basic_edu_share.csv,Sweden,SWE,Non-African country or territory,2
+basic_edu_share.csv,Switzerland,CHE,Non-African country or territory,2
+basic_edu_share.csv,Syria,SYR,Non-African country or territory,2
+basic_edu_share.csv,Tajikistan,TJK,Non-African country or territory,2
+basic_edu_share.csv,Thailand,THA,Non-African country or territory,2
+basic_edu_share.csv,Tonga,TON,Non-African country or territory,2
+basic_edu_share.csv,Trinidad and Tobago,TTO,Non-African country or territory,2
+basic_edu_share.csv,Turkey,TUR,Non-African country or territory,2
+basic_edu_share.csv,Turkmenistan,TKM,Non-African country or territory,2
+basic_edu_share.csv,Ukraine,UKR,Non-African country or territory,2
+basic_edu_share.csv,United Arab Emirates,ARE,Non-African country or territory,2
+basic_edu_share.csv,United Kingdom,GBR,Non-African country or territory,2
+basic_edu_share.csv,United States,USA,Non-African country or territory,2
+basic_edu_share.csv,Uruguay,URY,Non-African country or territory,2
+basic_edu_share.csv,Vanuatu,VUT,Non-African country or territory,2
+basic_edu_share.csv,Venezuela,VEN,Non-African country or territory,2
+basic_edu_share.csv,Vietnam,VNM,Non-African country or territory,2
+basic_edu_share.csv,Western Europe (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,Western Offshoots (OECD),(none),Aggregate / region (not a country),15
+basic_edu_share.csv,World,OWID_WRL,Aggregate / region (not a country),18
+learning_adjusted_years.csv,Afghanistan,AFG,Non-African country or territory,3
+learning_adjusted_years.csv,Africa,(none),Aggregate / region (not a country),3
+learning_adjusted_years.csv,Albania,ALB,Non-African country or territory,4
+learning_adjusted_years.csv,Antigua and Barbuda,ATG,Non-African country or territory,2
+learning_adjusted_years.csv,Argentina,ARG,Non-African country or territory,4
+learning_adjusted_years.csv,Armenia,ARM,Non-African country or territory,3
+learning_adjusted_years.csv,Asia,(none),Aggregate / region (not a country),3
+learning_adjusted_years.csv,Australia,AUS,Non-African country or territory,4
+learning_adjusted_years.csv,Austria,AUT,Non-African country or territory,4
+learning_adjusted_years.csv,Azerbaijan,AZE,Non-African country or territory,4
+learning_adjusted_years.csv,Bahrain,BHR,Non-African country or territory,4
+learning_adjusted_years.csv,Bangladesh,BGD,Non-African country or territory,3
+learning_adjusted_years.csv,Belarus,BLR,Non-African country or territory,1
+learning_adjusted_years.csv,Belgium,BEL,Non-African country or territory,4
+learning_adjusted_years.csv,Bhutan,BTN,Non-African country or territory,1
+learning_adjusted_years.csv,Bosnia and Herzegovina,BIH,Non-African country or territory,3
+learning_adjusted_years.csv,Brazil,BRA,Non-African country or territory,4
+learning_adjusted_years.csv,Brunei,BRN,Non-African country or territory,1
+learning_adjusted_years.csv,Bulgaria,BGR,Non-African country or territory,4
+learning_adjusted_years.csv,Cambodia,KHM,Non-African country or territory,3
+learning_adjusted_years.csv,Canada,CAN,Non-African country or territory,4
+learning_adjusted_years.csv,Chile,CHL,Non-African country or territory,4
+learning_adjusted_years.csv,China,CHN,Non-African country or territory,3
+learning_adjusted_years.csv,Colombia,COL,Non-African country or territory,4
+learning_adjusted_years.csv,Costa Rica,CRI,Non-African country or territory,4
+learning_adjusted_years.csv,Croatia,HRV,Non-African country or territory,4
+learning_adjusted_years.csv,Cyprus,CYP,Non-African country or territory,4
+learning_adjusted_years.csv,Czechia,CZE,Non-African country or territory,4
+learning_adjusted_years.csv,Denmark,DNK,Non-African country or territory,4
+learning_adjusted_years.csv,Dominica,DMA,Non-African country or territory,2
+learning_adjusted_years.csv,Dominican Republic,DOM,Non-African country or territory,3
+learning_adjusted_years.csv,East Timor,TLS,Non-African country or territory,4
+learning_adjusted_years.csv,Ecuador,ECU,Non-African country or territory,4
+learning_adjusted_years.csv,El Salvador,SLV,Non-African country or territory,3
+learning_adjusted_years.csv,Estonia,EST,Non-African country or territory,4
+learning_adjusted_years.csv,Europe,(none),Aggregate / region (not a country),4
+learning_adjusted_years.csv,European Union (27),(none),Aggregate / region (not a country),4
+learning_adjusted_years.csv,Fiji,FJI,Non-African country or territory,1
+learning_adjusted_years.csv,Finland,FIN,Non-African country or territory,4
+learning_adjusted_years.csv,France,FRA,Non-African country or territory,4
+learning_adjusted_years.csv,Georgia,GEO,Non-African country or territory,4
+learning_adjusted_years.csv,Germany,DEU,Non-African country or territory,4
+learning_adjusted_years.csv,Greece,GRC,Non-African country or territory,4
+learning_adjusted_years.csv,Grenada,GRD,Non-African country or territory,2
+learning_adjusted_years.csv,Guatemala,GTM,Non-African country or territory,4
+learning_adjusted_years.csv,Guyana,GUY,Non-African country or territory,3
+learning_adjusted_years.csv,Haiti,HTI,Non-African country or territory,3
+learning_adjusted_years.csv,High-income countries,(none),Aggregate / region (not a country),4
+learning_adjusted_years.csv,Honduras,HND,Non-African country or territory,3
+learning_adjusted_years.csv,Hong Kong,HKG,Non-African country or territory,4
+learning_adjusted_years.csv,Hungary,HUN,Non-African country or territory,4
+learning_adjusted_years.csv,Iceland,ISL,Non-African country or territory,4
+learning_adjusted_years.csv,India,IND,Non-African country or territory,3
+learning_adjusted_years.csv,Indonesia,IDN,Non-African country or territory,4
+learning_adjusted_years.csv,Iran,IRN,Non-African country or territory,4
+learning_adjusted_years.csv,Iraq,IRQ,Non-African country or territory,3
+learning_adjusted_years.csv,Ireland,IRL,Non-African country or territory,4
+learning_adjusted_years.csv,Israel,ISR,Non-African country or territory,4
+learning_adjusted_years.csv,Italy,ITA,Non-African country or territory,4
+learning_adjusted_years.csv,Jamaica,JAM,Non-African country or territory,3
+learning_adjusted_years.csv,Japan,JPN,Non-African country or territory,4
+learning_adjusted_years.csv,Jordan,JOR,Non-African country or territory,4
+learning_adjusted_years.csv,Kazakhstan,KAZ,Non-African country or territory,4
+learning_adjusted_years.csv,Kiribati,KIR,Non-African country or territory,3
+learning_adjusted_years.csv,Kosovo,OWID_KOS,Aggregate / region (not a country),3
+learning_adjusted_years.csv,Kuwait,KWT,Non-African country or territory,4
+learning_adjusted_years.csv,Kyrgyzstan,KGZ,Non-African country or territory,3
+learning_adjusted_years.csv,Laos,LAO,Non-African country or territory,3
+learning_adjusted_years.csv,Latvia,LVA,Non-African country or territory,4
+learning_adjusted_years.csv,Lebanon,LBN,Non-African country or territory,3
+learning_adjusted_years.csv,Lithuania,LTU,Non-African country or territory,4
+learning_adjusted_years.csv,Low-income countries,(none),Aggregate / region (not a country),3
+learning_adjusted_years.csv,Lower-middle-income countries,(none),Aggregate / region (not a country),3
+learning_adjusted_years.csv,Luxembourg,LUX,Non-African country or territory,4
+learning_adjusted_years.csv,Macao,MAC,Non-African country or territory,4
+learning_adjusted_years.csv,Malaysia,MYS,Non-African country or territory,4
+learning_adjusted_years.csv,Malta,MLT,Non-African country or territory,4
+learning_adjusted_years.csv,Marshall Islands,MHL,Non-African country or territory,2
+learning_adjusted_years.csv,Mauritius,MUS,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),4
+learning_adjusted_years.csv,Mexico,MEX,Non-African country or territory,4
+learning_adjusted_years.csv,Micronesia (country),FSM,Non-African country or territory,2
+learning_adjusted_years.csv,Moldova,MDA,Non-African country or territory,4
+learning_adjusted_years.csv,Mongolia,MNG,Non-African country or territory,3
+learning_adjusted_years.csv,Montenegro,MNE,Non-African country or territory,4
+learning_adjusted_years.csv,Myanmar,MMR,Non-African country or territory,3
+learning_adjusted_years.csv,Nauru,NRU,Non-African country or territory,1
+learning_adjusted_years.csv,Nepal,NPL,Non-African country or territory,3
+learning_adjusted_years.csv,Netherlands,NLD,Non-African country or territory,4
+learning_adjusted_years.csv,New Zealand,NZL,Non-African country or territory,4
+learning_adjusted_years.csv,Nicaragua,NIC,Non-African country or territory,3
+learning_adjusted_years.csv,North America,(none),Aggregate / region (not a country),2
+learning_adjusted_years.csv,North Macedonia,MKD,Non-African country or territory,4
+learning_adjusted_years.csv,Norway,NOR,Non-African country or territory,4
+learning_adjusted_years.csv,Oceania,(none),Aggregate / region (not a country),2
+learning_adjusted_years.csv,Oman,OMN,Non-African country or territory,4
+learning_adjusted_years.csv,Pakistan,PAK,Non-African country or territory,3
+learning_adjusted_years.csv,Palau,PLW,Non-African country or territory,2
+learning_adjusted_years.csv,Palestine,PSE,Non-African country or territory,3
+learning_adjusted_years.csv,Panama,PAN,Non-African country or territory,4
+learning_adjusted_years.csv,Papua New Guinea,PNG,Non-African country or territory,3
+learning_adjusted_years.csv,Paraguay,PRY,Non-African country or territory,4
+learning_adjusted_years.csv,Peru,PER,Non-African country or territory,4
+learning_adjusted_years.csv,Philippines,PHL,Non-African country or territory,3
+learning_adjusted_years.csv,Poland,POL,Non-African country or territory,4
+learning_adjusted_years.csv,Portugal,PRT,Non-African country or territory,4
+learning_adjusted_years.csv,Qatar,QAT,Non-African country or territory,4
+learning_adjusted_years.csv,Romania,ROU,Non-African country or territory,4
+learning_adjusted_years.csv,Russia,RUS,Non-African country or territory,4
+learning_adjusted_years.csv,Saint Kitts and Nevis,KNA,Non-African country or territory,2
+learning_adjusted_years.csv,Saint Lucia,LCA,Non-African country or territory,2
+learning_adjusted_years.csv,Saint Vincent and the Grenadines,VCT,Non-African country or territory,2
+learning_adjusted_years.csv,Samoa,WSM,Non-African country or territory,2
+learning_adjusted_years.csv,Saudi Arabia,SAU,Non-African country or territory,4
+learning_adjusted_years.csv,Serbia,SRB,Non-African country or territory,4
+learning_adjusted_years.csv,Seychelles,SYC,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),4
+learning_adjusted_years.csv,Singapore,SGP,Non-African country or territory,4
+learning_adjusted_years.csv,Slovakia,SVK,Non-African country or territory,4
+learning_adjusted_years.csv,Slovenia,SVN,Non-African country or territory,4
+learning_adjusted_years.csv,Solomon Islands,SLB,Non-African country or territory,3
+learning_adjusted_years.csv,South America,(none),Aggregate / region (not a country),4
+learning_adjusted_years.csv,South Korea,KOR,Non-African country or territory,4
+learning_adjusted_years.csv,Spain,ESP,Non-African country or territory,4
+learning_adjusted_years.csv,Sri Lanka,LKA,Non-African country or territory,3
+learning_adjusted_years.csv,Sweden,SWE,Non-African country or territory,4
+learning_adjusted_years.csv,Switzerland,CHE,Non-African country or territory,4
+learning_adjusted_years.csv,Tajikistan,TJK,Non-African country or territory,3
+learning_adjusted_years.csv,Thailand,THA,Non-African country or territory,4
+learning_adjusted_years.csv,Tonga,TON,Non-African country or territory,3
+learning_adjusted_years.csv,Trinidad and Tobago,TTO,Non-African country or territory,4
+learning_adjusted_years.csv,Turkey,TUR,Non-African country or territory,4
+learning_adjusted_years.csv,Tuvalu,TUV,Non-African country or territory,3
+learning_adjusted_years.csv,Ukraine,UKR,Non-African country or territory,4
+learning_adjusted_years.csv,United Arab Emirates,ARE,Non-African country or territory,4
+learning_adjusted_years.csv,United Kingdom,GBR,Non-African country or territory,4
+learning_adjusted_years.csv,United States,USA,Non-African country or territory,4
+learning_adjusted_years.csv,Upper-middle-income countries,(none),Aggregate / region (not a country),4
+learning_adjusted_years.csv,Uruguay,URY,Non-African country or territory,4
+learning_adjusted_years.csv,Uzbekistan,UZB,Non-African country or territory,1
+learning_adjusted_years.csv,Vanuatu,VUT,Non-African country or territory,3
+learning_adjusted_years.csv,Vietnam,VNM,Non-African country or territory,4
+learning_adjusted_years.csv,Yemen,YEM,Non-African country or territory,3
+out_of_school_children.csv,Albania,ALB,Non-African country or territory,9
+out_of_school_children.csv,Antigua and Barbuda,ATG,Non-African country or territory,5
+out_of_school_children.csv,Arab World (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,Argentina,ARG,Non-African country or territory,22
+out_of_school_children.csv,Armenia,ARM,Non-African country or territory,3
+out_of_school_children.csv,Aruba,ABW,Non-African country or territory,10
+out_of_school_children.csv,Australia,AUS,Non-African country or territory,8
+out_of_school_children.csv,Austria,AUT,Non-African country or territory,19
+out_of_school_children.csv,Azerbaijan,AZE,Non-African country or territory,5
+out_of_school_children.csv,Bahamas,BHS,Non-African country or territory,15
+out_of_school_children.csv,Bahrain,BHR,Non-African country or territory,31
+out_of_school_children.csv,Bangladesh,BGD,Non-African country or territory,4
+out_of_school_children.csv,Barbados,BRB,Non-African country or territory,21
+out_of_school_children.csv,Belarus,BLR,Non-African country or territory,9
+out_of_school_children.csv,Belgium,BEL,Non-African country or territory,22
+out_of_school_children.csv,Belize,BLZ,Non-African country or territory,19
+out_of_school_children.csv,Bermuda,BMU,Non-African country or territory,1
+out_of_school_children.csv,Bhutan,BTN,Non-African country or territory,16
+out_of_school_children.csv,Bolivia,BOL,Non-African country or territory,19
+out_of_school_children.csv,Brazil,BRA,Non-African country or territory,3
+out_of_school_children.csv,British Virgin Islands,VGB,Non-African country or territory,11
+out_of_school_children.csv,Brunei,BRN,Non-African country or territory,21
+out_of_school_children.csv,Bulgaria,BGR,Non-African country or territory,21
+out_of_school_children.csv,Cambodia,KHM,Non-African country or territory,10
+out_of_school_children.csv,Canada,CAN,Non-African country or territory,7
+out_of_school_children.csv,Cayman Islands,CYM,Non-African country or territory,13
+out_of_school_children.csv,Central Europe and the Baltics (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,Chile,CHL,Non-African country or territory,12
+out_of_school_children.csv,Colombia,COL,Non-African country or territory,14
+out_of_school_children.csv,Costa Rica,CRI,Non-African country or territory,22
+out_of_school_children.csv,Croatia,HRV,Non-African country or territory,17
+out_of_school_children.csv,Cuba,CUB,Non-African country or territory,29
+out_of_school_children.csv,Cyprus,CYP,Non-African country or territory,20
+out_of_school_children.csv,Czechia,CZE,Non-African country or territory,6
+out_of_school_children.csv,Denmark,DNK,Non-African country or territory,19
+out_of_school_children.csv,Dominica,DMA,Non-African country or territory,12
+out_of_school_children.csv,Dominican Republic,DOM,Non-African country or territory,18
+out_of_school_children.csv,EU (27),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,East Asia and the Pacific (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,East Timor,TLS,Non-African country or territory,12
+out_of_school_children.csv,Ecuador,ECU,Non-African country or territory,19
+out_of_school_children.csv,El Salvador,SLV,Non-African country or territory,17
+out_of_school_children.csv,Estonia,EST,Non-African country or territory,21
+out_of_school_children.csv,Europe and Central Asia (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,Fiji,FJI,Non-African country or territory,11
+out_of_school_children.csv,Finland,FIN,Non-African country or territory,21
+out_of_school_children.csv,France,FRA,Non-African country or territory,20
+out_of_school_children.csv,Georgia,GEO,Non-African country or territory,11
+out_of_school_children.csv,Germany,DEU,Non-African country or territory,17
+out_of_school_children.csv,Gibraltar,GIB,Non-African country or territory,2
+out_of_school_children.csv,Greece,GRC,Non-African country or territory,17
+out_of_school_children.csv,Grenada,GRD,Non-African country or territory,5
+out_of_school_children.csv,Guatemala,GTM,Non-African country or territory,15
+out_of_school_children.csv,Guyana,GUY,Non-African country or territory,4
+out_of_school_children.csv,Honduras,HND,Non-African country or territory,6
+out_of_school_children.csv,Hong Kong,HKG,Non-African country or territory,6
+out_of_school_children.csv,Hungary,HUN,Non-African country or territory,22
+out_of_school_children.csv,Iceland,ISL,Non-African country or territory,21
+out_of_school_children.csv,India,IND,Non-African country or territory,1
+out_of_school_children.csv,Indonesia,IDN,Non-African country or territory,15
+out_of_school_children.csv,Iran,IRN,Non-African country or territory,8
+out_of_school_children.csv,Iraq,IRQ,Non-African country or territory,5
+out_of_school_children.csv,Ireland,IRL,Non-African country or territory,19
+out_of_school_children.csv,Israel,ISR,Non-African country or territory,8
+out_of_school_children.csv,Italy,ITA,Non-African country or territory,20
+out_of_school_children.csv,Jamaica,JAM,Non-African country or territory,11
+out_of_school_children.csv,Jordan,JOR,Non-African country or territory,13
+out_of_school_children.csv,Kazakhstan,KAZ,Non-African country or territory,4
+out_of_school_children.csv,Kuwait,KWT,Non-African country or territory,11
+out_of_school_children.csv,Kyrgyzstan,KGZ,Non-African country or territory,10
+out_of_school_children.csv,Laos,LAO,Non-African country or territory,24
+out_of_school_children.csv,Latin America and Caribbean (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,Latvia,LVA,Non-African country or territory,11
+out_of_school_children.csv,Liechtenstein,LIE,Non-African country or territory,12
+out_of_school_children.csv,Lithuania,LTU,Non-African country or territory,19
+out_of_school_children.csv,Luxembourg,LUX,Non-African country or territory,19
+out_of_school_children.csv,Macao,MAC,Non-African country or territory,23
+out_of_school_children.csv,Malaysia,MYS,Non-African country or territory,19
+out_of_school_children.csv,Maldives,MDV,Non-African country or territory,3
+out_of_school_children.csv,Malta,MLT,Non-African country or territory,10
+out_of_school_children.csv,Marshall Islands,MHL,Non-African country or territory,4
+out_of_school_children.csv,Mauritius,MUS,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),11
+out_of_school_children.csv,Mexico,MEX,Non-African country or territory,19
+out_of_school_children.csv,Middle East and North Africa (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,Moldova,MDA,Non-African country or territory,20
+out_of_school_children.csv,Mongolia,MNG,Non-African country or territory,9
+out_of_school_children.csv,Montenegro,MNE,Non-African country or territory,4
+out_of_school_children.csv,Myanmar,MMR,Non-African country or territory,12
+out_of_school_children.csv,Nauru,NRU,Non-African country or territory,3
+out_of_school_children.csv,Nepal,NPL,Non-African country or territory,3
+out_of_school_children.csv,Netherlands,NLD,Non-African country or territory,5
+out_of_school_children.csv,New Zealand,NZL,Non-African country or territory,7
+out_of_school_children.csv,Nicaragua,NIC,Non-African country or territory,7
+out_of_school_children.csv,North America (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,North Macedonia,MKD,Non-African country or territory,1
+out_of_school_children.csv,Norway,NOR,Non-African country or territory,21
+out_of_school_children.csv,Oman,OMN,Non-African country or territory,14
+out_of_school_children.csv,Palestine,PSE,Non-African country or territory,21
+out_of_school_children.csv,Panama,PAN,Non-African country or territory,14
+out_of_school_children.csv,Papua New Guinea,PNG,Non-African country or territory,1
+out_of_school_children.csv,Paraguay,PRY,Non-African country or territory,13
+out_of_school_children.csv,Peru,PER,Non-African country or territory,19
+out_of_school_children.csv,Philippines,PHL,Non-African country or territory,13
+out_of_school_children.csv,Poland,POL,Non-African country or territory,18
+out_of_school_children.csv,Portugal,PRT,Non-African country or territory,20
+out_of_school_children.csv,Puerto Rico,PRI,Non-African country or territory,7
+out_of_school_children.csv,Qatar,QAT,Non-African country or territory,11
+out_of_school_children.csv,Romania,ROU,Non-African country or territory,4
+out_of_school_children.csv,Russia,RUS,Non-African country or territory,4
+out_of_school_children.csv,Saint Kitts and Nevis,KNA,Non-African country or territory,9
+out_of_school_children.csv,Saint Lucia,LCA,Non-African country or territory,14
+out_of_school_children.csv,Saint Vincent and the Grenadines,VCT,Non-African country or territory,14
+out_of_school_children.csv,Samoa,WSM,Non-African country or territory,11
+out_of_school_children.csv,San Marino,SMR,Non-African country or territory,2
+out_of_school_children.csv,Saudi Arabia,SAU,Non-African country or territory,3
+out_of_school_children.csv,Serbia,SRB,Non-African country or territory,12
+out_of_school_children.csv,Seychelles,SYC,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),15
+out_of_school_children.csv,Singapore,SGP,Non-African country or territory,3
+out_of_school_children.csv,Sint Maarten (Dutch part),SXM,Non-African country or territory,2
+out_of_school_children.csv,Slovakia,SVK,Non-African country or territory,17
+out_of_school_children.csv,Slovenia,SVN,Non-African country or territory,21
+out_of_school_children.csv,Solomon Islands,SLB,Non-African country or territory,2
+out_of_school_children.csv,South Asia (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,South Korea,KOR,Non-African country or territory,23
+out_of_school_children.csv,Spain,ESP,Non-African country or territory,21
+out_of_school_children.csv,Sri Lanka,LKA,Non-African country or territory,4
+out_of_school_children.csv,Sub-Saharan Africa (WB),(none),Aggregate / region (not a country),50
+out_of_school_children.csv,Suriname,SUR,Non-African country or territory,7
+out_of_school_children.csv,Sweden,SWE,Non-African country or territory,17
+out_of_school_children.csv,Switzerland,CHE,Non-African country or territory,16
+out_of_school_children.csv,Syria,SYR,Non-African country or territory,16
+out_of_school_children.csv,Tajikistan,TJK,Non-African country or territory,12
+out_of_school_children.csv,Thailand,THA,Non-African country or territory,4
+out_of_school_children.csv,Tonga,TON,Non-African country or territory,7
+out_of_school_children.csv,Trinidad and Tobago,TTO,Non-African country or territory,1
+out_of_school_children.csv,Turkey,TUR,Non-African country or territory,20
+out_of_school_children.csv,Turkmenistan,TKM,Non-African country or territory,1
+out_of_school_children.csv,Turks and Caicos Islands,TCA,Non-African country or territory,6
+out_of_school_children.csv,Tuvalu,TUV,Non-African country or territory,4
+out_of_school_children.csv,Ukraine,UKR,Non-African country or territory,13
+out_of_school_children.csv,United Arab Emirates,ARE,Non-African country or territory,6
+out_of_school_children.csv,United Kingdom,GBR,Non-African country or territory,30
+out_of_school_children.csv,United States,USA,Non-African country or territory,9
+out_of_school_children.csv,Uruguay,URY,Non-African country or territory,9
+out_of_school_children.csv,Uzbekistan,UZB,Non-African country or territory,9
+out_of_school_children.csv,Vanuatu,VUT,Non-African country or territory,7
+out_of_school_children.csv,Venezuela,VEN,Non-African country or territory,19
+out_of_school_children.csv,World,OWID_WRL,Aggregate / region (not a country),50
+out_of_school_children.csv,Yemen,YEM,Non-African country or territory,5
+gender_edu_gap.csv,Afghanistan,AFG,Non-African country or territory,48
+gender_edu_gap.csv,Africa,(none),Aggregate / region (not a country),33
+gender_edu_gap.csv,Albania,ALB,Non-African country or territory,70
+gender_edu_gap.csv,American Samoa,ASM,Non-African country or territory,1
+gender_edu_gap.csv,Antigua and Barbuda,ATG,Non-African country or territory,9
+gender_edu_gap.csv,Argentina,ARG,Non-African country or territory,60
+gender_edu_gap.csv,Armenia,ARM,Non-African country or territory,22
+gender_edu_gap.csv,Aruba,ABW,Non-African country or territory,18
+gender_edu_gap.csv,Asia,(none),Aggregate / region (not a country),33
+gender_edu_gap.csv,Australia,AUS,Non-African country or territory,59
+gender_edu_gap.csv,Austria,AUT,Non-African country or territory,69
+gender_edu_gap.csv,Azerbaijan,AZE,Non-African country or territory,32
+gender_edu_gap.csv,Bahamas,BHS,Non-African country or territory,20
+gender_edu_gap.csv,Bahrain,BHR,Non-African country or territory,35
+gender_edu_gap.csv,Bangladesh,BGD,Non-African country or territory,63
+gender_edu_gap.csv,Barbados,BRB,Non-African country or territory,55
+gender_edu_gap.csv,Belarus,BLR,Non-African country or territory,28
+gender_edu_gap.csv,Belgium,BEL,Non-African country or territory,67
+gender_edu_gap.csv,Belize,BLZ,Non-African country or territory,56
+gender_edu_gap.csv,Bermuda,BMU,Non-African country or territory,13
+gender_edu_gap.csv,Bhutan,BTN,Non-African country or territory,21
+gender_edu_gap.csv,Bolivia,BOL,Non-African country or territory,52
+gender_edu_gap.csv,Bosnia and Herzegovina,BIH,Non-African country or territory,11
+gender_edu_gap.csv,Brazil,BRA,Non-African country or territory,52
+gender_edu_gap.csv,British Virgin Islands,VGB,Non-African country or territory,21
+gender_edu_gap.csv,Brunei,BRN,Non-African country or territory,30
+gender_edu_gap.csv,Bulgaria,BGR,Non-African country or territory,69
+gender_edu_gap.csv,Cambodia,KHM,Non-African country or territory,60
+gender_edu_gap.csv,Canada,CAN,Non-African country or territory,63
+gender_edu_gap.csv,Cayman Islands,CYM,Non-African country or territory,3
+gender_edu_gap.csv,Chile,CHL,Non-African country or territory,63
+gender_edu_gap.csv,China,CHN,Non-African country or territory,61
+gender_edu_gap.csv,Colombia,COL,Non-African country or territory,64
+gender_edu_gap.csv,Costa Rica,CRI,Non-African country or territory,49
+gender_edu_gap.csv,Croatia,HRV,Non-African country or territory,28
+gender_edu_gap.csv,Cuba,CUB,Non-African country or territory,70
+gender_edu_gap.csv,Curacao,CUW,Non-African country or territory,1
+gender_edu_gap.csv,Cyprus,CYP,Non-African country or territory,68
+gender_edu_gap.csv,Czechia,CZE,Non-African country or territory,69
+gender_edu_gap.csv,Denmark,DNK,Non-African country or territory,68
+gender_edu_gap.csv,Dominica,DMA,Non-African country or territory,20
+gender_edu_gap.csv,Dominican Republic,DOM,Non-African country or territory,53
+gender_edu_gap.csv,East Asia and Pacific (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,East Timor,TLS,Non-African country or territory,12
+gender_edu_gap.csv,Ecuador,ECU,Non-African country or territory,61
+gender_edu_gap.csv,El Salvador,SLV,Non-African country or territory,60
+gender_edu_gap.csv,Estonia,EST,Non-African country or territory,28
+gender_edu_gap.csv,Europe,(none),Aggregate / region (not a country),33
+gender_edu_gap.csv,Europe and Central Asia (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,European Union (27),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Fiji,FJI,Non-African country or territory,56
+gender_edu_gap.csv,Finland,FIN,Non-African country or territory,69
+gender_edu_gap.csv,France,FRA,Non-African country or territory,69
+gender_edu_gap.csv,French Polynesia,PYF,Non-African country or territory,1
+gender_edu_gap.csv,Georgia,GEO,Non-African country or territory,27
+gender_edu_gap.csv,Germany,DEU,Non-African country or territory,60
+gender_edu_gap.csv,Gibraltar,GIB,Non-African country or territory,2
+gender_edu_gap.csv,Greece,GRC,Non-African country or territory,67
+gender_edu_gap.csv,Grenada,GRD,Non-African country or territory,11
+gender_edu_gap.csv,Guatemala,GTM,Non-African country or territory,54
+gender_edu_gap.csv,Guyana,GUY,Non-African country or territory,55
+gender_edu_gap.csv,Haiti,HTI,Non-African country or territory,37
+gender_edu_gap.csv,High-income countries,(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Honduras,HND,Non-African country or territory,60
+gender_edu_gap.csv,Hong Kong,HKG,Non-African country or territory,60
+gender_edu_gap.csv,Hungary,HUN,Non-African country or territory,69
+gender_edu_gap.csv,Iceland,ISL,Non-African country or territory,66
+gender_edu_gap.csv,India,IND,Non-African country or territory,65
+gender_edu_gap.csv,Indonesia,IDN,Non-African country or territory,64
+gender_edu_gap.csv,Iran,IRN,Non-African country or territory,64
+gender_edu_gap.csv,Iraq,IRQ,Non-African country or territory,47
+gender_edu_gap.csv,Ireland,IRL,Non-African country or territory,69
+gender_edu_gap.csv,Israel,ISR,Non-African country or territory,30
+gender_edu_gap.csv,Italy,ITA,Non-African country or territory,69
+gender_edu_gap.csv,Jamaica,JAM,Non-African country or territory,59
+gender_edu_gap.csv,Japan,JPN,Non-African country or territory,52
+gender_edu_gap.csv,Jordan,JOR,Non-African country or territory,66
+gender_edu_gap.csv,Kazakhstan,KAZ,Non-African country or territory,19
+gender_edu_gap.csv,Kiribati,KIR,Non-African country or territory,7
+gender_edu_gap.csv,Kuwait,KWT,Non-African country or territory,67
+gender_edu_gap.csv,Kyrgyzstan,KGZ,Non-African country or territory,29
+gender_edu_gap.csv,Laos,LAO,Non-African country or territory,34
+gender_edu_gap.csv,Latin America and Caribbean (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Latvia,LVA,Non-African country or territory,32
+gender_edu_gap.csv,Lebanon,LBN,Non-African country or territory,1
+gender_edu_gap.csv,Liechtenstein,LIE,Non-African country or territory,17
+gender_edu_gap.csv,Lithuania,LTU,Non-African country or territory,32
+gender_edu_gap.csv,Low-income countries,(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Lower-middle-income countries,(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Luxembourg,LUX,Non-African country or territory,60
+gender_edu_gap.csv,Macao,MAC,Non-African country or territory,30
+gender_edu_gap.csv,Malaysia,MYS,Non-African country or territory,60
+gender_edu_gap.csv,Maldives,MDV,Non-African country or territory,11
+gender_edu_gap.csv,Malta,MLT,Non-African country or territory,69
+gender_edu_gap.csv,Marshall Islands,MHL,Non-African country or territory,7
+gender_edu_gap.csv,Mauritius,MUS,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),67
+gender_edu_gap.csv,Mexico,MEX,Non-African country or territory,61
+gender_edu_gap.csv,Micronesia (country),FSM,Non-African country or territory,2
+gender_edu_gap.csv,Middle East and North Africa (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Middle-income countries,(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Moldova,MDA,Non-African country or territory,22
+gender_edu_gap.csv,Mongolia,MNG,Non-African country or territory,27
+gender_edu_gap.csv,Montenegro,MNE,Non-African country or territory,20
+gender_edu_gap.csv,Myanmar,MMR,Non-African country or territory,55
+gender_edu_gap.csv,Nauru,NRU,Non-African country or territory,4
+gender_edu_gap.csv,Nepal,NPL,Non-African country or territory,57
+gender_edu_gap.csv,Netherlands,NLD,Non-African country or territory,66
+gender_edu_gap.csv,New Zealand,NZL,Non-African country or territory,54
+gender_edu_gap.csv,Nicaragua,NIC,Non-African country or territory,63
+gender_edu_gap.csv,North America,(none),Aggregate / region (not a country),33
+gender_edu_gap.csv,North America (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,North Korea,PRK,Non-African country or territory,3
+gender_edu_gap.csv,North Macedonia,MKD,Non-African country or territory,30
+gender_edu_gap.csv,Norway,NOR,Non-African country or territory,69
+gender_edu_gap.csv,Oceania,(none),Aggregate / region (not a country),33
+gender_edu_gap.csv,Oman,OMN,Non-African country or territory,36
+gender_edu_gap.csv,Pakistan,PAK,Non-African country or territory,56
+gender_edu_gap.csv,Palau,PLW,Non-African country or territory,4
+gender_edu_gap.csv,Palestine,PSE,Non-African country or territory,26
+gender_edu_gap.csv,Panama,PAN,Non-African country or territory,61
+gender_edu_gap.csv,Papua New Guinea,PNG,Non-African country or territory,8
+gender_edu_gap.csv,Paraguay,PRY,Non-African country or territory,60
+gender_edu_gap.csv,Peru,PER,Non-African country or territory,56
+gender_edu_gap.csv,Philippines,PHL,Non-African country or territory,63
+gender_edu_gap.csv,Poland,POL,Non-African country or territory,69
+gender_edu_gap.csv,Portugal,PRT,Non-African country or territory,65
+gender_edu_gap.csv,Puerto Rico,PRI,Non-African country or territory,10
+gender_edu_gap.csv,Qatar,QAT,Non-African country or territory,37
+gender_edu_gap.csv,Reunion,REU,AFRICAN TERRITORY (not a UN member state) - see finding F1,33
+gender_edu_gap.csv,Romania,ROU,Non-African country or territory,69
+gender_edu_gap.csv,Russia,RUS,Non-African country or territory,57
+gender_edu_gap.csv,Saint Kitts and Nevis,KNA,Non-African country or territory,21
+gender_edu_gap.csv,Saint Lucia,LCA,Non-African country or territory,28
+gender_edu_gap.csv,Saint Vincent and the Grenadines,VCT,Non-African country or territory,20
+gender_edu_gap.csv,Samoa,WSM,Non-African country or territory,18
+gender_edu_gap.csv,San Marino,SMR,Non-African country or territory,16
+gender_edu_gap.csv,Saudi Arabia,SAU,Non-African country or territory,34
+gender_edu_gap.csv,Serbia,SRB,Non-African country or territory,54
+gender_edu_gap.csv,Seychelles,SYC,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),27
+gender_edu_gap.csv,Singapore,SGP,Non-African country or territory,5
+gender_edu_gap.csv,Sint Maarten (Dutch part),SXM,Non-African country or territory,3
+gender_edu_gap.csv,Slovakia,SVK,Non-African country or territory,28
+gender_edu_gap.csv,Slovenia,SVN,Non-African country or territory,36
+gender_edu_gap.csv,Solomon Islands,SLB,Non-African country or territory,9
+gender_edu_gap.csv,South America,(none),Aggregate / region (not a country),33
+gender_edu_gap.csv,South Asia (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,South Korea,KOR,Non-African country or territory,69
+gender_edu_gap.csv,Spain,ESP,Non-African country or territory,69
+gender_edu_gap.csv,Sri Lanka,LKA,Non-African country or territory,53
+gender_edu_gap.csv,Sub-Saharan Africa (WB),(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Suriname,SUR,Non-African country or territory,21
+gender_edu_gap.csv,Sweden,SWE,Non-African country or territory,69
+gender_edu_gap.csv,Switzerland,CHE,Non-African country or territory,68
+gender_edu_gap.csv,Syria,SYR,Non-African country or territory,66
+gender_edu_gap.csv,Taiwan,TWN,Non-African country or territory,33
+gender_edu_gap.csv,Tajikistan,TJK,Non-African country or territory,19
+gender_edu_gap.csv,Thailand,THA,Non-African country or territory,57
+gender_edu_gap.csv,Tonga,TON,Non-African country or territory,14
+gender_edu_gap.csv,Trinidad and Tobago,TTO,Non-African country or territory,54
+gender_edu_gap.csv,Turkey,TUR,Non-African country or territory,68
+gender_edu_gap.csv,Turkmenistan,TKM,Non-African country or territory,3
+gender_edu_gap.csv,Turks and Caicos Islands,TCA,Non-African country or territory,2
+gender_edu_gap.csv,Tuvalu,TUV,Non-African country or territory,4
+gender_edu_gap.csv,Ukraine,UKR,Non-African country or territory,18
+gender_edu_gap.csv,United Arab Emirates,ARE,Non-African country or territory,20
+gender_edu_gap.csv,United Kingdom,GBR,Non-African country or territory,69
+gender_edu_gap.csv,United States,USA,Non-African country or territory,58
+gender_edu_gap.csv,Upper-middle-income countries,(none),Aggregate / region (not a country),36
+gender_edu_gap.csv,Uruguay,URY,Non-African country or territory,62
+gender_edu_gap.csv,Uzbekistan,UZB,Non-African country or territory,23
+gender_edu_gap.csv,Vanuatu,VUT,Non-African country or territory,10
+gender_edu_gap.csv,Venezuela,VEN,Non-African country or territory,56
+gender_edu_gap.csv,Vietnam,VNM,Non-African country or territory,18
+gender_edu_gap.csv,World,OWID_WRL,Aggregate / region (not a country),69
+gender_edu_gap.csv,Yemen,YEM,Non-African country or territory,48
+children-not-in-school.csv,Albania,ALB,Non-African country or territory,20
+children-not-in-school.csv,Andorra,AND,Non-African country or territory,23
+children-not-in-school.csv,Anguilla,AIA,Non-African country or territory,15
+children-not-in-school.csv,Antigua and Barbuda,ATG,Non-African country or territory,7
+children-not-in-school.csv,Argentina,ARG,Non-African country or territory,26
+children-not-in-school.csv,Armenia,ARM,Non-African country or territory,10
+children-not-in-school.csv,Aruba,ABW,Non-African country or territory,14
+children-not-in-school.csv,Australia,AUS,Non-African country or territory,22
+children-not-in-school.csv,Austria,AUT,Non-African country or territory,24
+children-not-in-school.csv,Azerbaijan,AZE,Non-African country or territory,25
+children-not-in-school.csv,Bahamas,BHS,Non-African country or territory,12
+children-not-in-school.csv,Bahrain,BHR,Non-African country or territory,19
+children-not-in-school.csv,Bangladesh,BGD,Non-African country or territory,4
+children-not-in-school.csv,Barbados,BRB,Non-African country or territory,24
+children-not-in-school.csv,Belarus,BLR,Non-African country or territory,24
+children-not-in-school.csv,Belgium,BEL,Non-African country or territory,23
+children-not-in-school.csv,Belize,BLZ,Non-African country or territory,25
+children-not-in-school.csv,Bermuda,BMU,Non-African country or territory,2
+children-not-in-school.csv,Bhutan,BTN,Non-African country or territory,8
+children-not-in-school.csv,Bolivia,BOL,Non-African country or territory,27
+children-not-in-school.csv,Bosnia and Herzegovina,BIH,Non-African country or territory,11
+children-not-in-school.csv,Brazil,BRA,Non-African country or territory,12
+children-not-in-school.csv,British Virgin Islands,VGB,Non-African country or territory,20
+children-not-in-school.csv,Brunei,BRN,Non-African country or territory,19
+children-not-in-school.csv,Bulgaria,BGR,Non-African country or territory,24
+children-not-in-school.csv,Cambodia,KHM,Non-African country or territory,18
+children-not-in-school.csv,Canada,CAN,Non-African country or territory,6
+children-not-in-school.csv,Cayman Islands,CYM,Non-African country or territory,16
+children-not-in-school.csv,Chile,CHL,Non-African country or territory,18
+children-not-in-school.csv,Colombia,COL,Non-African country or territory,20
+children-not-in-school.csv,Cook Islands,COK,Non-African country or territory,12
+children-not-in-school.csv,Costa Rica,CRI,Non-African country or territory,14
+children-not-in-school.csv,Croatia,HRV,Non-African country or territory,21
+children-not-in-school.csv,Cuba,CUB,Non-African country or territory,25
+children-not-in-school.csv,Curacao,CUW,Non-African country or territory,3
+children-not-in-school.csv,Cyprus,CYP,Non-African country or territory,24
+children-not-in-school.csv,Czechia,CZE,Non-African country or territory,23
+children-not-in-school.csv,Denmark,DNK,Non-African country or territory,23
+children-not-in-school.csv,Dominica,DMA,Non-African country or territory,9
+children-not-in-school.csv,Dominican Republic,DOM,Non-African country or territory,25
+children-not-in-school.csv,East Timor,TLS,Non-African country or territory,8
+children-not-in-school.csv,Ecuador,ECU,Non-African country or territory,16
+children-not-in-school.csv,El Salvador,SLV,Non-African country or territory,25
+children-not-in-school.csv,Estonia,EST,Non-African country or territory,15
+children-not-in-school.csv,Fiji,FJI,Non-African country or territory,12
+children-not-in-school.csv,Finland,FIN,Non-African country or territory,24
+children-not-in-school.csv,France,FRA,Non-African country or territory,24
+children-not-in-school.csv,Georgia,GEO,Non-African country or territory,4
+children-not-in-school.csv,Germany,DEU,Non-African country or territory,24
+children-not-in-school.csv,Gibraltar,GIB,Non-African country or territory,7
+children-not-in-school.csv,Greece,GRC,Non-African country or territory,22
+children-not-in-school.csv,Grenada,GRD,Non-African country or territory,17
+children-not-in-school.csv,Guatemala,GTM,Non-African country or territory,25
+children-not-in-school.csv,Guyana,GUY,Non-African country or territory,10
+children-not-in-school.csv,Haiti,HTI,Non-African country or territory,1
+children-not-in-school.csv,Honduras,HND,Non-African country or territory,22
+children-not-in-school.csv,Hong Kong,HKG,Non-African country or territory,23
+children-not-in-school.csv,Hungary,HUN,Non-African country or territory,24
+children-not-in-school.csv,Iceland,ISL,Non-African country or territory,26
+children-not-in-school.csv,India,IND,Non-African country or territory,5
+children-not-in-school.csv,Indonesia,IDN,Non-African country or territory,15
+children-not-in-school.csv,Iran,IRN,Non-African country or territory,7
+children-not-in-school.csv,Iraq,IRQ,Non-African country or territory,5
+children-not-in-school.csv,Ireland,IRL,Non-African country or territory,12
+children-not-in-school.csv,Israel,ISR,Non-African country or territory,24
+children-not-in-school.csv,Italy,ITA,Non-African country or territory,23
+children-not-in-school.csv,Jamaica,JAM,Non-African country or territory,11
+children-not-in-school.csv,Japan,JPN,Non-African country or territory,11
+children-not-in-school.csv,Jordan,JOR,Non-African country or territory,19
+children-not-in-school.csv,Kazakhstan,KAZ,Non-African country or territory,22
+children-not-in-school.csv,Kiribati,KIR,Non-African country or territory,3
+children-not-in-school.csv,Kuwait,KWT,Non-African country or territory,19
+children-not-in-school.csv,Kyrgyzstan,KGZ,Non-African country or territory,26
+children-not-in-school.csv,Laos,LAO,Non-African country or territory,27
+children-not-in-school.csv,Latvia,LVA,Non-African country or territory,22
+children-not-in-school.csv,Lebanon,LBN,Non-African country or territory,26
+children-not-in-school.csv,Liechtenstein,LIE,Non-African country or territory,18
+children-not-in-school.csv,Lithuania,LTU,Non-African country or territory,24
+children-not-in-school.csv,Luxembourg,LUX,Non-African country or territory,21
+children-not-in-school.csv,Macao,MAC,Non-African country or territory,24
+children-not-in-school.csv,Malaysia,MYS,Non-African country or territory,21
+children-not-in-school.csv,Maldives,MDV,Non-African country or territory,23
+children-not-in-school.csv,Malta,MLT,Non-African country or territory,13
+children-not-in-school.csv,Marshall Islands,MHL,Non-African country or territory,10
+children-not-in-school.csv,Mauritius,MUS,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),26
+children-not-in-school.csv,Mexico,MEX,Non-African country or territory,25
+children-not-in-school.csv,Micronesia (country),FSM,Non-African country or territory,9
+children-not-in-school.csv,Moldova,MDA,Non-African country or territory,13
+children-not-in-school.csv,Monaco,MCO,Non-African country or territory,2
+children-not-in-school.csv,Mongolia,MNG,Non-African country or territory,18
+children-not-in-school.csv,Montenegro,MNE,Non-African country or territory,14
+children-not-in-school.csv,Montserrat,MSR,Non-African country or territory,17
+children-not-in-school.csv,Myanmar,MMR,Non-African country or territory,7
+children-not-in-school.csv,Nauru,NRU,Non-African country or territory,10
+children-not-in-school.csv,Nepal,NPL,Non-African country or territory,11
+children-not-in-school.csv,Netherlands,NLD,Non-African country or territory,11
+children-not-in-school.csv,New Zealand,NZL,Non-African country or territory,11
+children-not-in-school.csv,Nicaragua,NIC,Non-African country or territory,11
+children-not-in-school.csv,Niue,NIU,Non-African country or territory,10
+children-not-in-school.csv,North Macedonia,MKD,Non-African country or territory,23
+children-not-in-school.csv,Norway,NOR,Non-African country or territory,24
+children-not-in-school.csv,Oman,OMN,Non-African country or territory,14
+children-not-in-school.csv,Pakistan,PAK,Non-African country or territory,4
+children-not-in-school.csv,Palau,PLW,Non-African country or territory,4
+children-not-in-school.csv,Palestine,PSE,Non-African country or territory,24
+children-not-in-school.csv,Panama,PAN,Non-African country or territory,22
+children-not-in-school.csv,Papua New Guinea,PNG,Non-African country or territory,6
+children-not-in-school.csv,Paraguay,PRY,Non-African country or territory,20
+children-not-in-school.csv,Peru,PER,Non-African country or territory,27
+children-not-in-school.csv,Philippines,PHL,Non-African country or territory,18
+children-not-in-school.csv,Poland,POL,Non-African country or territory,22
+children-not-in-school.csv,Portugal,PRT,Non-African country or territory,23
+children-not-in-school.csv,Puerto Rico,PRI,Non-African country or territory,10
+children-not-in-school.csv,Qatar,QAT,Non-African country or territory,22
+children-not-in-school.csv,Romania,ROU,Non-African country or territory,23
+children-not-in-school.csv,Russia,RUS,Non-African country or territory,15
+children-not-in-school.csv,Saint Helena,SHN,AFRICAN TERRITORY (not a UN member state) - see finding F1,1
+children-not-in-school.csv,Saint Kitts and Nevis,KNA,Non-African country or territory,7
+children-not-in-school.csv,Saint Lucia,LCA,Non-African country or territory,23
+children-not-in-school.csv,Saint Vincent and the Grenadines,VCT,Non-African country or territory,7
+children-not-in-school.csv,Samoa,WSM,Non-African country or territory,17
+children-not-in-school.csv,San Marino,SMR,Non-African country or territory,14
+children-not-in-school.csv,Saudi Arabia,SAU,Non-African country or territory,11
+children-not-in-school.csv,Serbia,SRB,Non-African country or territory,17
+children-not-in-school.csv,Seychelles,SYC,AFRICAN UN MEMBER STATE with no polygon (kept separately in Phase 3),25
+children-not-in-school.csv,Singapore,SGP,Non-African country or territory,6
+children-not-in-school.csv,Sint Maarten (Dutch part),SXM,Non-African country or territory,1
+children-not-in-school.csv,Slovakia,SVK,Non-African country or territory,24
+children-not-in-school.csv,Slovenia,SVN,Non-African country or territory,23
+children-not-in-school.csv,Solomon Islands,SLB,Non-African country or territory,8
+children-not-in-school.csv,South Korea,KOR,Non-African country or territory,12
+children-not-in-school.csv,Spain,ESP,Non-African country or territory,12
+children-not-in-school.csv,Sri Lanka,LKA,Non-African country or territory,10
+children-not-in-school.csv,Suriname,SUR,Non-African country or territory,17
+children-not-in-school.csv,Sweden,SWE,Non-African country or territory,24
+children-not-in-school.csv,Switzerland,CHE,Non-African country or territory,25
+children-not-in-school.csv,Syria,SYR,Non-African country or territory,20
+children-not-in-school.csv,Tajikistan,TJK,Non-African country or territory,19
+children-not-in-school.csv,Thailand,THA,Non-African country or territory,18
+children-not-in-school.csv,Tokelau,TKL,Non-African country or territory,7
+children-not-in-school.csv,Tonga,TON,Non-African country or territory,7
+children-not-in-school.csv,Trinidad and Tobago,TTO,Non-African country or territory,10
+children-not-in-school.csv,Turkey,TUR,Non-African country or territory,20
+children-not-in-school.csv,Turkmenistan,TKM,Non-African country or territory,1
+children-not-in-school.csv,Turks and Caicos Islands,TCA,Non-African country or territory,16
+children-not-in-school.csv,Tuvalu,TUV,Non-African country or territory,8
+children-not-in-school.csv,Ukraine,UKR,Non-African country or territory,9
+children-not-in-school.csv,United Arab Emirates,ARE,Non-African country or territory,15
+children-not-in-school.csv,United Kingdom,GBR,Non-African country or territory,24
+children-not-in-school.csv,United States,USA,Non-African country or territory,9
+children-not-in-school.csv,Uruguay,URY,Non-African country or territory,17
+children-not-in-school.csv,Uzbekistan,UZB,Non-African country or territory,17
+children-not-in-school.csv,Vanuatu,VUT,Non-African country or territory,6
+children-not-in-school.csv,Venezuela,VEN,Non-African country or territory,20
+children-not-in-school.csv,Vietnam,VNM,Non-African country or territory,20
+children-not-in-school.csv,Yemen,YEM,Non-African country or territory,5

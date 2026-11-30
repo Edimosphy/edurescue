@@ -1,0 +1,284 @@
+test_id,category,check,status,detail,passed
+INT-1,phase3-integrity,BEFORE Phase 4 run: every pre-Phase-4 file equals its frozen SHA-256 (only the approved README update may differ),PASSED,"45 unchanged, 1 approved doc update, of 46",True
+P3-01,phase3-rerun,[C1] Observation count per indicator equals non-blank cells in raw files (54 map countries),PASSED,all 12 indicators match,True
+P3-02,phase3-rerun,"[C1] No duplicate (iso3, indicator, year) rows",PASSED,,True
+P3-03,phase3-rerun,[C1] Every ISO3 in observations is in the master list,PASSED,,True
+P3-04,phase3-rerun,"[C1] Accounting reconciles: observed cells + blank cells = source rows, for every indicator",PASSED,,True
+P3-05,phase3-rerun,"[C2] Mauritius/Seychelles file holds every non-blank raw observation, values identical",PASSED,497 rows in file vs 497 in raw; problems: none,True
+P3-06,phase3-rerun,"[C2] Unmapped file contains only MUS and SYC, and they are absent from the main tables",PASSED,,True
+P3-07,phase3-rerun,[C2] Unmapped observation count is 497 as approved,PASSED,497 rows,True
+P3-08,phase3-rerun,[C3] Every value in the observations table is identical to its raw value,PASSED,0 differences,True
+P3-09,phase3-rerun,[C3] Raw files unchanged by the pipeline (SHA-256 before = after),PASSED,6 files,True
+P3-10,phase3-rerun,"[C4] Zero values per indicator equal the raw zero count (none removed, none added)",PASSED,1411 zeros preserved,True
+P3-11,phase3-rerun,[C4] Flagged zeros are still present in the observations table (flagging does not exclude),PASSED,"1407 flagged for review, 0 excluded",True
+P3-12,phase3-rerun,[C5] Per file: mapped rows + logged removed rows = total source rows,PASSED,,True
+P3-13,phase3-rerun,[C5] Every logged removal has a non-empty reason,PASSED,752 log lines,True
+P3-14,phase3-rerun,[C6] Latest table uses the true latest year of each country and indicator,PASSED,,True
+P3-15,phase3-rerun,[C6] Every latest row (year and value) exists unchanged in the observations table,PASSED,,True
+P3-16,phase3-rerun,"[C6] Every value in the wide table has an observation year beside it, and no gap is filled",PASSED,,True
+P3-17,phase3-rerun,[C7] Derived total exists exactly for the country-years where male and female are both present,PASSED,348 derived vs 348 eligible,True
+P3-18,phase3-rerun,[C7] Derived total equals male + female,PASSED,,True
+P3-19,phase3-rerun,[C7] Derived rows are labelled derived (status and flag),PASSED,,True
+P3-20,phase3-rerun,[C7] Country-years with only one sex reported have no derived total,PASSED,1 partial country-year(s),True
+P3-21,phase3-rerun,[G] Gender same-year pairs: each pair's female and male values come from the same country and year,PASSED,151 pairs; 11 cannot be calculated,True
+P3-22,phase3-rerun,[G] Latest years per indicator were NOT aligned by discarding data (each indicator keeps its own latest year),PASSED,,True
+P3-23,phase3-rerun,[G] Master list: 54 unique ISO3 codes (52 UN states + ESH + MYT),PASSED,,True
+P3-24,phase3-rerun,[G] All units carry a status and none is marked verified,PASSED,"9 provisional, 4 header-stated; 0 verified",True
+P3-25,phase3-rerun,[G] Percent indicators within 0-100 and counts non-negative,PASSED,,True
+P3-26,phase3-rerun,[G] Pre-primary indicator is the only unverified one,PASSED,,True
+P3-27,phase3-rerun,[G] No retention/infrastructure indicators exist,PASSED,,True
+P3-REPRO,phase3-rerun,"Re-running the real Phase 3 pipeline in a temporary copy gives 27/27 checks and equivalent outputs (byte-identical, or identical after converting CRLF to LF only)",PASSED,"27/27 checks passed.; 19 files compared: 0 byte-identical, 19 equivalent apart from line endings, 0 different/missing/extra; details: data/phase4/phase3_reproduction_audit.csv",True
+GEO-1,geojson,GeoJSON is a FeatureCollection with exactly 54 features,PASSED,54 features,True
+GEO-2,geojson,"All 54 features pass every hard check (Feature object, properties, geometry, iso_a3 format/unique/not placeholder, allowed type, numeric finite coordinates, lon/lat ranges, closed rings, >=4 positions, non-zero area, in Phase 3 master)",PASSED,54/54,True
+GEO-3,geojson,"properties.iso_a3: 54 unique, 3 uppercase letters, none is the placeholder -99",PASSED,,True
+GEO-4,geojson,Geometry types are only Polygon (31) and MultiPolygon (23),PASSED,"{'Polygon': 31, 'MultiPolygon': 23}",True
+GEO-5,geojson,All coordinates are finite numbers inside longitude -180..180 and latitude -90..90,PASSED,"56,161 positions checked",True
+GEO-6,geojson,Every polygon ring is closed (first = last position) and has at least 4 positions,PASSED,124 rings,True
+GEO-7,geojson,No feature spans more than 180 degrees of longitude in a single ring (no antimeridian problem),PASSED,,True
+GEO-8,geojson,All features lie inside a generous Africa sanity box,PASSED,,True
+GEO-9,geojson-topology,Topology library status: RUN with shapely 2.2.0,PASSED,,True
+GEO-10,geojson-topology,Every feature geometry is topologically valid (shapely),PASSED,54/54 valid,True
+GEO-11,geojson-topology,No two features overlap (area above 1e-6 square degrees),PASSED,0 overlapping pairs,True
+GEO-12,geojson,Phase 3 master list and GeoJSON hold the same 54 ISO3 codes,PASSED,,True
+MAT-1,code-matching,Every ISO3 in every Phase 3 table (except the unmapped file) is a GeoJSON feature,PASSED,,True
+MAT-2,code-matching,The only codes outside the GeoJSON in the unmapped file are MUS and SYC,PASSED,,True
+MAT-3,code-matching,"No ISO3 code in any Phase 3 table is blank, lower-case or padded",PASSED,,True
+MAT-4,code-matching,"Original csv files re-read independently: non-blank counts equal Phase 3 per indicator (11,011 mapped; 497 MUS/SYC)",PASSED,11011 / 497,True
+MAT-5,code-matching,"Headline counts equal the approved figures (11,011 supplied mapped; 348 derived; 497 MUS/SYC; 11,508 African non-blank)",PASSED,"{'supplied_mapped': 11011, 'derived': 348, 'unmapped_mus_syc': 497, 'total_nonblank_african': 11508, 'geojson_features': 54}",True
+MAT-6,code-matching,52 of 54 features carry observations; ESH and MYT carry none in any Phase 3 table,PASSED,52 countries with data,True
+AUD-1,unmapped,MUS and SYC have no polygon and are absent from every main Phase 3 table,PASSED,,True
+AUD-2,unmapped,MUS (360) and SYC (137) observations are all present in the unmapped file,PASSED,"{'MUS': 360, 'SYC': 137}",True
+AUD-3,classification,ESH and MYT are non-UN features in both GeoJSON and Phase 3; 52 sovereign states; all 54 continent Africa,PASSED,,True
+AUD-4,classification,Map names equal Phase 3 country names for all 54 features,PASSED,,True
+AUD-5,coverage,Coverage audit covers 54 features + MUS + SYC (56 countries x 13 indicators),PASSED,,True
+E01-F1,map-figure,"E01 lays 2020: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E01-F2,map-data,E01 lays 2020: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,44 countries with data; 0 mismatching country codes,True
+E01-F3,map-zero-vs-missing,E01 lays 2020: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 10 missing,True
+E01-F4,map-year,E01 lays 2020: exact-year map uses only year 2020,PASSED,[2020],True
+E01-F5,map-unverified,E01 lays 2020: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E01-R1,browser-render,E01 lays 2020: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E01-R2,browser-render,E01 lays 2020: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [10, 44] vs expected [10, 44]",True
+E01-R3,browser-render,E01 lays 2020: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E01-R4,browser-render,E01 lays 2020: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E01-R6,browser-render,E01 lays 2020: screenshot saved and is not blank,PASSED,24% of pixels non-white,True
+E02-F1,map-figure,"E02 lays 2010: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E02-F2,map-data,E02 lays 2010: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,23 countries with data; 0 mismatching country codes,True
+E02-F3,map-zero-vs-missing,E02 lays 2010: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 31 missing,True
+E02-F4,map-year,E02 lays 2010: exact-year map uses only year 2010,PASSED,[2010],True
+E02-F5,map-unverified,E02 lays 2010: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E02-R1,browser-render,E02 lays 2010: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E02-R2,browser-render,E02 lays 2010: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [23, 31] vs expected [23, 31]",True
+E02-R3,browser-render,E02 lays 2010: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E02-R4,browser-render,E02 lays 2010: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E02-R6,browser-render,E02 lays 2010: screenshot saved and is not blank,PASSED,24% of pixels non-white,True
+E03-F1,map-figure,"E03 no_formal_education_share 2015: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E03-F2,map-data,E03 no_formal_education_share 2015: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,44 countries with data; 0 mismatching country codes,True
+E03-F3,map-zero-vs-missing,E03 no_formal_education_share 2015: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 10 missing,True
+E03-F4,map-year,E03 no_formal_education_share 2015: exact-year map uses only year 2015,PASSED,[2015],True
+E03-F5,map-unverified,E03 no_formal_education_share 2015: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E03-R1,browser-render,E03 no_formal_education_share 2015: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E03-R2,browser-render,E03 no_formal_education_share 2015: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [10, 44] vs expected [10, 44]",True
+E03-R3,browser-render,E03 no_formal_education_share 2015: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E03-R4,browser-render,E03 no_formal_education_share 2015: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E03-R6,browser-render,E03 no_formal_education_share 2015: screenshot saved and is not blank,PASSED,26% of pixels non-white,True
+E04-F1,map-figure,"E04 no_formal_education_share 2020: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E04-F2,map-data,E04 no_formal_education_share 2020: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,44 countries with data; 0 mismatching country codes,True
+E04-F3,map-zero-vs-missing,E04 no_formal_education_share 2020: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 10 missing,True
+E04-F4,map-year,E04 no_formal_education_share 2020: exact-year map uses only year 2020,PASSED,[2020],True
+E04-F5,map-unverified,E04 no_formal_education_share 2020: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E04-R1,browser-render,E04 no_formal_education_share 2020: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E04-R2,browser-render,E04 no_formal_education_share 2020: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [10, 44] vs expected [10, 44]",True
+E04-R3,browser-render,E04 no_formal_education_share 2020: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E04-R4,browser-render,E04 no_formal_education_share 2020: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E04-R6,browser-render,E04 no_formal_education_share 2020: screenshot saved and is not blank,PASSED,26% of pixels non-white,True
+E05-F1,map-figure,"E05 net_enrolment_primary_female 2000: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E05-F2,map-data,E05 net_enrolment_primary_female 2000: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,31 countries with data; 0 mismatching country codes,True
+E05-F3,map-zero-vs-missing,E05 net_enrolment_primary_female 2000: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 23 missing,True
+E05-F4,map-year,E05 net_enrolment_primary_female 2000: exact-year map uses only year 2000,PASSED,[2000],True
+E05-F5,map-unverified,E05 net_enrolment_primary_female 2000: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E05-R1,browser-render,E05 net_enrolment_primary_female 2000: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E05-R2,browser-render,E05 net_enrolment_primary_female 2000: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [23, 31] vs expected [23, 31]",True
+E05-R3,browser-render,E05 net_enrolment_primary_female 2000: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E05-R4,browser-render,E05 net_enrolment_primary_female 2000: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E05-R6,browser-render,E05 net_enrolment_primary_female 2000: screenshot saved and is not blank,PASSED,26% of pixels non-white,True
+E06-F1,map-figure,"E06 net_enrolment_primary_female 1820: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E06-F2,map-data,E06 net_enrolment_primary_female 1820: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,27 countries with data; 0 mismatching country codes,True
+E06-F3,map-zero-vs-missing,E06 net_enrolment_primary_female 1820: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,15 genuine zeros; 27 missing,True
+E06-F4,map-year,E06 net_enrolment_primary_female 1820: exact-year map uses only year 1820,PASSED,[1820],True
+E06-F5,map-unverified,E06 net_enrolment_primary_female 1820: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E06-R1,browser-render,E06 net_enrolment_primary_female 1820: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E06-R2,browser-render,E06 net_enrolment_primary_female 1820: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [12, 15, 27] vs expected [12, 15, 27]",True
+E06-R3,browser-render,E06 net_enrolment_primary_female 1820: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E06-R4,browser-render,E06 net_enrolment_primary_female 1820: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E06-R6,browser-render,E06 net_enrolment_primary_female 1820: screenshot saved and is not blank,PASSED,26% of pixels non-white,True
+E07-F1,map-figure,"E07 gross_enrolment_tertiary_female 1900: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E07-F2,map-data,E07 gross_enrolment_tertiary_female 1900: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,27 countries with data; 0 mismatching country codes,True
+E07-F3,map-zero-vs-missing,E07 gross_enrolment_tertiary_female 1900: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,25 genuine zeros; 27 missing,True
+E07-F4,map-year,E07 gross_enrolment_tertiary_female 1900: exact-year map uses only year 1900,PASSED,[1900],True
+E07-F5,map-unverified,E07 gross_enrolment_tertiary_female 1900: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E07-R1,browser-render,E07 gross_enrolment_tertiary_female 1900: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E07-R2,browser-render,E07 gross_enrolment_tertiary_female 1900: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [2, 25, 27] vs expected [2, 25, 27]",True
+E07-R3,browser-render,E07 gross_enrolment_tertiary_female 1900: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E07-R4,browser-render,E07 gross_enrolment_tertiary_female 1900: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E07-R6,browser-render,E07 gross_enrolment_tertiary_female 1900: screenshot saved and is not blank,PASSED,26% of pixels non-white,True
+E08-F1,map-figure,"E08 oos_children_total 2015: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+E08-F2,map-data,E08 oos_children_total 2015: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,17 countries with data; 0 mismatching country codes,True
+E08-F3,map-zero-vs-missing,E08 oos_children_total 2015: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 37 missing,True
+E08-F4,map-year,E08 oos_children_total 2015: exact-year map uses only year 2015,PASSED,[2015],True
+E08-F5,map-unverified,E08 oos_children_total 2015: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+E08-R1,browser-render,E08 oos_children_total 2015: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+E08-R2,browser-render,E08 oos_children_total 2015: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [17, 37] vs expected [17, 37]",True
+E08-R3,browser-render,E08 oos_children_total 2015: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+E08-R4,browser-render,E08 oos_children_total 2015: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+E08-R6,browser-render,E08 oos_children_total 2015: screenshot saved and is not blank,PASSED,27% of pixels non-white,True
+L01-F1,map-figure,"L01 no_formal_education_share latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L01-F2,map-data,L01 no_formal_education_share latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,44 countries with data; 0 mismatching country codes,True
+L01-F3,map-zero-vs-missing,L01 no_formal_education_share latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 10 missing,True
+L01-F4,map-year,L01 no_formal_education_share latest: every observed country shows its own actual year; title says years differ,PASSED,44 year labels,True
+L01-F5,map-unverified,L01 no_formal_education_share latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L01-R1,browser-render,L01 no_formal_education_share latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L01-R2,browser-render,L01 no_formal_education_share latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [10, 44] vs expected [10, 44]",True
+L01-R3,browser-render,L01 no_formal_education_share latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L01-R4,browser-render,L01 no_formal_education_share latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L01-R5,browser-render,L01 no_formal_education_share latest: year labels visible in the rendered page equal the data years,PASSED,44 labels,True
+L01-R6,browser-render,L01 no_formal_education_share latest: screenshot saved and is not blank,PASSED,27% of pixels non-white,True
+L02-F1,map-figure,"L02 some_formal_education_share latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L02-F2,map-data,L02 some_formal_education_share latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,44 countries with data; 0 mismatching country codes,True
+L02-F3,map-zero-vs-missing,L02 some_formal_education_share latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 10 missing,True
+L02-F4,map-year,L02 some_formal_education_share latest: every observed country shows its own actual year; title says years differ,PASSED,44 year labels,True
+L02-F5,map-unverified,L02 some_formal_education_share latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L02-R1,browser-render,L02 some_formal_education_share latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L02-R2,browser-render,L02 some_formal_education_share latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [10, 44] vs expected [10, 44]",True
+L02-R3,browser-render,L02 some_formal_education_share latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L02-R4,browser-render,L02 some_formal_education_share latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L02-R5,browser-render,L02 some_formal_education_share latest: year labels visible in the rendered page equal the data years,PASSED,44 labels,True
+L02-R6,browser-render,L02 some_formal_education_share latest: screenshot saved and is not blank,PASSED,27% of pixels non-white,True
+L03-F1,map-figure,"L03 lays latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L03-F2,map-data,L03 lays latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,44 countries with data; 0 mismatching country codes,True
+L03-F3,map-zero-vs-missing,L03 lays latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 10 missing,True
+L03-F4,map-year,L03 lays latest: every observed country shows its own actual year; title says years differ,PASSED,44 year labels,True
+L03-F5,map-unverified,L03 lays latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L03-R1,browser-render,L03 lays latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L03-R2,browser-render,L03 lays latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [10, 44] vs expected [10, 44]",True
+L03-R3,browser-render,L03 lays latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L03-R4,browser-render,L03 lays latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L03-R5,browser-render,L03 lays latest: year labels visible in the rendered page equal the data years,PASSED,44 labels,True
+L03-R6,browser-render,L03 lays latest: screenshot saved and is not blank,PASSED,26% of pixels non-white,True
+L04-F1,map-figure,"L04 oos_children_male latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L04-F2,map-data,L04 oos_children_male latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,43 countries with data; 0 mismatching country codes,True
+L04-F3,map-zero-vs-missing,L04 oos_children_male latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 11 missing,True
+L04-F4,map-year,L04 oos_children_male latest: every observed country shows its own actual year; title says years differ,PASSED,43 year labels,True
+L04-F5,map-unverified,L04 oos_children_male latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L04-R1,browser-render,L04 oos_children_male latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L04-R2,browser-render,L04 oos_children_male latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [11, 43] vs expected [11, 43]",True
+L04-R3,browser-render,L04 oos_children_male latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L04-R4,browser-render,L04 oos_children_male latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L04-R5,browser-render,L04 oos_children_male latest: year labels visible in the rendered page equal the data years,PASSED,43 labels,True
+L04-R6,browser-render,L04 oos_children_male latest: screenshot saved and is not blank,PASSED,29% of pixels non-white,True
+L05-F1,map-figure,"L05 oos_children_female latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L05-F2,map-data,L05 oos_children_female latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,43 countries with data; 0 mismatching country codes,True
+L05-F3,map-zero-vs-missing,L05 oos_children_female latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 11 missing,True
+L05-F4,map-year,L05 oos_children_female latest: every observed country shows its own actual year; title says years differ,PASSED,43 year labels,True
+L05-F5,map-unverified,L05 oos_children_female latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L05-R1,browser-render,L05 oos_children_female latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L05-R2,browser-render,L05 oos_children_female latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [11, 43] vs expected [11, 43]",True
+L05-R3,browser-render,L05 oos_children_female latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L05-R4,browser-render,L05 oos_children_female latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L05-R5,browser-render,L05 oos_children_female latest: year labels visible in the rendered page equal the data years,PASSED,43 labels,True
+L05-R6,browser-render,L05 oos_children_female latest: screenshot saved and is not blank,PASSED,29% of pixels non-white,True
+L06-F1,map-figure,"L06 net_enrolment_primary_female latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L06-F2,map-data,L06 net_enrolment_primary_female latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,51 countries with data; 0 mismatching country codes,True
+L06-F3,map-zero-vs-missing,L06 net_enrolment_primary_female latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 3 missing,True
+L06-F4,map-year,L06 net_enrolment_primary_female latest: every observed country shows its own actual year; title says years differ,PASSED,51 year labels,True
+L06-F5,map-unverified,L06 net_enrolment_primary_female latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L06-R1,browser-render,L06 net_enrolment_primary_female latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L06-R2,browser-render,L06 net_enrolment_primary_female latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [3, 51] vs expected [3, 51]",True
+L06-R3,browser-render,L06 net_enrolment_primary_female latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L06-R4,browser-render,L06 net_enrolment_primary_female latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L06-R5,browser-render,L06 net_enrolment_primary_female latest: year labels visible in the rendered page equal the data years,PASSED,51 labels,True
+L06-R6,browser-render,L06 net_enrolment_primary_female latest: screenshot saved and is not blank,PASSED,28% of pixels non-white,True
+L07-F1,map-figure,"L07 net_enrolment_primary_male latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L07-F2,map-data,L07 net_enrolment_primary_male latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,51 countries with data; 0 mismatching country codes,True
+L07-F3,map-zero-vs-missing,L07 net_enrolment_primary_male latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 3 missing,True
+L07-F4,map-year,L07 net_enrolment_primary_male latest: every observed country shows its own actual year; title says years differ,PASSED,51 year labels,True
+L07-F5,map-unverified,L07 net_enrolment_primary_male latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L07-R1,browser-render,L07 net_enrolment_primary_male latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L07-R2,browser-render,L07 net_enrolment_primary_male latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [3, 51] vs expected [3, 51]",True
+L07-R3,browser-render,L07 net_enrolment_primary_male latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L07-R4,browser-render,L07 net_enrolment_primary_male latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L07-R5,browser-render,L07 net_enrolment_primary_male latest: year labels visible in the rendered page equal the data years,PASSED,51 labels,True
+L07-R6,browser-render,L07 net_enrolment_primary_male latest: screenshot saved and is not blank,PASSED,28% of pixels non-white,True
+L08-F1,map-figure,"L08 net_enrolment_secondary_female latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L08-F2,map-data,L08 net_enrolment_secondary_female latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,48 countries with data; 0 mismatching country codes,True
+L08-F3,map-zero-vs-missing,L08 net_enrolment_secondary_female latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 6 missing,True
+L08-F4,map-year,L08 net_enrolment_secondary_female latest: every observed country shows its own actual year; title says years differ,PASSED,48 year labels,True
+L08-F5,map-unverified,L08 net_enrolment_secondary_female latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L08-R1,browser-render,L08 net_enrolment_secondary_female latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L08-R2,browser-render,L08 net_enrolment_secondary_female latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [6, 48] vs expected [6, 48]",True
+L08-R3,browser-render,L08 net_enrolment_secondary_female latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L08-R4,browser-render,L08 net_enrolment_secondary_female latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L08-R5,browser-render,L08 net_enrolment_secondary_female latest: year labels visible in the rendered page equal the data years,PASSED,48 labels,True
+L08-R6,browser-render,L08 net_enrolment_secondary_female latest: screenshot saved and is not blank,PASSED,28% of pixels non-white,True
+L09-F1,map-figure,"L09 net_enrolment_secondary_male latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L09-F2,map-data,L09 net_enrolment_secondary_male latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,48 countries with data; 0 mismatching country codes,True
+L09-F3,map-zero-vs-missing,L09 net_enrolment_secondary_male latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 6 missing,True
+L09-F4,map-year,L09 net_enrolment_secondary_male latest: every observed country shows its own actual year; title says years differ,PASSED,48 year labels,True
+L09-F5,map-unverified,L09 net_enrolment_secondary_male latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L09-R1,browser-render,L09 net_enrolment_secondary_male latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L09-R2,browser-render,L09 net_enrolment_secondary_male latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [6, 48] vs expected [6, 48]",True
+L09-R3,browser-render,L09 net_enrolment_secondary_male latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L09-R4,browser-render,L09 net_enrolment_secondary_male latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L09-R5,browser-render,L09 net_enrolment_secondary_male latest: year labels visible in the rendered page equal the data years,PASSED,48 labels,True
+L09-R6,browser-render,L09 net_enrolment_secondary_male latest: screenshot saved and is not blank,PASSED,28% of pixels non-white,True
+L10-F1,map-figure,"L10 gross_enrolment_tertiary_female latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L10-F2,map-data,L10 gross_enrolment_tertiary_female latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,52 countries with data; 0 mismatching country codes,True
+L10-F3,map-zero-vs-missing,L10 gross_enrolment_tertiary_female latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 2 missing,True
+L10-F4,map-year,L10 gross_enrolment_tertiary_female latest: every observed country shows its own actual year; title says years differ,PASSED,52 year labels,True
+L10-F5,map-unverified,L10 gross_enrolment_tertiary_female latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L10-R1,browser-render,L10 gross_enrolment_tertiary_female latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L10-R2,browser-render,L10 gross_enrolment_tertiary_female latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [2, 52] vs expected [2, 52]",True
+L10-R3,browser-render,L10 gross_enrolment_tertiary_female latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L10-R4,browser-render,L10 gross_enrolment_tertiary_female latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L10-R5,browser-render,L10 gross_enrolment_tertiary_female latest: year labels visible in the rendered page equal the data years,PASSED,52 labels,True
+L10-R6,browser-render,L10 gross_enrolment_tertiary_female latest: screenshot saved and is not blank,PASSED,28% of pixels non-white,True
+L11-F1,map-figure,"L11 gross_enrolment_tertiary_male latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L11-F2,map-data,L11 gross_enrolment_tertiary_male latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,52 countries with data; 0 mismatching country codes,True
+L11-F3,map-zero-vs-missing,L11 gross_enrolment_tertiary_male latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 2 missing,True
+L11-F4,map-year,L11 gross_enrolment_tertiary_male latest: every observed country shows its own actual year; title says years differ,PASSED,52 year labels,True
+L11-F5,map-unverified,L11 gross_enrolment_tertiary_male latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L11-R1,browser-render,L11 gross_enrolment_tertiary_male latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L11-R2,browser-render,L11 gross_enrolment_tertiary_male latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [2, 52] vs expected [2, 52]",True
+L11-R3,browser-render,L11 gross_enrolment_tertiary_male latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L11-R4,browser-render,L11 gross_enrolment_tertiary_male latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L11-R5,browser-render,L11 gross_enrolment_tertiary_male latest: year labels visible in the rendered page equal the data years,PASSED,52 labels,True
+L11-R6,browser-render,L11 gross_enrolment_tertiary_male latest: screenshot saved and is not blank,PASSED,28% of pixels non-white,True
+L12-F1,map-figure,"L12 pre_primary_age_UNVERIFIED latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L12-F2,map-data,L12 pre_primary_age_UNVERIFIED latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,45 countries with data; 0 mismatching country codes,True
+L12-F3,map-zero-vs-missing,L12 pre_primary_age_UNVERIFIED latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 9 missing,True
+L12-F4,map-year,L12 pre_primary_age_UNVERIFIED latest: every observed country shows its own actual year; title says years differ,PASSED,45 year labels,True
+L12-F5,map-unverified,L12 pre_primary_age_UNVERIFIED latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L12-R1,browser-render,L12 pre_primary_age_UNVERIFIED latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L12-R2,browser-render,L12 pre_primary_age_UNVERIFIED latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [9, 45] vs expected [9, 45]",True
+L12-R3,browser-render,L12 pre_primary_age_UNVERIFIED latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L12-R4,browser-render,L12 pre_primary_age_UNVERIFIED latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L12-R5,browser-render,L12 pre_primary_age_UNVERIFIED latest: year labels visible in the rendered page equal the data years,PASSED,45 labels,True
+L12-R6,browser-render,L12 pre_primary_age_UNVERIFIED latest: screenshot saved and is not blank,PASSED,31% of pixels non-white,True
+L13-F1,map-figure,"L13 oos_children_total latest: every GeoJSON feature is drawn exactly once (54 features, no extras, no MUS/SYC)",PASSED,54 locations,True
+L13-F2,map-data,L13 oos_children_total latest: values and years on the map equal the ORIGINAL raw csv values (independent re-read),PASSED,43 countries with data; 0 mismatching country codes,True
+L13-F3,map-zero-vs-missing,L13 oos_children_total latest: zero-coloured features are exactly the genuine raw zeros; missing are never zero,PASSED,0 genuine zeros; 11 missing,True
+L13-F4,map-year,L13 oos_children_total latest: every observed country shows its own actual year; title says years differ,PASSED,43 year labels,True
+L13-F5,map-unverified,L13 oos_children_total latest: UNVERIFIED label present exactly when the indicator is the unverified one,PASSED,,True
+L13-R1,browser-render,L13 oos_children_total latest: map opened in a real browser and polygons were drawn,PASSED,54 polygons drawn,True
+L13-R2,browser-render,L13 oos_children_total latest: drawn polygons per colour group equal the data (54 in total),PASSED,"drawn [11, 43] vs expected [11, 43]",True
+L13-R3,browser-render,L13 oos_children_total latest: missing polygons are drawn grey and genuine zeros magenta (distinct),PASSED,,True
+L13-R4,browser-render,L13 oos_children_total latest: no polygon is abnormally large (would indicate inverted geometry),PASSED,largest polygon uses 2.3% of the map area,True
+L13-R5,browser-render,L13 oos_children_total latest: year labels visible in the rendered page equal the data years,PASSED,43 labels,True
+L13-R6,browser-render,L13 oos_children_total latest: screenshot saved and is not blank,PASSED,29% of pixels non-white,True
+MAP-1,maps,Map set covers all 13 indicators as 'latest' maps plus 8 exact-year maps,PASSED,,True
+PKG-1,package,All 21 interactive HTML map files exist,PASSED,21/21 present,True
+PKG-2,package,Every map HTML is a real Plotly page (not empty or a placeholder),PASSED,too small: none; no Plotly content: none,True
+PKG-3,package,Local plotly.min.js is present next to the maps (maps open without downloading Plotly),PASSED,,True
+PKG-4,package,index.html: every link and image points to an existing file; all 21 maps are linked,PASSED,63/63 targets exist; 21 map links,True
+PKG-5,package,A PNG screenshot exists for each of the 21 maps (created in this run),PASSED,21/21,True
+INT-2,phase3-integrity,AFTER Phase 4 run: every pre-Phase-4 file still equals its frozen SHA-256 (only the approved README update may differ),PASSED,"45 unchanged, 1 approved doc update, of 46",True
+INT-3,phase3-integrity,All raw datasets and all Phase 3 processed outputs unchanged,PASSED,26 files,True

@@ -1,0 +1,5 @@
+# EduRescue - Phase 4 dependencies (installs the Phase 2 list first, then adds what Phase 4 needs)
+-r requirements.txt
+shapely>=2.0        # GeoJSON topology validation
+pillow>=10.0        # checks that map screenshots are not blank
+playwright>=1.45    # real-browser map rendering test (also run: python -m playwright install chromium)

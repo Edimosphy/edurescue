@@ -1,0 +1,48 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (never commit)
+.env
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Generated files
+data/processed/*
+!data/processed/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Include processed datasets required by the application
+!data/processed/
+!data/processed/**
+
+# Exclude backup files and folders
+_backup_before_doc_fix/
+*.bak
+*.phase8_backup
+
+# Include processed datasets required by EduRescue
+!data/processed/
+!data/processed/**
+
+# Exclude backups
+_backup_before_doc_fix/
+*.bak
+*.phase8_backup
+
+# Exclude all backup variants
+*.bak*
+*.phase8_backup
+_backup_before_doc_fix/

@@ -1,0 +1,6 @@
+source_file,source_rows_total,source_rows_mapped,source_rows_all_indicators_blank,duplicate_keys_in_file,fully_duplicated_rows
+basic_edu_share.csv,468,88,0,0,0
+learning_adjusted_years.csv,637,153,0,0,0
+out_of_school_children.csv,2580,349,0,0,0
+gender_edu_gap.csv,9228,2128,0,0,0
+children-not-in-school.csv,2972,467,0,0,0

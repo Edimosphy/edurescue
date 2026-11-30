@@ -1,0 +1,55 @@
+iso_a3,name_en,is_valid,validity_reason,is_empty,area_deg2,n_parts
+ETH,Ethiopia,True,Valid Geometry,False,92.70778169995691,1
+SSD,South Sudan,True,Valid Geometry,False,51.35419630078422,1
+SOM,Somalia,True,Valid Geometry,False,52.311810779849665,1
+MWI,Malawi,True,Valid Geometry,False,9.962327163719538,3
+TZA,Tanzania,True,Valid Geometry,False,77.01865005379099,7
+MAR,Morocco,True,Valid Geometry,False,55.35550054433899,1
+ESH,Western Sahara,True,Valid Geometry,False,8.048645188489575,1
+COG,Republic of the Congo,True,Valid Geometry,False,28.04454508791583,1
+COD,Democratic Republic of the Congo,True,Valid Geometry,False,189.67890415376579,2
+NAM,Namibia,True,Valid Geometry,False,72.12914876224491,1
+ZAF,South Africa,True,Valid Geometry,False,113.10134208447873,3
+LBY,Libya,True,Valid Geometry,False,147.89433182800758,1
+TUN,Tunisia,True,Valid Geometry,False,15.310749271844804,4
+ZMB,Zambia,True,Valid Geometry,False,62.815602511828544,1
+SLE,Sierra Leone,True,Valid Geometry,False,5.882082075376046,2
+GIN,Guinea,True,Valid Geometry,False,20.176388482490317,1
+LBR,Liberia,True,Valid Geometry,False,7.791180136936234,1
+CAF,Central African Republic,True,Valid Geometry,False,50.547702045461634,1
+SDN,Sudan,True,Valid Geometry,False,156.02866634864853,2
+DJI,Djibouti,True,Valid Geometry,False,1.8119754442229254,1
+ERI,Eritrea,True,Valid Geometry,False,10.316162311003428,3
+CIV,Ivory Coast,True,Valid Geometry,False,26.287118717763843,2
+MLI,Mali,True,Valid Geometry,False,106.68241078339933,1
+SEN,Senegal,True,Valid Geometry,False,16.44566893380349,1
+NGA,Nigeria,True,Valid Geometry,False,74.80306618889374,3
+BEN,Benin,True,Valid Geometry,False,9.568112369446686,1
+AGO,Angola,True,Valid Geometry,False,103.5854671289048,3
+BWA,Botswana,True,Valid Geometry,False,50.739348299629704,1
+ZWE,Zimbabwe,True,Valid Geometry,False,33.41858308635863,1
+TCD,Chad,True,Valid Geometry,False,106.80756275537169,1
+DZA,Algeria,True,Valid Geometry,False,212.69094059402127,1
+MOZ,Mozambique,True,Valid Geometry,False,67.15973693883052,4
+SWZ,Eswatini,True,Valid Geometry,False,1.5501092332942845,1
+BDI,Burundi,True,Valid Geometry,False,2.2006137926046176,1
+RWA,Rwanda,True,Valid Geometry,False,2.0570614612653713,1
+UGA,Uganda,True,Valid Geometry,False,19.658780234546,1
+LSO,Lesotho,True,Valid Geometry,False,2.8033402775814737,1
+CMR,Cameroon,True,Valid Geometry,False,37.937570793119455,1
+GAB,Gabon,True,Valid Geometry,False,21.126966527115535,2
+NER,Niger,True,Valid Geometry,False,100.57330731912293,1
+BFA,Burkina Faso,True,Valid Geometry,False,22.66904567229789,1
+TGO,Togo,True,Valid Geometry,False,4.671139108744477,1
+GHA,Ghana,True,Valid Geometry,False,19.581142819664176,1
+GNB,Guinea-Bissau,True,Valid Geometry,False,2.7253983583754056,13
+EGY,Egypt,True,Valid Geometry,False,89.13132000144978,6
+MRT,Mauritania,True,Valid Geometry,False,89.72189659004489,5
+KEN,Kenya,True,Valid Geometry,False,47.34242802892625,2
+GNQ,Equatorial Guinea,True,Valid Geometry,False,2.1678828150758167,3
+GMB,The Gambia,True,Valid Geometry,False,0.8765417969223854,1
+MDG,Madagascar,True,Valid Geometry,False,51.06968344261529,3
+MYT,Mayotte,True,Valid Geometry,False,0.03288021025472739,2
+COM,Comoros,True,Valid Geometry,False,0.1387520729350207,3
+STP,São Tomé and Príncipe,True,Valid Geometry,False,0.08426510294820504,2
+CPV,Cape Verde,True,Valid Geometry,False,0.3314755338265049,11

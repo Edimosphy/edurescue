@@ -1,0 +1,2 @@
+relative_path,old_sha256,new_sha256,reason
+README.md,9bdc44223f7beba54b1655b68ad4a086335dad6da35cf55f26084ef49a4e0474,b4d9b31e6c689ddf1f552b79d9159e202c11eb4c8ab435e5b12f1ad855c5517e,"Root README updated as requested: accurate project status, Phase 4 not yet complete, Windows PowerShell instructions. Documentation only; no data or code."

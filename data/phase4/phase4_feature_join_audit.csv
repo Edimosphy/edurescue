@@ -1,0 +1,55 @@
+iso_a3,geojson_name_en,in_phase3_master,observation_rows_in_phase3,indicators_with_data,first_year,last_year
+AGO,Angola,True,56,11,1990.0,2023.0
+BDI,Burundi,True,156,13,1985.0,2025.0
+BEN,Benin,True,308,13,1820.0,2020.0
+BFA,Burkina Faso,True,249,13,1985.0,2024.0
+BWA,Botswana,True,194,11,1971.0,2022.0
+CAF,Central African Republic,True,77,13,1986.0,2020.0
+CIV,Ivory Coast,True,307,13,1820.0,2024.0
+CMR,Cameroon,True,290,13,1820.0,2024.0
+COD,Democratic Republic of the Congo,True,250,12,1820.0,2020.0
+COG,Republic of the Congo,True,64,11,1974.0,2023.0
+COM,Comoros,True,75,13,1987.0,2024.0
+CPV,Cape Verde,True,179,12,1985.0,2022.0
+DJI,Djibouti,True,140,9,1985.0,2019.0
+DZA,Algeria,True,309,13,1820.0,2025.0
+EGY,Egypt,True,319,13,1820.0,2024.0
+ERI,Eritrea,True,204,10,1992.0,2022.0
+ESH,Western Sahara,True,0,0,,
+ETH,Ethiopia,True,149,13,1986.0,2024.0
+GAB,Gabon,True,26,8,1987.0,2020.0
+GHA,Ghana,True,367,13,1820.0,2024.0
+GIN,Guinea,True,179,13,1985.0,2021.0
+GMB,The Gambia,True,287,10,1820.0,2025.0
+GNB,Guinea-Bissau,True,23,12,1985.0,2020.0
+GNQ,Equatorial Guinea,True,39,9,1991.0,2020.0
+KEN,Kenya,True,306,13,1820.0,2023.0
+LBR,Liberia,True,241,13,1820.0,2022.0
+LBY,Libya,True,210,6,1820.0,2003.0
+LSO,Lesotho,True,489,13,1820.0,2020.0
+MAR,Morocco,True,412,13,1820.0,2024.0
+MDG,Madagascar,True,138,13,1986.0,2024.0
+MLI,Mali,True,349,13,1820.0,2023.0
+MOZ,Mozambique,True,409,12,1820.0,2020.0
+MRT,Mauritania,True,169,10,1988.0,2020.0
+MWI,Malawi,True,336,12,1820.0,2020.0
+MYT,Mayotte,True,0,0,,
+NAM,Namibia,True,138,13,1989.0,2024.0
+NER,Niger,True,395,13,1820.0,2024.0
+NGA,Nigeria,True,52,8,1985.0,2023.0
+RWA,Rwanda,True,86,13,1985.0,2024.0
+SDN,Sudan,True,260,13,1820.0,2020.0
+SEN,Senegal,True,329,13,1820.0,2024.0
+SLE,Sierra Leone,True,247,13,1820.0,2024.0
+SOM,Somalia,True,18,7,1977.0,2020.0
+SSD,South Sudan,True,24,11,2011.0,2024.0
+STP,São Tomé and Príncipe,True,115,12,1988.0,2020.0
+SWZ,Eswatini,True,348,13,1820.0,2020.0
+TCD,Chad,True,121,13,1985.0,2024.0
+TGO,Togo,True,313,11,1820.0,2024.0
+TUN,Tunisia,True,320,10,1820.0,2020.0
+TZA,Tanzania,True,145,10,1985.0,2024.0
+UGA,Uganda,True,279,10,1820.0,2020.0
+ZAF,South Africa,True,323,13,1820.0,2023.0
+ZMB,Zambia,True,256,10,1820.0,2024.0
+ZWE,Zimbabwe,True,284,13,1820.0,2024.0

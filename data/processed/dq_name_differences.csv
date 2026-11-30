@@ -1,0 +1,23 @@
+source_file,iso3,source_name,standard_name
+basic_edu_share.csv,COG,Congo,Republic of the Congo
+basic_edu_share.csv,CIV,Cote d'Ivoire,Ivory Coast
+basic_edu_share.csv,COD,Democratic Republic of Congo,Democratic Republic of the Congo
+basic_edu_share.csv,GMB,Gambia,The Gambia
+basic_edu_share.csv,STP,Sao Tome and Principe,São Tomé and Príncipe
+learning_adjusted_years.csv,COG,Congo,Republic of the Congo
+learning_adjusted_years.csv,CIV,Cote d'Ivoire,Ivory Coast
+learning_adjusted_years.csv,COD,Democratic Republic of Congo,Democratic Republic of the Congo
+learning_adjusted_years.csv,GMB,Gambia,The Gambia
+out_of_school_children.csv,COG,Congo,Republic of the Congo
+out_of_school_children.csv,CIV,Cote d'Ivoire,Ivory Coast
+out_of_school_children.csv,COD,Democratic Republic of Congo,Democratic Republic of the Congo
+out_of_school_children.csv,STP,Sao Tome and Principe,São Tomé and Príncipe
+gender_edu_gap.csv,COG,Congo,Republic of the Congo
+gender_edu_gap.csv,CIV,Cote d'Ivoire,Ivory Coast
+gender_edu_gap.csv,COD,Democratic Republic of Congo,Democratic Republic of the Congo
+gender_edu_gap.csv,GMB,Gambia,The Gambia
+gender_edu_gap.csv,STP,Sao Tome and Principe,São Tomé and Príncipe
+children-not-in-school.csv,COG,Congo,Republic of the Congo
+children-not-in-school.csv,CIV,Cote d'Ivoire,Ivory Coast
+children-not-in-school.csv,GMB,Gambia,The Gambia
+children-not-in-school.csv,STP,Sao Tome and Principe,São Tomé and Príncipe

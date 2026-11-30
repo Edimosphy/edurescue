@@ -1,0 +1,14 @@
+indicator_id,source_file,raw_nonblank_for_geojson_countries,phase3_observations_geojson_countries,raw_nonblank_for_MUS_SYC,phase3_unmapped_MUS_SYC,matches
+no_formal_education_share,basic_edu_share.csv,88,88,2,2,True
+some_formal_education_share,basic_edu_share.csv,88,88,2,2,True
+lays,learning_adjusted_years.csv,153,153,8,8,True
+oos_children_male,out_of_school_children.csv,348,348,26,26,True
+oos_children_female,out_of_school_children.csv,349,349,26,26,True
+net_enrolment_primary_female,gender_edu_gap.csv,1666,1666,52,52,True
+net_enrolment_primary_male,gender_edu_gap.csv,1666,1666,52,52,True
+net_enrolment_secondary_female,gender_edu_gap.csv,1290,1290,65,65,True
+net_enrolment_secondary_male,gender_edu_gap.csv,1290,1290,65,65,True
+gross_enrolment_tertiary_female,gender_edu_gap.csv,1803,1803,74,74,True
+gross_enrolment_tertiary_male,gender_edu_gap.csv,1803,1803,74,74,True
+pre_primary_age_UNVERIFIED,children-not-in-school.csv,467,467,51,51,True
+TOTAL,,11011,11011,497,497,True

@@ -1,0 +1,14 @@
+indicator_id,status,source_file,unit,countries_with_data,countries_without_data,observations,year_min,year_max,latest_year_min,latest_year_median,latest_year_max,countries_latest_before_2010,missing_cells_dropped,zero_values,latest_value_is_zero
+no_formal_education_share,supplied,basic_edu_share.csv,percent (0-100),44,10,88,2015,2020,2020,2020.0,2020,0,0,0,0
+some_formal_education_share,supplied,basic_edu_share.csv,percent (0-100),44,10,88,2015,2020,2020,2020.0,2020,0,0,0,0
+lays,supplied,learning_adjusted_years.csv,years,44,10,153,2010,2020,2020,2020.0,2020,0,0,0,0
+oos_children_male,supplied,out_of_school_children.csv,number of people,43,11,348,1971,2019,1976,2015.0,2019,9,1,0,0
+oos_children_female,supplied,out_of_school_children.csv,number of people,43,11,349,1971,2019,1976,2015.0,2019,9,0,0,0
+net_enrolment_primary_female,supplied,gender_edu_gap.csv,percent (0-100),51,3,1666,1820,2019,1980,2017.0,2019,9,462,142,0
+net_enrolment_primary_male,supplied,gender_edu_gap.csv,percent (0-100),51,3,1666,1820,2019,1980,2017.0,2019,9,462,0,0
+net_enrolment_secondary_female,supplied,gender_edu_gap.csv,percent (0-100),48,6,1290,1820,2019,1980,2015.5,2019,12,838,544,0
+net_enrolment_secondary_male,supplied,gender_edu_gap.csv,percent (0-100),48,6,1290,1820,2019,1980,2015.5,2019,12,838,0,0
+gross_enrolment_tertiary_female,supplied,gender_edu_gap.csv,percent (0-100),52,2,1803,1820,2021,1987,2018.0,2021,5,325,723,0
+gross_enrolment_tertiary_male,supplied,gender_edu_gap.csv,percent (0-100),52,2,1803,1820,2021,1987,2018.0,2021,5,325,2,0
+pre_primary_age_UNVERIFIED,unverified,children-not-in-school.csv,unverified (values 0-100),45,9,467,1998,2025,2002,2024.0,2025,1,0,0,0
+oos_children_total,derived,out_of_school_children.csv,number of people,43,11,348,1971,2019,1976,2015.0,2019,9,0,0,0

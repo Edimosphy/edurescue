@@ -1,0 +1,13 @@
+indicator_id,source_file,map_features,countries_with_observation,countries_missing_all_blank_in_file,countries_missing_absent_from_file,source_country_year_rows,observed_cells,blank_cells_in_existing_rows,countries_missing_total
+no_formal_education_share,basic_edu_share.csv,54,44,0,10,88,88,0,10
+some_formal_education_share,basic_edu_share.csv,54,44,0,10,88,88,0,10
+lays,learning_adjusted_years.csv,54,44,0,10,153,153,0,10
+oos_children_male,out_of_school_children.csv,54,43,0,11,349,348,1,11
+oos_children_female,out_of_school_children.csv,54,43,0,11,349,349,0,11
+net_enrolment_primary_female,gender_edu_gap.csv,54,51,1,2,2128,1666,462,3
+net_enrolment_primary_male,gender_edu_gap.csv,54,51,1,2,2128,1666,462,3
+net_enrolment_secondary_female,gender_edu_gap.csv,54,48,4,2,2128,1290,838,6
+net_enrolment_secondary_male,gender_edu_gap.csv,54,48,4,2,2128,1290,838,6
+gross_enrolment_tertiary_female,gender_edu_gap.csv,54,52,0,2,2128,1803,325,2
+gross_enrolment_tertiary_male,gender_edu_gap.csv,54,52,0,2,2128,1803,325,2
+pre_primary_age_UNVERIFIED,children-not-in-school.csv,54,45,0,9,467,467,0,9

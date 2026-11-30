@@ -1,0 +1,4 @@
+raw_level_label,canonical_level,total_rows,valid_matched_observations,missing_or_unmatched_rows,matched_year_min,matched_year_max
+primary (net enrolment),primary,54,51,3,1980,2019
+secondary (net enrolment),secondary,54,48,6,1980,2019
+tertiary (gross enrolment),tertiary,54,52,2,1987,2021

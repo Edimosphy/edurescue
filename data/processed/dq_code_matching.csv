@@ -1,0 +1,6 @@
+source_file,codes_in_file,master_codes,master_codes_present,master_codes_absent,absent_codes,african_codes_without_polygon_present,rows_removed
+basic_edu_share.csv,167,54,44,10,AGO BWA DJI ERI ESH LBY MRT MYT SSD TGO,MUS,380
+learning_adjusted_years.csv,174,54,44,10,CPV DJI ERI ESH GNB GNQ LBY MYT SOM STP,MUS SYC,484
+out_of_school_children.csv,182,54,43,11,ESH GAB GMB GNQ LBY MYT NGA TUN TZA UGA ZMB,MUS SYC,2231
+gender_edu_gap.csv,208,54,52,2,ESH MYT,MUS SYC,7100
+children-not-in-school.csv,201,54,45,9,COD DJI ESH LBY MOZ MRT MWI MYT SOM,MUS SYC,2505

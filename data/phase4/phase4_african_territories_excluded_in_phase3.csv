@@ -1,0 +1,8 @@
+iso3,territory,indicator_id,source_file,nonblank_observations,first_year,last_year,in_geojson,phase3_treatment,included_in_approved_497_or_11011
+REU,Reunion,net_enrolment_primary_female,gender_edu_gap.csv,33,1820,1980,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False
+REU,Reunion,net_enrolment_primary_male,gender_edu_gap.csv,33,1820,1980,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False
+REU,Reunion,net_enrolment_secondary_female,gender_edu_gap.csv,33,1820,1980,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False
+REU,Reunion,net_enrolment_secondary_male,gender_edu_gap.csv,33,1820,1980,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False
+REU,Reunion,gross_enrolment_tertiary_female,gender_edu_gap.csv,33,1820,1980,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False
+REU,Reunion,gross_enrolment_tertiary_male,gender_edu_gap.csv,33,1820,1980,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False
+SHN,"Saint Helena, Ascension and Tristan da Cunha",pre_primary_age_UNVERIFIED,children-not-in-school.csv,1,1998,1998,False,excluded in Phase 3 (dq_excluded_entities.csv: 'Not an African country in the master list'),False

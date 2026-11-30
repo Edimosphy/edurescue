@@ -1,0 +1,753 @@
+source_file,entity,code,reason,rows_removed
+basic_edu_share.csv,Albania,ALB,Not an African country in the master list,2
+basic_edu_share.csv,Argentina,ARG,Not an African country in the master list,2
+basic_edu_share.csv,Armenia,ARM,Not an African country in the master list,2
+basic_edu_share.csv,Aruba,ABW,Not an African country in the master list,2
+basic_edu_share.csv,Australia,AUS,Not an African country in the master list,2
+basic_edu_share.csv,Austria,AUT,Not an African country in the master list,2
+basic_edu_share.csv,Azerbaijan,AZE,Not an African country in the master list,2
+basic_edu_share.csv,Bahamas,BHS,Not an African country in the master list,2
+basic_edu_share.csv,Bahrain,BHR,Not an African country in the master list,2
+basic_edu_share.csv,Bangladesh,BGD,Not an African country in the master list,2
+basic_edu_share.csv,Belarus,BLR,Not an African country in the master list,2
+basic_edu_share.csv,Belgium,BEL,Not an African country in the master list,2
+basic_edu_share.csv,Belize,BLZ,Not an African country in the master list,2
+basic_edu_share.csv,Bhutan,BTN,Not an African country in the master list,2
+basic_edu_share.csv,Bolivia,BOL,Not an African country in the master list,2
+basic_edu_share.csv,Bosnia and Herzegovina,BIH,Not an African country in the master list,2
+basic_edu_share.csv,Brazil,BRA,Not an African country in the master list,2
+basic_edu_share.csv,Bulgaria,BGR,Not an African country in the master list,2
+basic_edu_share.csv,Cambodia,KHM,Not an African country in the master list,2
+basic_edu_share.csv,Canada,CAN,Not an African country in the master list,2
+basic_edu_share.csv,Chile,CHL,Not an African country in the master list,2
+basic_edu_share.csv,China,CHN,Not an African country in the master list,2
+basic_edu_share.csv,Colombia,COL,Not an African country in the master list,2
+basic_edu_share.csv,Costa Rica,CRI,Not an African country in the master list,2
+basic_edu_share.csv,Croatia,HRV,Not an African country in the master list,2
+basic_edu_share.csv,Cuba,CUB,Not an African country in the master list,2
+basic_edu_share.csv,Cyprus,CYP,Not an African country in the master list,2
+basic_edu_share.csv,Czechia,CZE,Not an African country in the master list,2
+basic_edu_share.csv,Denmark,DNK,Not an African country in the master list,2
+basic_edu_share.csv,Dominican Republic,DOM,Not an African country in the master list,2
+basic_edu_share.csv,East Asia (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,East Timor,TLS,Not an African country in the master list,2
+basic_edu_share.csv,Eastern Europe (OECD),(none),Aggregate or region (no country ISO3 code),13
+basic_edu_share.csv,Ecuador,ECU,Not an African country in the master list,2
+basic_edu_share.csv,El Salvador,SLV,Not an African country in the master list,2
+basic_edu_share.csv,Estonia,EST,Not an African country in the master list,2
+basic_edu_share.csv,Finland,FIN,Not an African country in the master list,2
+basic_edu_share.csv,France,FRA,Not an African country in the master list,2
+basic_edu_share.csv,French Polynesia,PYF,Not an African country in the master list,2
+basic_edu_share.csv,Georgia,GEO,Not an African country in the master list,2
+basic_edu_share.csv,Germany,DEU,Not an African country in the master list,2
+basic_edu_share.csv,Greece,GRC,Not an African country in the master list,2
+basic_edu_share.csv,Guatemala,GTM,Not an African country in the master list,2
+basic_edu_share.csv,Guyana,GUY,Not an African country in the master list,2
+basic_edu_share.csv,Haiti,HTI,Not an African country in the master list,2
+basic_edu_share.csv,Honduras,HND,Not an African country in the master list,2
+basic_edu_share.csv,Hong Kong,HKG,Not an African country in the master list,2
+basic_edu_share.csv,Hungary,HUN,Not an African country in the master list,2
+basic_edu_share.csv,Iceland,ISL,Not an African country in the master list,2
+basic_edu_share.csv,India,IND,Not an African country in the master list,2
+basic_edu_share.csv,Indonesia,IDN,Not an African country in the master list,2
+basic_edu_share.csv,Iran,IRN,Not an African country in the master list,2
+basic_edu_share.csv,Iraq,IRQ,Not an African country in the master list,2
+basic_edu_share.csv,Ireland,IRL,Not an African country in the master list,2
+basic_edu_share.csv,Israel,ISR,Not an African country in the master list,2
+basic_edu_share.csv,Italy,ITA,Not an African country in the master list,2
+basic_edu_share.csv,Jamaica,JAM,Not an African country in the master list,2
+basic_edu_share.csv,Japan,JPN,Not an African country in the master list,2
+basic_edu_share.csv,Jordan,JOR,Not an African country in the master list,2
+basic_edu_share.csv,Kazakhstan,KAZ,Not an African country in the master list,2
+basic_edu_share.csv,Kuwait,KWT,Not an African country in the master list,2
+basic_edu_share.csv,Kyrgyzstan,KGZ,Not an African country in the master list,2
+basic_edu_share.csv,Laos,LAO,Not an African country in the master list,2
+basic_edu_share.csv,Latin America and Caribbean (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,Latvia,LVA,Not an African country in the master list,2
+basic_edu_share.csv,Lebanon,LBN,Not an African country in the master list,2
+basic_edu_share.csv,Lithuania,LTU,Not an African country in the master list,2
+basic_edu_share.csv,Luxembourg,LUX,Not an African country in the master list,2
+basic_edu_share.csv,Macao,MAC,Not an African country in the master list,2
+basic_edu_share.csv,Malaysia,MYS,Not an African country in the master list,2
+basic_edu_share.csv,Maldives,MDV,Not an African country in the master list,2
+basic_edu_share.csv,Malta,MLT,Not an African country in the master list,2
+basic_edu_share.csv,Mauritius,MUS,African UN member state with no map polygon (saved separately),2
+basic_edu_share.csv,Mexico,MEX,Not an African country in the master list,2
+basic_edu_share.csv,Middle East and North Africa (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,Moldova,MDA,Not an African country in the master list,2
+basic_edu_share.csv,Mongolia,MNG,Not an African country in the master list,2
+basic_edu_share.csv,Montenegro,MNE,Not an African country in the master list,2
+basic_edu_share.csv,Myanmar,MMR,Not an African country in the master list,2
+basic_edu_share.csv,Nepal,NPL,Not an African country in the master list,2
+basic_edu_share.csv,Netherlands,NLD,Not an African country in the master list,2
+basic_edu_share.csv,New Caledonia,NCL,Not an African country in the master list,2
+basic_edu_share.csv,New Zealand,NZL,Not an African country in the master list,2
+basic_edu_share.csv,Nicaragua,NIC,Not an African country in the master list,2
+basic_edu_share.csv,North Macedonia,MKD,Not an African country in the master list,2
+basic_edu_share.csv,Norway,NOR,Not an African country in the master list,2
+basic_edu_share.csv,Pakistan,PAK,Not an African country in the master list,2
+basic_edu_share.csv,Palestine,PSE,Not an African country in the master list,2
+basic_edu_share.csv,Panama,PAN,Not an African country in the master list,2
+basic_edu_share.csv,Paraguay,PRY,Not an African country in the master list,2
+basic_edu_share.csv,Peru,PER,Not an African country in the master list,2
+basic_edu_share.csv,Philippines,PHL,Not an African country in the master list,2
+basic_edu_share.csv,Poland,POL,Not an African country in the master list,2
+basic_edu_share.csv,Portugal,PRT,Not an African country in the master list,2
+basic_edu_share.csv,Puerto Rico,PRI,Not an African country in the master list,2
+basic_edu_share.csv,Qatar,QAT,Not an African country in the master list,2
+basic_edu_share.csv,Romania,ROU,Not an African country in the master list,2
+basic_edu_share.csv,Russia,RUS,Not an African country in the master list,2
+basic_edu_share.csv,Saint Lucia,LCA,Not an African country in the master list,2
+basic_edu_share.csv,Saint Vincent and the Grenadines,VCT,Not an African country in the master list,2
+basic_edu_share.csv,Samoa,WSM,Not an African country in the master list,2
+basic_edu_share.csv,Saudi Arabia,SAU,Not an African country in the master list,2
+basic_edu_share.csv,Serbia,SRB,Not an African country in the master list,2
+basic_edu_share.csv,Singapore,SGP,Not an African country in the master list,2
+basic_edu_share.csv,Slovakia,SVK,Not an African country in the master list,2
+basic_edu_share.csv,Slovenia,SVN,Not an African country in the master list,2
+basic_edu_share.csv,South Korea,KOR,Not an African country in the master list,2
+basic_edu_share.csv,South and South-East Asia (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,Spain,ESP,Not an African country in the master list,2
+basic_edu_share.csv,Sub-Sahara Africa (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,Suriname,SUR,Not an African country in the master list,2
+basic_edu_share.csv,Sweden,SWE,Not an African country in the master list,2
+basic_edu_share.csv,Switzerland,CHE,Not an African country in the master list,2
+basic_edu_share.csv,Syria,SYR,Not an African country in the master list,2
+basic_edu_share.csv,Tajikistan,TJK,Not an African country in the master list,2
+basic_edu_share.csv,Thailand,THA,Not an African country in the master list,2
+basic_edu_share.csv,Tonga,TON,Not an African country in the master list,2
+basic_edu_share.csv,Trinidad and Tobago,TTO,Not an African country in the master list,2
+basic_edu_share.csv,Turkey,TUR,Not an African country in the master list,2
+basic_edu_share.csv,Turkmenistan,TKM,Not an African country in the master list,2
+basic_edu_share.csv,Ukraine,UKR,Not an African country in the master list,2
+basic_edu_share.csv,United Arab Emirates,ARE,Not an African country in the master list,2
+basic_edu_share.csv,United Kingdom,GBR,Not an African country in the master list,2
+basic_edu_share.csv,United States,USA,Not an African country in the master list,2
+basic_edu_share.csv,Uruguay,URY,Not an African country in the master list,2
+basic_edu_share.csv,Vanuatu,VUT,Not an African country in the master list,2
+basic_edu_share.csv,Venezuela,VEN,Not an African country in the master list,2
+basic_edu_share.csv,Vietnam,VNM,Not an African country in the master list,2
+basic_edu_share.csv,Western Europe (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,Western Offshoots (OECD),(none),Aggregate or region (no country ISO3 code),15
+basic_edu_share.csv,World,OWID_WRL,Aggregate or region (no country ISO3 code),18
+learning_adjusted_years.csv,Afghanistan,AFG,Not an African country in the master list,3
+learning_adjusted_years.csv,Africa,(none),Aggregate or region (no country ISO3 code),3
+learning_adjusted_years.csv,Albania,ALB,Not an African country in the master list,4
+learning_adjusted_years.csv,Antigua and Barbuda,ATG,Not an African country in the master list,2
+learning_adjusted_years.csv,Argentina,ARG,Not an African country in the master list,4
+learning_adjusted_years.csv,Armenia,ARM,Not an African country in the master list,3
+learning_adjusted_years.csv,Asia,(none),Aggregate or region (no country ISO3 code),3
+learning_adjusted_years.csv,Australia,AUS,Not an African country in the master list,4
+learning_adjusted_years.csv,Austria,AUT,Not an African country in the master list,4
+learning_adjusted_years.csv,Azerbaijan,AZE,Not an African country in the master list,4
+learning_adjusted_years.csv,Bahrain,BHR,Not an African country in the master list,4
+learning_adjusted_years.csv,Bangladesh,BGD,Not an African country in the master list,3
+learning_adjusted_years.csv,Belarus,BLR,Not an African country in the master list,1
+learning_adjusted_years.csv,Belgium,BEL,Not an African country in the master list,4
+learning_adjusted_years.csv,Bhutan,BTN,Not an African country in the master list,1
+learning_adjusted_years.csv,Bosnia and Herzegovina,BIH,Not an African country in the master list,3
+learning_adjusted_years.csv,Brazil,BRA,Not an African country in the master list,4
+learning_adjusted_years.csv,Brunei,BRN,Not an African country in the master list,1
+learning_adjusted_years.csv,Bulgaria,BGR,Not an African country in the master list,4
+learning_adjusted_years.csv,Cambodia,KHM,Not an African country in the master list,3
+learning_adjusted_years.csv,Canada,CAN,Not an African country in the master list,4
+learning_adjusted_years.csv,Chile,CHL,Not an African country in the master list,4
+learning_adjusted_years.csv,China,CHN,Not an African country in the master list,3
+learning_adjusted_years.csv,Colombia,COL,Not an African country in the master list,4
+learning_adjusted_years.csv,Costa Rica,CRI,Not an African country in the master list,4
+learning_adjusted_years.csv,Croatia,HRV,Not an African country in the master list,4
+learning_adjusted_years.csv,Cyprus,CYP,Not an African country in the master list,4
+learning_adjusted_years.csv,Czechia,CZE,Not an African country in the master list,4
+learning_adjusted_years.csv,Denmark,DNK,Not an African country in the master list,4
+learning_adjusted_years.csv,Dominica,DMA,Not an African country in the master list,2
+learning_adjusted_years.csv,Dominican Republic,DOM,Not an African country in the master list,3
+learning_adjusted_years.csv,East Timor,TLS,Not an African country in the master list,4
+learning_adjusted_years.csv,Ecuador,ECU,Not an African country in the master list,4
+learning_adjusted_years.csv,El Salvador,SLV,Not an African country in the master list,3
+learning_adjusted_years.csv,Estonia,EST,Not an African country in the master list,4
+learning_adjusted_years.csv,Europe,(none),Aggregate or region (no country ISO3 code),4
+learning_adjusted_years.csv,European Union (27),(none),Aggregate or region (no country ISO3 code),4
+learning_adjusted_years.csv,Fiji,FJI,Not an African country in the master list,1
+learning_adjusted_years.csv,Finland,FIN,Not an African country in the master list,4
+learning_adjusted_years.csv,France,FRA,Not an African country in the master list,4
+learning_adjusted_years.csv,Georgia,GEO,Not an African country in the master list,4
+learning_adjusted_years.csv,Germany,DEU,Not an African country in the master list,4
+learning_adjusted_years.csv,Greece,GRC,Not an African country in the master list,4
+learning_adjusted_years.csv,Grenada,GRD,Not an African country in the master list,2
+learning_adjusted_years.csv,Guatemala,GTM,Not an African country in the master list,4
+learning_adjusted_years.csv,Guyana,GUY,Not an African country in the master list,3
+learning_adjusted_years.csv,Haiti,HTI,Not an African country in the master list,3
+learning_adjusted_years.csv,High-income countries,(none),Aggregate or region (no country ISO3 code),4
+learning_adjusted_years.csv,Honduras,HND,Not an African country in the master list,3
+learning_adjusted_years.csv,Hong Kong,HKG,Not an African country in the master list,4
+learning_adjusted_years.csv,Hungary,HUN,Not an African country in the master list,4
+learning_adjusted_years.csv,Iceland,ISL,Not an African country in the master list,4
+learning_adjusted_years.csv,India,IND,Not an African country in the master list,3
+learning_adjusted_years.csv,Indonesia,IDN,Not an African country in the master list,4
+learning_adjusted_years.csv,Iran,IRN,Not an African country in the master list,4
+learning_adjusted_years.csv,Iraq,IRQ,Not an African country in the master list,3
+learning_adjusted_years.csv,Ireland,IRL,Not an African country in the master list,4
+learning_adjusted_years.csv,Israel,ISR,Not an African country in the master list,4
+learning_adjusted_years.csv,Italy,ITA,Not an African country in the master list,4
+learning_adjusted_years.csv,Jamaica,JAM,Not an African country in the master list,3
+learning_adjusted_years.csv,Japan,JPN,Not an African country in the master list,4
+learning_adjusted_years.csv,Jordan,JOR,Not an African country in the master list,4
+learning_adjusted_years.csv,Kazakhstan,KAZ,Not an African country in the master list,4
+learning_adjusted_years.csv,Kiribati,KIR,Not an African country in the master list,3
+learning_adjusted_years.csv,Kosovo,OWID_KOS,Not an African country in the master list,3
+learning_adjusted_years.csv,Kuwait,KWT,Not an African country in the master list,4
+learning_adjusted_years.csv,Kyrgyzstan,KGZ,Not an African country in the master list,3
+learning_adjusted_years.csv,Laos,LAO,Not an African country in the master list,3
+learning_adjusted_years.csv,Latvia,LVA,Not an African country in the master list,4
+learning_adjusted_years.csv,Lebanon,LBN,Not an African country in the master list,3
+learning_adjusted_years.csv,Lithuania,LTU,Not an African country in the master list,4
+learning_adjusted_years.csv,Low-income countries,(none),Aggregate or region (no country ISO3 code),3
+learning_adjusted_years.csv,Lower-middle-income countries,(none),Aggregate or region (no country ISO3 code),3
+learning_adjusted_years.csv,Luxembourg,LUX,Not an African country in the master list,4
+learning_adjusted_years.csv,Macao,MAC,Not an African country in the master list,4
+learning_adjusted_years.csv,Malaysia,MYS,Not an African country in the master list,4
+learning_adjusted_years.csv,Malta,MLT,Not an African country in the master list,4
+learning_adjusted_years.csv,Marshall Islands,MHL,Not an African country in the master list,2
+learning_adjusted_years.csv,Mauritius,MUS,African UN member state with no map polygon (saved separately),4
+learning_adjusted_years.csv,Mexico,MEX,Not an African country in the master list,4
+learning_adjusted_years.csv,Micronesia (country),FSM,Not an African country in the master list,2
+learning_adjusted_years.csv,Moldova,MDA,Not an African country in the master list,4
+learning_adjusted_years.csv,Mongolia,MNG,Not an African country in the master list,3
+learning_adjusted_years.csv,Montenegro,MNE,Not an African country in the master list,4
+learning_adjusted_years.csv,Myanmar,MMR,Not an African country in the master list,3
+learning_adjusted_years.csv,Nauru,NRU,Not an African country in the master list,1
+learning_adjusted_years.csv,Nepal,NPL,Not an African country in the master list,3
+learning_adjusted_years.csv,Netherlands,NLD,Not an African country in the master list,4
+learning_adjusted_years.csv,New Zealand,NZL,Not an African country in the master list,4
+learning_adjusted_years.csv,Nicaragua,NIC,Not an African country in the master list,3
+learning_adjusted_years.csv,North America,(none),Aggregate or region (no country ISO3 code),2
+learning_adjusted_years.csv,North Macedonia,MKD,Not an African country in the master list,4
+learning_adjusted_years.csv,Norway,NOR,Not an African country in the master list,4
+learning_adjusted_years.csv,Oceania,(none),Aggregate or region (no country ISO3 code),2
+learning_adjusted_years.csv,Oman,OMN,Not an African country in the master list,4
+learning_adjusted_years.csv,Pakistan,PAK,Not an African country in the master list,3
+learning_adjusted_years.csv,Palau,PLW,Not an African country in the master list,2
+learning_adjusted_years.csv,Palestine,PSE,Not an African country in the master list,3
+learning_adjusted_years.csv,Panama,PAN,Not an African country in the master list,4
+learning_adjusted_years.csv,Papua New Guinea,PNG,Not an African country in the master list,3
+learning_adjusted_years.csv,Paraguay,PRY,Not an African country in the master list,4
+learning_adjusted_years.csv,Peru,PER,Not an African country in the master list,4
+learning_adjusted_years.csv,Philippines,PHL,Not an African country in the master list,3
+learning_adjusted_years.csv,Poland,POL,Not an African country in the master list,4
+learning_adjusted_years.csv,Portugal,PRT,Not an African country in the master list,4
+learning_adjusted_years.csv,Qatar,QAT,Not an African country in the master list,4
+learning_adjusted_years.csv,Romania,ROU,Not an African country in the master list,4
+learning_adjusted_years.csv,Russia,RUS,Not an African country in the master list,4
+learning_adjusted_years.csv,Saint Kitts and Nevis,KNA,Not an African country in the master list,2
+learning_adjusted_years.csv,Saint Lucia,LCA,Not an African country in the master list,2
+learning_adjusted_years.csv,Saint Vincent and the Grenadines,VCT,Not an African country in the master list,2
+learning_adjusted_years.csv,Samoa,WSM,Not an African country in the master list,2
+learning_adjusted_years.csv,Saudi Arabia,SAU,Not an African country in the master list,4
+learning_adjusted_years.csv,Serbia,SRB,Not an African country in the master list,4
+learning_adjusted_years.csv,Seychelles,SYC,African UN member state with no map polygon (saved separately),4
+learning_adjusted_years.csv,Singapore,SGP,Not an African country in the master list,4
+learning_adjusted_years.csv,Slovakia,SVK,Not an African country in the master list,4
+learning_adjusted_years.csv,Slovenia,SVN,Not an African country in the master list,4
+learning_adjusted_years.csv,Solomon Islands,SLB,Not an African country in the master list,3
+learning_adjusted_years.csv,South America,(none),Aggregate or region (no country ISO3 code),4
+learning_adjusted_years.csv,South Korea,KOR,Not an African country in the master list,4
+learning_adjusted_years.csv,Spain,ESP,Not an African country in the master list,4
+learning_adjusted_years.csv,Sri Lanka,LKA,Not an African country in the master list,3
+learning_adjusted_years.csv,Sweden,SWE,Not an African country in the master list,4
+learning_adjusted_years.csv,Switzerland,CHE,Not an African country in the master list,4
+learning_adjusted_years.csv,Tajikistan,TJK,Not an African country in the master list,3
+learning_adjusted_years.csv,Thailand,THA,Not an African country in the master list,4
+learning_adjusted_years.csv,Tonga,TON,Not an African country in the master list,3
+learning_adjusted_years.csv,Trinidad and Tobago,TTO,Not an African country in the master list,4
+learning_adjusted_years.csv,Turkey,TUR,Not an African country in the master list,4
+learning_adjusted_years.csv,Tuvalu,TUV,Not an African country in the master list,3
+learning_adjusted_years.csv,Ukraine,UKR,Not an African country in the master list,4
+learning_adjusted_years.csv,United Arab Emirates,ARE,Not an African country in the master list,4
+learning_adjusted_years.csv,United Kingdom,GBR,Not an African country in the master list,4
+learning_adjusted_years.csv,United States,USA,Not an African country in the master list,4
+learning_adjusted_years.csv,Upper-middle-income countries,(none),Aggregate or region (no country ISO3 code),4
+learning_adjusted_years.csv,Uruguay,URY,Not an African country in the master list,4
+learning_adjusted_years.csv,Uzbekistan,UZB,Not an African country in the master list,1
+learning_adjusted_years.csv,Vanuatu,VUT,Not an African country in the master list,3
+learning_adjusted_years.csv,Vietnam,VNM,Not an African country in the master list,4
+learning_adjusted_years.csv,Yemen,YEM,Not an African country in the master list,3
+out_of_school_children.csv,Albania,ALB,Not an African country in the master list,9
+out_of_school_children.csv,Antigua and Barbuda,ATG,Not an African country in the master list,5
+out_of_school_children.csv,Arab World (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Argentina,ARG,Not an African country in the master list,22
+out_of_school_children.csv,Armenia,ARM,Not an African country in the master list,3
+out_of_school_children.csv,Aruba,ABW,Not an African country in the master list,10
+out_of_school_children.csv,Australia,AUS,Not an African country in the master list,8
+out_of_school_children.csv,Austria,AUT,Not an African country in the master list,19
+out_of_school_children.csv,Azerbaijan,AZE,Not an African country in the master list,5
+out_of_school_children.csv,Bahamas,BHS,Not an African country in the master list,15
+out_of_school_children.csv,Bahrain,BHR,Not an African country in the master list,31
+out_of_school_children.csv,Bangladesh,BGD,Not an African country in the master list,4
+out_of_school_children.csv,Barbados,BRB,Not an African country in the master list,21
+out_of_school_children.csv,Belarus,BLR,Not an African country in the master list,9
+out_of_school_children.csv,Belgium,BEL,Not an African country in the master list,22
+out_of_school_children.csv,Belize,BLZ,Not an African country in the master list,19
+out_of_school_children.csv,Bermuda,BMU,Not an African country in the master list,1
+out_of_school_children.csv,Bhutan,BTN,Not an African country in the master list,16
+out_of_school_children.csv,Bolivia,BOL,Not an African country in the master list,19
+out_of_school_children.csv,Brazil,BRA,Not an African country in the master list,3
+out_of_school_children.csv,British Virgin Islands,VGB,Not an African country in the master list,11
+out_of_school_children.csv,Brunei,BRN,Not an African country in the master list,21
+out_of_school_children.csv,Bulgaria,BGR,Not an African country in the master list,21
+out_of_school_children.csv,Cambodia,KHM,Not an African country in the master list,10
+out_of_school_children.csv,Canada,CAN,Not an African country in the master list,7
+out_of_school_children.csv,Cayman Islands,CYM,Not an African country in the master list,13
+out_of_school_children.csv,Central Europe and the Baltics (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Chile,CHL,Not an African country in the master list,12
+out_of_school_children.csv,Colombia,COL,Not an African country in the master list,14
+out_of_school_children.csv,Costa Rica,CRI,Not an African country in the master list,22
+out_of_school_children.csv,Croatia,HRV,Not an African country in the master list,17
+out_of_school_children.csv,Cuba,CUB,Not an African country in the master list,29
+out_of_school_children.csv,Cyprus,CYP,Not an African country in the master list,20
+out_of_school_children.csv,Czechia,CZE,Not an African country in the master list,6
+out_of_school_children.csv,Denmark,DNK,Not an African country in the master list,19
+out_of_school_children.csv,Dominica,DMA,Not an African country in the master list,12
+out_of_school_children.csv,Dominican Republic,DOM,Not an African country in the master list,18
+out_of_school_children.csv,EU (27),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,East Asia and the Pacific (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,East Timor,TLS,Not an African country in the master list,12
+out_of_school_children.csv,Ecuador,ECU,Not an African country in the master list,19
+out_of_school_children.csv,El Salvador,SLV,Not an African country in the master list,17
+out_of_school_children.csv,Estonia,EST,Not an African country in the master list,21
+out_of_school_children.csv,Europe and Central Asia (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Fiji,FJI,Not an African country in the master list,11
+out_of_school_children.csv,Finland,FIN,Not an African country in the master list,21
+out_of_school_children.csv,France,FRA,Not an African country in the master list,20
+out_of_school_children.csv,Georgia,GEO,Not an African country in the master list,11
+out_of_school_children.csv,Germany,DEU,Not an African country in the master list,17
+out_of_school_children.csv,Gibraltar,GIB,Not an African country in the master list,2
+out_of_school_children.csv,Greece,GRC,Not an African country in the master list,17
+out_of_school_children.csv,Grenada,GRD,Not an African country in the master list,5
+out_of_school_children.csv,Guatemala,GTM,Not an African country in the master list,15
+out_of_school_children.csv,Guyana,GUY,Not an African country in the master list,4
+out_of_school_children.csv,Honduras,HND,Not an African country in the master list,6
+out_of_school_children.csv,Hong Kong,HKG,Not an African country in the master list,6
+out_of_school_children.csv,Hungary,HUN,Not an African country in the master list,22
+out_of_school_children.csv,Iceland,ISL,Not an African country in the master list,21
+out_of_school_children.csv,India,IND,Not an African country in the master list,1
+out_of_school_children.csv,Indonesia,IDN,Not an African country in the master list,15
+out_of_school_children.csv,Iran,IRN,Not an African country in the master list,8
+out_of_school_children.csv,Iraq,IRQ,Not an African country in the master list,5
+out_of_school_children.csv,Ireland,IRL,Not an African country in the master list,19
+out_of_school_children.csv,Israel,ISR,Not an African country in the master list,8
+out_of_school_children.csv,Italy,ITA,Not an African country in the master list,20
+out_of_school_children.csv,Jamaica,JAM,Not an African country in the master list,11
+out_of_school_children.csv,Jordan,JOR,Not an African country in the master list,13
+out_of_school_children.csv,Kazakhstan,KAZ,Not an African country in the master list,4
+out_of_school_children.csv,Kuwait,KWT,Not an African country in the master list,11
+out_of_school_children.csv,Kyrgyzstan,KGZ,Not an African country in the master list,10
+out_of_school_children.csv,Laos,LAO,Not an African country in the master list,24
+out_of_school_children.csv,Latin America and Caribbean (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Latvia,LVA,Not an African country in the master list,11
+out_of_school_children.csv,Liechtenstein,LIE,Not an African country in the master list,12
+out_of_school_children.csv,Lithuania,LTU,Not an African country in the master list,19
+out_of_school_children.csv,Luxembourg,LUX,Not an African country in the master list,19
+out_of_school_children.csv,Macao,MAC,Not an African country in the master list,23
+out_of_school_children.csv,Malaysia,MYS,Not an African country in the master list,19
+out_of_school_children.csv,Maldives,MDV,Not an African country in the master list,3
+out_of_school_children.csv,Malta,MLT,Not an African country in the master list,10
+out_of_school_children.csv,Marshall Islands,MHL,Not an African country in the master list,4
+out_of_school_children.csv,Mauritius,MUS,African UN member state with no map polygon (saved separately),11
+out_of_school_children.csv,Mexico,MEX,Not an African country in the master list,19
+out_of_school_children.csv,Middle East and North Africa (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Moldova,MDA,Not an African country in the master list,20
+out_of_school_children.csv,Mongolia,MNG,Not an African country in the master list,9
+out_of_school_children.csv,Montenegro,MNE,Not an African country in the master list,4
+out_of_school_children.csv,Myanmar,MMR,Not an African country in the master list,12
+out_of_school_children.csv,Nauru,NRU,Not an African country in the master list,3
+out_of_school_children.csv,Nepal,NPL,Not an African country in the master list,3
+out_of_school_children.csv,Netherlands,NLD,Not an African country in the master list,5
+out_of_school_children.csv,New Zealand,NZL,Not an African country in the master list,7
+out_of_school_children.csv,Nicaragua,NIC,Not an African country in the master list,7
+out_of_school_children.csv,North America (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,North Macedonia,MKD,Not an African country in the master list,1
+out_of_school_children.csv,Norway,NOR,Not an African country in the master list,21
+out_of_school_children.csv,Oman,OMN,Not an African country in the master list,14
+out_of_school_children.csv,Palestine,PSE,Not an African country in the master list,21
+out_of_school_children.csv,Panama,PAN,Not an African country in the master list,14
+out_of_school_children.csv,Papua New Guinea,PNG,Not an African country in the master list,1
+out_of_school_children.csv,Paraguay,PRY,Not an African country in the master list,13
+out_of_school_children.csv,Peru,PER,Not an African country in the master list,19
+out_of_school_children.csv,Philippines,PHL,Not an African country in the master list,13
+out_of_school_children.csv,Poland,POL,Not an African country in the master list,18
+out_of_school_children.csv,Portugal,PRT,Not an African country in the master list,20
+out_of_school_children.csv,Puerto Rico,PRI,Not an African country in the master list,7
+out_of_school_children.csv,Qatar,QAT,Not an African country in the master list,11
+out_of_school_children.csv,Romania,ROU,Not an African country in the master list,4
+out_of_school_children.csv,Russia,RUS,Not an African country in the master list,4
+out_of_school_children.csv,Saint Kitts and Nevis,KNA,Not an African country in the master list,9
+out_of_school_children.csv,Saint Lucia,LCA,Not an African country in the master list,14
+out_of_school_children.csv,Saint Vincent and the Grenadines,VCT,Not an African country in the master list,14
+out_of_school_children.csv,Samoa,WSM,Not an African country in the master list,11
+out_of_school_children.csv,San Marino,SMR,Not an African country in the master list,2
+out_of_school_children.csv,Saudi Arabia,SAU,Not an African country in the master list,3
+out_of_school_children.csv,Serbia,SRB,Not an African country in the master list,12
+out_of_school_children.csv,Seychelles,SYC,African UN member state with no map polygon (saved separately),15
+out_of_school_children.csv,Singapore,SGP,Not an African country in the master list,3
+out_of_school_children.csv,Sint Maarten (Dutch part),SXM,Not an African country in the master list,2
+out_of_school_children.csv,Slovakia,SVK,Not an African country in the master list,17
+out_of_school_children.csv,Slovenia,SVN,Not an African country in the master list,21
+out_of_school_children.csv,Solomon Islands,SLB,Not an African country in the master list,2
+out_of_school_children.csv,South Asia (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,South Korea,KOR,Not an African country in the master list,23
+out_of_school_children.csv,Spain,ESP,Not an African country in the master list,21
+out_of_school_children.csv,Sri Lanka,LKA,Not an African country in the master list,4
+out_of_school_children.csv,Sub-Saharan Africa (WB),(none),Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Suriname,SUR,Not an African country in the master list,7
+out_of_school_children.csv,Sweden,SWE,Not an African country in the master list,17
+out_of_school_children.csv,Switzerland,CHE,Not an African country in the master list,16
+out_of_school_children.csv,Syria,SYR,Not an African country in the master list,16
+out_of_school_children.csv,Tajikistan,TJK,Not an African country in the master list,12
+out_of_school_children.csv,Thailand,THA,Not an African country in the master list,4
+out_of_school_children.csv,Tonga,TON,Not an African country in the master list,7
+out_of_school_children.csv,Trinidad and Tobago,TTO,Not an African country in the master list,1
+out_of_school_children.csv,Turkey,TUR,Not an African country in the master list,20
+out_of_school_children.csv,Turkmenistan,TKM,Not an African country in the master list,1
+out_of_school_children.csv,Turks and Caicos Islands,TCA,Not an African country in the master list,6
+out_of_school_children.csv,Tuvalu,TUV,Not an African country in the master list,4
+out_of_school_children.csv,Ukraine,UKR,Not an African country in the master list,13
+out_of_school_children.csv,United Arab Emirates,ARE,Not an African country in the master list,6
+out_of_school_children.csv,United Kingdom,GBR,Not an African country in the master list,30
+out_of_school_children.csv,United States,USA,Not an African country in the master list,9
+out_of_school_children.csv,Uruguay,URY,Not an African country in the master list,9
+out_of_school_children.csv,Uzbekistan,UZB,Not an African country in the master list,9
+out_of_school_children.csv,Vanuatu,VUT,Not an African country in the master list,7
+out_of_school_children.csv,Venezuela,VEN,Not an African country in the master list,19
+out_of_school_children.csv,World,OWID_WRL,Aggregate or region (no country ISO3 code),50
+out_of_school_children.csv,Yemen,YEM,Not an African country in the master list,5
+gender_edu_gap.csv,Afghanistan,AFG,Not an African country in the master list,48
+gender_edu_gap.csv,Africa,(none),Aggregate or region (no country ISO3 code),33
+gender_edu_gap.csv,Albania,ALB,Not an African country in the master list,70
+gender_edu_gap.csv,American Samoa,ASM,Not an African country in the master list,1
+gender_edu_gap.csv,Antigua and Barbuda,ATG,Not an African country in the master list,9
+gender_edu_gap.csv,Argentina,ARG,Not an African country in the master list,60
+gender_edu_gap.csv,Armenia,ARM,Not an African country in the master list,22
+gender_edu_gap.csv,Aruba,ABW,Not an African country in the master list,18
+gender_edu_gap.csv,Asia,(none),Aggregate or region (no country ISO3 code),33
+gender_edu_gap.csv,Australia,AUS,Not an African country in the master list,59
+gender_edu_gap.csv,Austria,AUT,Not an African country in the master list,69
+gender_edu_gap.csv,Azerbaijan,AZE,Not an African country in the master list,32
+gender_edu_gap.csv,Bahamas,BHS,Not an African country in the master list,20
+gender_edu_gap.csv,Bahrain,BHR,Not an African country in the master list,35
+gender_edu_gap.csv,Bangladesh,BGD,Not an African country in the master list,63
+gender_edu_gap.csv,Barbados,BRB,Not an African country in the master list,55
+gender_edu_gap.csv,Belarus,BLR,Not an African country in the master list,28
+gender_edu_gap.csv,Belgium,BEL,Not an African country in the master list,67
+gender_edu_gap.csv,Belize,BLZ,Not an African country in the master list,56
+gender_edu_gap.csv,Bermuda,BMU,Not an African country in the master list,13
+gender_edu_gap.csv,Bhutan,BTN,Not an African country in the master list,21
+gender_edu_gap.csv,Bolivia,BOL,Not an African country in the master list,52
+gender_edu_gap.csv,Bosnia and Herzegovina,BIH,Not an African country in the master list,11
+gender_edu_gap.csv,Brazil,BRA,Not an African country in the master list,52
+gender_edu_gap.csv,British Virgin Islands,VGB,Not an African country in the master list,21
+gender_edu_gap.csv,Brunei,BRN,Not an African country in the master list,30
+gender_edu_gap.csv,Bulgaria,BGR,Not an African country in the master list,69
+gender_edu_gap.csv,Cambodia,KHM,Not an African country in the master list,60
+gender_edu_gap.csv,Canada,CAN,Not an African country in the master list,63
+gender_edu_gap.csv,Cayman Islands,CYM,Not an African country in the master list,3
+gender_edu_gap.csv,Chile,CHL,Not an African country in the master list,63
+gender_edu_gap.csv,China,CHN,Not an African country in the master list,61
+gender_edu_gap.csv,Colombia,COL,Not an African country in the master list,64
+gender_edu_gap.csv,Costa Rica,CRI,Not an African country in the master list,49
+gender_edu_gap.csv,Croatia,HRV,Not an African country in the master list,28
+gender_edu_gap.csv,Cuba,CUB,Not an African country in the master list,70
+gender_edu_gap.csv,Curacao,CUW,Not an African country in the master list,1
+gender_edu_gap.csv,Cyprus,CYP,Not an African country in the master list,68
+gender_edu_gap.csv,Czechia,CZE,Not an African country in the master list,69
+gender_edu_gap.csv,Denmark,DNK,Not an African country in the master list,68
+gender_edu_gap.csv,Dominica,DMA,Not an African country in the master list,20
+gender_edu_gap.csv,Dominican Republic,DOM,Not an African country in the master list,53
+gender_edu_gap.csv,East Asia and Pacific (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,East Timor,TLS,Not an African country in the master list,12
+gender_edu_gap.csv,Ecuador,ECU,Not an African country in the master list,61
+gender_edu_gap.csv,El Salvador,SLV,Not an African country in the master list,60
+gender_edu_gap.csv,Estonia,EST,Not an African country in the master list,28
+gender_edu_gap.csv,Europe,(none),Aggregate or region (no country ISO3 code),33
+gender_edu_gap.csv,Europe and Central Asia (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,European Union (27),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Fiji,FJI,Not an African country in the master list,56
+gender_edu_gap.csv,Finland,FIN,Not an African country in the master list,69
+gender_edu_gap.csv,France,FRA,Not an African country in the master list,69
+gender_edu_gap.csv,French Polynesia,PYF,Not an African country in the master list,1
+gender_edu_gap.csv,Georgia,GEO,Not an African country in the master list,27
+gender_edu_gap.csv,Germany,DEU,Not an African country in the master list,60
+gender_edu_gap.csv,Gibraltar,GIB,Not an African country in the master list,2
+gender_edu_gap.csv,Greece,GRC,Not an African country in the master list,67
+gender_edu_gap.csv,Grenada,GRD,Not an African country in the master list,11
+gender_edu_gap.csv,Guatemala,GTM,Not an African country in the master list,54
+gender_edu_gap.csv,Guyana,GUY,Not an African country in the master list,55
+gender_edu_gap.csv,Haiti,HTI,Not an African country in the master list,37
+gender_edu_gap.csv,High-income countries,(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Honduras,HND,Not an African country in the master list,60
+gender_edu_gap.csv,Hong Kong,HKG,Not an African country in the master list,60
+gender_edu_gap.csv,Hungary,HUN,Not an African country in the master list,69
+gender_edu_gap.csv,Iceland,ISL,Not an African country in the master list,66
+gender_edu_gap.csv,India,IND,Not an African country in the master list,65
+gender_edu_gap.csv,Indonesia,IDN,Not an African country in the master list,64
+gender_edu_gap.csv,Iran,IRN,Not an African country in the master list,64
+gender_edu_gap.csv,Iraq,IRQ,Not an African country in the master list,47
+gender_edu_gap.csv,Ireland,IRL,Not an African country in the master list,69
+gender_edu_gap.csv,Israel,ISR,Not an African country in the master list,30
+gender_edu_gap.csv,Italy,ITA,Not an African country in the master list,69
+gender_edu_gap.csv,Jamaica,JAM,Not an African country in the master list,59
+gender_edu_gap.csv,Japan,JPN,Not an African country in the master list,52
+gender_edu_gap.csv,Jordan,JOR,Not an African country in the master list,66
+gender_edu_gap.csv,Kazakhstan,KAZ,Not an African country in the master list,19
+gender_edu_gap.csv,Kiribati,KIR,Not an African country in the master list,7
+gender_edu_gap.csv,Kuwait,KWT,Not an African country in the master list,67
+gender_edu_gap.csv,Kyrgyzstan,KGZ,Not an African country in the master list,29
+gender_edu_gap.csv,Laos,LAO,Not an African country in the master list,34
+gender_edu_gap.csv,Latin America and Caribbean (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Latvia,LVA,Not an African country in the master list,32
+gender_edu_gap.csv,Lebanon,LBN,Not an African country in the master list,1
+gender_edu_gap.csv,Liechtenstein,LIE,Not an African country in the master list,17
+gender_edu_gap.csv,Lithuania,LTU,Not an African country in the master list,32
+gender_edu_gap.csv,Low-income countries,(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Lower-middle-income countries,(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Luxembourg,LUX,Not an African country in the master list,60
+gender_edu_gap.csv,Macao,MAC,Not an African country in the master list,30
+gender_edu_gap.csv,Malaysia,MYS,Not an African country in the master list,60
+gender_edu_gap.csv,Maldives,MDV,Not an African country in the master list,11
+gender_edu_gap.csv,Malta,MLT,Not an African country in the master list,69
+gender_edu_gap.csv,Marshall Islands,MHL,Not an African country in the master list,7
+gender_edu_gap.csv,Mauritius,MUS,African UN member state with no map polygon (saved separately),67
+gender_edu_gap.csv,Mexico,MEX,Not an African country in the master list,61
+gender_edu_gap.csv,Micronesia (country),FSM,Not an African country in the master list,2
+gender_edu_gap.csv,Middle East and North Africa (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Middle-income countries,(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Moldova,MDA,Not an African country in the master list,22
+gender_edu_gap.csv,Mongolia,MNG,Not an African country in the master list,27
+gender_edu_gap.csv,Montenegro,MNE,Not an African country in the master list,20
+gender_edu_gap.csv,Myanmar,MMR,Not an African country in the master list,55
+gender_edu_gap.csv,Nauru,NRU,Not an African country in the master list,4
+gender_edu_gap.csv,Nepal,NPL,Not an African country in the master list,57
+gender_edu_gap.csv,Netherlands,NLD,Not an African country in the master list,66
+gender_edu_gap.csv,New Zealand,NZL,Not an African country in the master list,54
+gender_edu_gap.csv,Nicaragua,NIC,Not an African country in the master list,63
+gender_edu_gap.csv,North America,(none),Aggregate or region (no country ISO3 code),33
+gender_edu_gap.csv,North America (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,North Korea,PRK,Not an African country in the master list,3
+gender_edu_gap.csv,North Macedonia,MKD,Not an African country in the master list,30
+gender_edu_gap.csv,Norway,NOR,Not an African country in the master list,69
+gender_edu_gap.csv,Oceania,(none),Aggregate or region (no country ISO3 code),33
+gender_edu_gap.csv,Oman,OMN,Not an African country in the master list,36
+gender_edu_gap.csv,Pakistan,PAK,Not an African country in the master list,56
+gender_edu_gap.csv,Palau,PLW,Not an African country in the master list,4
+gender_edu_gap.csv,Palestine,PSE,Not an African country in the master list,26
+gender_edu_gap.csv,Panama,PAN,Not an African country in the master list,61
+gender_edu_gap.csv,Papua New Guinea,PNG,Not an African country in the master list,8
+gender_edu_gap.csv,Paraguay,PRY,Not an African country in the master list,60
+gender_edu_gap.csv,Peru,PER,Not an African country in the master list,56
+gender_edu_gap.csv,Philippines,PHL,Not an African country in the master list,63
+gender_edu_gap.csv,Poland,POL,Not an African country in the master list,69
+gender_edu_gap.csv,Portugal,PRT,Not an African country in the master list,65
+gender_edu_gap.csv,Puerto Rico,PRI,Not an African country in the master list,10
+gender_edu_gap.csv,Qatar,QAT,Not an African country in the master list,37
+gender_edu_gap.csv,Reunion,REU,Not an African country in the master list,33
+gender_edu_gap.csv,Romania,ROU,Not an African country in the master list,69
+gender_edu_gap.csv,Russia,RUS,Not an African country in the master list,57
+gender_edu_gap.csv,Saint Kitts and Nevis,KNA,Not an African country in the master list,21
+gender_edu_gap.csv,Saint Lucia,LCA,Not an African country in the master list,28
+gender_edu_gap.csv,Saint Vincent and the Grenadines,VCT,Not an African country in the master list,20
+gender_edu_gap.csv,Samoa,WSM,Not an African country in the master list,18
+gender_edu_gap.csv,San Marino,SMR,Not an African country in the master list,16
+gender_edu_gap.csv,Saudi Arabia,SAU,Not an African country in the master list,34
+gender_edu_gap.csv,Serbia,SRB,Not an African country in the master list,54
+gender_edu_gap.csv,Seychelles,SYC,African UN member state with no map polygon (saved separately),27
+gender_edu_gap.csv,Singapore,SGP,Not an African country in the master list,5
+gender_edu_gap.csv,Sint Maarten (Dutch part),SXM,Not an African country in the master list,3
+gender_edu_gap.csv,Slovakia,SVK,Not an African country in the master list,28
+gender_edu_gap.csv,Slovenia,SVN,Not an African country in the master list,36
+gender_edu_gap.csv,Solomon Islands,SLB,Not an African country in the master list,9
+gender_edu_gap.csv,South America,(none),Aggregate or region (no country ISO3 code),33
+gender_edu_gap.csv,South Asia (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,South Korea,KOR,Not an African country in the master list,69
+gender_edu_gap.csv,Spain,ESP,Not an African country in the master list,69
+gender_edu_gap.csv,Sri Lanka,LKA,Not an African country in the master list,53
+gender_edu_gap.csv,Sub-Saharan Africa (WB),(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Suriname,SUR,Not an African country in the master list,21
+gender_edu_gap.csv,Sweden,SWE,Not an African country in the master list,69
+gender_edu_gap.csv,Switzerland,CHE,Not an African country in the master list,68
+gender_edu_gap.csv,Syria,SYR,Not an African country in the master list,66
+gender_edu_gap.csv,Taiwan,TWN,Not an African country in the master list,33
+gender_edu_gap.csv,Tajikistan,TJK,Not an African country in the master list,19
+gender_edu_gap.csv,Thailand,THA,Not an African country in the master list,57
+gender_edu_gap.csv,Tonga,TON,Not an African country in the master list,14
+gender_edu_gap.csv,Trinidad and Tobago,TTO,Not an African country in the master list,54
+gender_edu_gap.csv,Turkey,TUR,Not an African country in the master list,68
+gender_edu_gap.csv,Turkmenistan,TKM,Not an African country in the master list,3
+gender_edu_gap.csv,Turks and Caicos Islands,TCA,Not an African country in the master list,2
+gender_edu_gap.csv,Tuvalu,TUV,Not an African country in the master list,4
+gender_edu_gap.csv,Ukraine,UKR,Not an African country in the master list,18
+gender_edu_gap.csv,United Arab Emirates,ARE,Not an African country in the master list,20
+gender_edu_gap.csv,United Kingdom,GBR,Not an African country in the master list,69
+gender_edu_gap.csv,United States,USA,Not an African country in the master list,58
+gender_edu_gap.csv,Upper-middle-income countries,(none),Aggregate or region (no country ISO3 code),36
+gender_edu_gap.csv,Uruguay,URY,Not an African country in the master list,62
+gender_edu_gap.csv,Uzbekistan,UZB,Not an African country in the master list,23
+gender_edu_gap.csv,Vanuatu,VUT,Not an African country in the master list,10
+gender_edu_gap.csv,Venezuela,VEN,Not an African country in the master list,56
+gender_edu_gap.csv,Vietnam,VNM,Not an African country in the master list,18
+gender_edu_gap.csv,World,OWID_WRL,Aggregate or region (no country ISO3 code),69
+gender_edu_gap.csv,Yemen,YEM,Not an African country in the master list,48
+children-not-in-school.csv,Albania,ALB,Not an African country in the master list,20
+children-not-in-school.csv,Andorra,AND,Not an African country in the master list,23
+children-not-in-school.csv,Anguilla,AIA,Not an African country in the master list,15
+children-not-in-school.csv,Antigua and Barbuda,ATG,Not an African country in the master list,7
+children-not-in-school.csv,Argentina,ARG,Not an African country in the master list,26
+children-not-in-school.csv,Armenia,ARM,Not an African country in the master list,10
+children-not-in-school.csv,Aruba,ABW,Not an African country in the master list,14
+children-not-in-school.csv,Australia,AUS,Not an African country in the master list,22
+children-not-in-school.csv,Austria,AUT,Not an African country in the master list,24
+children-not-in-school.csv,Azerbaijan,AZE,Not an African country in the master list,25
+children-not-in-school.csv,Bahamas,BHS,Not an African country in the master list,12
+children-not-in-school.csv,Bahrain,BHR,Not an African country in the master list,19
+children-not-in-school.csv,Bangladesh,BGD,Not an African country in the master list,4
+children-not-in-school.csv,Barbados,BRB,Not an African country in the master list,24
+children-not-in-school.csv,Belarus,BLR,Not an African country in the master list,24
+children-not-in-school.csv,Belgium,BEL,Not an African country in the master list,23
+children-not-in-school.csv,Belize,BLZ,Not an African country in the master list,25
+children-not-in-school.csv,Bermuda,BMU,Not an African country in the master list,2
+children-not-in-school.csv,Bhutan,BTN,Not an African country in the master list,8
+children-not-in-school.csv,Bolivia,BOL,Not an African country in the master list,27
+children-not-in-school.csv,Bosnia and Herzegovina,BIH,Not an African country in the master list,11
+children-not-in-school.csv,Brazil,BRA,Not an African country in the master list,12
+children-not-in-school.csv,British Virgin Islands,VGB,Not an African country in the master list,20
+children-not-in-school.csv,Brunei,BRN,Not an African country in the master list,19
+children-not-in-school.csv,Bulgaria,BGR,Not an African country in the master list,24
+children-not-in-school.csv,Cambodia,KHM,Not an African country in the master list,18
+children-not-in-school.csv,Canada,CAN,Not an African country in the master list,6
+children-not-in-school.csv,Cayman Islands,CYM,Not an African country in the master list,16
+children-not-in-school.csv,Chile,CHL,Not an African country in the master list,18
+children-not-in-school.csv,Colombia,COL,Not an African country in the master list,20
+children-not-in-school.csv,Cook Islands,COK,Not an African country in the master list,12
+children-not-in-school.csv,Costa Rica,CRI,Not an African country in the master list,14
+children-not-in-school.csv,Croatia,HRV,Not an African country in the master list,21
+children-not-in-school.csv,Cuba,CUB,Not an African country in the master list,25
+children-not-in-school.csv,Curacao,CUW,Not an African country in the master list,3
+children-not-in-school.csv,Cyprus,CYP,Not an African country in the master list,24
+children-not-in-school.csv,Czechia,CZE,Not an African country in the master list,23
+children-not-in-school.csv,Denmark,DNK,Not an African country in the master list,23
+children-not-in-school.csv,Dominica,DMA,Not an African country in the master list,9
+children-not-in-school.csv,Dominican Republic,DOM,Not an African country in the master list,25
+children-not-in-school.csv,East Timor,TLS,Not an African country in the master list,8
+children-not-in-school.csv,Ecuador,ECU,Not an African country in the master list,16
+children-not-in-school.csv,El Salvador,SLV,Not an African country in the master list,25
+children-not-in-school.csv,Estonia,EST,Not an African country in the master list,15
+children-not-in-school.csv,Fiji,FJI,Not an African country in the master list,12
+children-not-in-school.csv,Finland,FIN,Not an African country in the master list,24
+children-not-in-school.csv,France,FRA,Not an African country in the master list,24
+children-not-in-school.csv,Georgia,GEO,Not an African country in the master list,4
+children-not-in-school.csv,Germany,DEU,Not an African country in the master list,24
+children-not-in-school.csv,Gibraltar,GIB,Not an African country in the master list,7
+children-not-in-school.csv,Greece,GRC,Not an African country in the master list,22
+children-not-in-school.csv,Grenada,GRD,Not an African country in the master list,17
+children-not-in-school.csv,Guatemala,GTM,Not an African country in the master list,25
+children-not-in-school.csv,Guyana,GUY,Not an African country in the master list,10
+children-not-in-school.csv,Haiti,HTI,Not an African country in the master list,1
+children-not-in-school.csv,Honduras,HND,Not an African country in the master list,22
+children-not-in-school.csv,Hong Kong,HKG,Not an African country in the master list,23
+children-not-in-school.csv,Hungary,HUN,Not an African country in the master list,24
+children-not-in-school.csv,Iceland,ISL,Not an African country in the master list,26
+children-not-in-school.csv,India,IND,Not an African country in the master list,5
+children-not-in-school.csv,Indonesia,IDN,Not an African country in the master list,15
+children-not-in-school.csv,Iran,IRN,Not an African country in the master list,7
+children-not-in-school.csv,Iraq,IRQ,Not an African country in the master list,5
+children-not-in-school.csv,Ireland,IRL,Not an African country in the master list,12
+children-not-in-school.csv,Israel,ISR,Not an African country in the master list,24
+children-not-in-school.csv,Italy,ITA,Not an African country in the master list,23
+children-not-in-school.csv,Jamaica,JAM,Not an African country in the master list,11
+children-not-in-school.csv,Japan,JPN,Not an African country in the master list,11
+children-not-in-school.csv,Jordan,JOR,Not an African country in the master list,19
+children-not-in-school.csv,Kazakhstan,KAZ,Not an African country in the master list,22
+children-not-in-school.csv,Kiribati,KIR,Not an African country in the master list,3
+children-not-in-school.csv,Kuwait,KWT,Not an African country in the master list,19
+children-not-in-school.csv,Kyrgyzstan,KGZ,Not an African country in the master list,26
+children-not-in-school.csv,Laos,LAO,Not an African country in the master list,27
+children-not-in-school.csv,Latvia,LVA,Not an African country in the master list,22
+children-not-in-school.csv,Lebanon,LBN,Not an African country in the master list,26
+children-not-in-school.csv,Liechtenstein,LIE,Not an African country in the master list,18
+children-not-in-school.csv,Lithuania,LTU,Not an African country in the master list,24
+children-not-in-school.csv,Luxembourg,LUX,Not an African country in the master list,21
+children-not-in-school.csv,Macao,MAC,Not an African country in the master list,24
+children-not-in-school.csv,Malaysia,MYS,Not an African country in the master list,21
+children-not-in-school.csv,Maldives,MDV,Not an African country in the master list,23
+children-not-in-school.csv,Malta,MLT,Not an African country in the master list,13
+children-not-in-school.csv,Marshall Islands,MHL,Not an African country in the master list,10
+children-not-in-school.csv,Mauritius,MUS,African UN member state with no map polygon (saved separately),26
+children-not-in-school.csv,Mexico,MEX,Not an African country in the master list,25
+children-not-in-school.csv,Micronesia (country),FSM,Not an African country in the master list,9
+children-not-in-school.csv,Moldova,MDA,Not an African country in the master list,13
+children-not-in-school.csv,Monaco,MCO,Not an African country in the master list,2
+children-not-in-school.csv,Mongolia,MNG,Not an African country in the master list,18
+children-not-in-school.csv,Montenegro,MNE,Not an African country in the master list,14
+children-not-in-school.csv,Montserrat,MSR,Not an African country in the master list,17
+children-not-in-school.csv,Myanmar,MMR,Not an African country in the master list,7
+children-not-in-school.csv,Nauru,NRU,Not an African country in the master list,10
+children-not-in-school.csv,Nepal,NPL,Not an African country in the master list,11
+children-not-in-school.csv,Netherlands,NLD,Not an African country in the master list,11
+children-not-in-school.csv,New Zealand,NZL,Not an African country in the master list,11
+children-not-in-school.csv,Nicaragua,NIC,Not an African country in the master list,11
+children-not-in-school.csv,Niue,NIU,Not an African country in the master list,10
+children-not-in-school.csv,North Macedonia,MKD,Not an African country in the master list,23
+children-not-in-school.csv,Norway,NOR,Not an African country in the master list,24
+children-not-in-school.csv,Oman,OMN,Not an African country in the master list,14
+children-not-in-school.csv,Pakistan,PAK,Not an African country in the master list,4
+children-not-in-school.csv,Palau,PLW,Not an African country in the master list,4
+children-not-in-school.csv,Palestine,PSE,Not an African country in the master list,24
+children-not-in-school.csv,Panama,PAN,Not an African country in the master list,22
+children-not-in-school.csv,Papua New Guinea,PNG,Not an African country in the master list,6
+children-not-in-school.csv,Paraguay,PRY,Not an African country in the master list,20
+children-not-in-school.csv,Peru,PER,Not an African country in the master list,27
+children-not-in-school.csv,Philippines,PHL,Not an African country in the master list,18
+children-not-in-school.csv,Poland,POL,Not an African country in the master list,22
+children-not-in-school.csv,Portugal,PRT,Not an African country in the master list,23
+children-not-in-school.csv,Puerto Rico,PRI,Not an African country in the master list,10
+children-not-in-school.csv,Qatar,QAT,Not an African country in the master list,22
+children-not-in-school.csv,Romania,ROU,Not an African country in the master list,23
+children-not-in-school.csv,Russia,RUS,Not an African country in the master list,15
+children-not-in-school.csv,Saint Helena,SHN,Not an African country in the master list,1
+children-not-in-school.csv,Saint Kitts and Nevis,KNA,Not an African country in the master list,7
+children-not-in-school.csv,Saint Lucia,LCA,Not an African country in the master list,23
+children-not-in-school.csv,Saint Vincent and the Grenadines,VCT,Not an African country in the master list,7
+children-not-in-school.csv,Samoa,WSM,Not an African country in the master list,17
+children-not-in-school.csv,San Marino,SMR,Not an African country in the master list,14
+children-not-in-school.csv,Saudi Arabia,SAU,Not an African country in the master list,11
+children-not-in-school.csv,Serbia,SRB,Not an African country in the master list,17
+children-not-in-school.csv,Seychelles,SYC,African UN member state with no map polygon (saved separately),25
+children-not-in-school.csv,Singapore,SGP,Not an African country in the master list,6
+children-not-in-school.csv,Sint Maarten (Dutch part),SXM,Not an African country in the master list,1
+children-not-in-school.csv,Slovakia,SVK,Not an African country in the master list,24
+children-not-in-school.csv,Slovenia,SVN,Not an African country in the master list,23
+children-not-in-school.csv,Solomon Islands,SLB,Not an African country in the master list,8
+children-not-in-school.csv,South Korea,KOR,Not an African country in the master list,12
+children-not-in-school.csv,Spain,ESP,Not an African country in the master list,12
+children-not-in-school.csv,Sri Lanka,LKA,Not an African country in the master list,10
+children-not-in-school.csv,Suriname,SUR,Not an African country in the master list,17
+children-not-in-school.csv,Sweden,SWE,Not an African country in the master list,24
+children-not-in-school.csv,Switzerland,CHE,Not an African country in the master list,25
+children-not-in-school.csv,Syria,SYR,Not an African country in the master list,20
+children-not-in-school.csv,Tajikistan,TJK,Not an African country in the master list,19
+children-not-in-school.csv,Thailand,THA,Not an African country in the master list,18
+children-not-in-school.csv,Tokelau,TKL,Not an African country in the master list,7
+children-not-in-school.csv,Tonga,TON,Not an African country in the master list,7
+children-not-in-school.csv,Trinidad and Tobago,TTO,Not an African country in the master list,10
+children-not-in-school.csv,Turkey,TUR,Not an African country in the master list,20
+children-not-in-school.csv,Turkmenistan,TKM,Not an African country in the master list,1
+children-not-in-school.csv,Turks and Caicos Islands,TCA,Not an African country in the master list,16
+children-not-in-school.csv,Tuvalu,TUV,Not an African country in the master list,8
+children-not-in-school.csv,Ukraine,UKR,Not an African country in the master list,9
+children-not-in-school.csv,United Arab Emirates,ARE,Not an African country in the master list,15
+children-not-in-school.csv,United Kingdom,GBR,Not an African country in the master list,24
+children-not-in-school.csv,United States,USA,Not an African country in the master list,9
+children-not-in-school.csv,Uruguay,URY,Not an African country in the master list,17
+children-not-in-school.csv,Uzbekistan,UZB,Not an African country in the master list,17
+children-not-in-school.csv,Vanuatu,VUT,Not an African country in the master list,6
+children-not-in-school.csv,Venezuela,VEN,Not an African country in the master list,20
+children-not-in-school.csv,Vietnam,VNM,Not an African country in the master list,20
+children-not-in-school.csv,Yemen,YEM,Not an African country in the master list,5

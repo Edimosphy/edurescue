@@ -1,0 +1,28 @@
+confirms,check,passed,detail
+C1,Observation count per indicator equals non-blank cells in raw files (54 map countries),True,all 12 indicators match
+C1,"No duplicate (iso3, indicator, year) rows",True,
+C1,Every ISO3 in observations is in the master list,True,
+C1,"Accounting reconciles: observed cells + blank cells = source rows, for every indicator",True,
+C2,"Mauritius/Seychelles file holds every non-blank raw observation, values identical",True,497 rows in file vs 497 in raw; problems: none
+C2,"Unmapped file contains only MUS and SYC, and they are absent from the main tables",True,
+C2,Unmapped observation count is 497 as approved,True,497 rows
+C3,Every value in the observations table is identical to its raw value,True,0 differences
+C3,Raw files unchanged by the pipeline (SHA-256 before = after),True,6 files
+C4,"Zero values per indicator equal the raw zero count (none removed, none added)",True,1411 zeros preserved
+C4,Flagged zeros are still present in the observations table (flagging does not exclude),True,"1407 flagged for review, 0 excluded"
+C5,Per file: mapped rows + logged removed rows = total source rows,True,
+C5,Every logged removal has a non-empty reason,True,752 log lines
+C6,Latest table uses the true latest year of each country and indicator,True,
+C6,Every latest row (year and value) exists unchanged in the observations table,True,
+C6,"Every value in the wide table has an observation year beside it, and no gap is filled",True,
+C7,Derived total exists exactly for the country-years where male and female are both present,True,348 derived vs 348 eligible
+C7,Derived total equals male + female,True,
+C7,Derived rows are labelled derived (status and flag),True,
+C7,Country-years with only one sex reported have no derived total,True,1 partial country-year(s)
+G,Gender same-year pairs: each pair's female and male values come from the same country and year,True,151 pairs; 11 cannot be calculated
+G,Latest years per indicator were NOT aligned by discarding data (each indicator keeps its own latest year),True,
+G,Master list: 54 unique ISO3 codes (52 UN states + ESH + MYT),True,
+G,All units carry a status and none is marked verified,True,"9 provisional, 4 header-stated; 0 verified"
+G,Percent indicators within 0-100 and counts non-negative,True,
+G,Pre-primary indicator is the only unverified one,True,
+G,No retention/infrastructure indicators exist,True,

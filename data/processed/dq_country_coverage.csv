@@ -1,0 +1,55 @@
+iso3,country,feature_type,has_basic_education_share,has_lays,has_out_of_school_counts,has_gender_primary,has_gender_secondary,has_gender_tertiary,has_pre_primary_unverified,n_verified_groups_available,n_verified_groups_possible
+AGO,Angola,UN member state,False,True,True,True,True,True,True,5,6
+BDI,Burundi,UN member state,True,True,True,True,True,True,True,6,6
+BEN,Benin,UN member state,True,True,True,True,True,True,True,6,6
+BFA,Burkina Faso,UN member state,True,True,True,True,True,True,True,6,6
+BWA,Botswana,UN member state,False,True,True,True,True,True,True,5,6
+CAF,Central African Republic,UN member state,True,True,True,True,True,True,True,6,6
+CIV,Ivory Coast,UN member state,True,True,True,True,True,True,True,6,6
+CMR,Cameroon,UN member state,True,True,True,True,True,True,True,6,6
+COD,Democratic Republic of the Congo,UN member state,True,True,True,True,True,True,False,6,6
+COG,Republic of the Congo,UN member state,True,True,True,True,False,True,True,5,6
+COM,Comoros,UN member state,True,True,True,True,True,True,True,6,6
+CPV,Cape Verde,UN member state,True,False,True,True,True,True,True,5,6
+DJI,Djibouti,UN member state,False,False,True,True,True,True,False,4,6
+DZA,Algeria,UN member state,True,True,True,True,True,True,True,6,6
+EGY,Egypt,UN member state,True,True,True,True,True,True,True,6,6
+ERI,Eritrea,UN member state,False,False,True,True,True,True,True,4,6
+ESH,Western Sahara,Additional geographic feature (not a UN member state),False,False,False,False,False,False,False,0,6
+ETH,Ethiopia,UN member state,True,True,True,True,True,True,True,6,6
+GAB,Gabon,UN member state,True,True,False,True,False,True,True,4,6
+GHA,Ghana,UN member state,True,True,True,True,True,True,True,6,6
+GIN,Guinea,UN member state,True,True,True,True,True,True,True,6,6
+GMB,The Gambia,UN member state,True,True,False,True,True,True,True,5,6
+GNB,Guinea-Bissau,UN member state,True,False,True,True,True,True,True,5,6
+GNQ,Equatorial Guinea,UN member state,True,False,False,True,True,True,True,4,6
+KEN,Kenya,UN member state,True,True,True,True,True,True,True,6,6
+LBR,Liberia,UN member state,True,True,True,True,True,True,True,6,6
+LBY,Libya,UN member state,False,False,False,True,True,True,False,3,6
+LSO,Lesotho,UN member state,True,True,True,True,True,True,True,6,6
+MAR,Morocco,UN member state,True,True,True,True,True,True,True,6,6
+MDG,Madagascar,UN member state,True,True,True,True,True,True,True,6,6
+MLI,Mali,UN member state,True,True,True,True,True,True,True,6,6
+MOZ,Mozambique,UN member state,True,True,True,True,True,True,False,6,6
+MRT,Mauritania,UN member state,False,True,True,True,True,True,False,5,6
+MWI,Malawi,UN member state,True,True,True,True,True,True,False,6,6
+MYT,Mayotte,Additional geographic feature (not a UN member state),False,False,False,False,False,False,False,0,6
+NAM,Namibia,UN member state,True,True,True,True,True,True,True,6,6
+NER,Niger,UN member state,True,True,True,True,True,True,True,6,6
+NGA,Nigeria,UN member state,True,True,False,True,False,True,True,4,6
+RWA,Rwanda,UN member state,True,True,True,True,True,True,True,6,6
+SDN,Sudan,UN member state,True,True,True,True,True,True,True,6,6
+SEN,Senegal,UN member state,True,True,True,True,True,True,True,6,6
+SLE,Sierra Leone,UN member state,True,True,True,True,True,True,True,6,6
+SOM,Somalia,UN member state,True,False,True,False,False,True,False,3,6
+SSD,South Sudan,UN member state,False,True,True,True,True,True,True,5,6
+STP,São Tomé and Príncipe,UN member state,True,False,True,True,True,True,True,5,6
+SWZ,Eswatini,UN member state,True,True,True,True,True,True,True,6,6
+TCD,Chad,UN member state,True,True,True,True,True,True,True,6,6
+TGO,Togo,UN member state,False,True,True,True,True,True,True,5,6
+TUN,Tunisia,UN member state,True,True,False,True,True,True,True,5,6
+TZA,Tanzania,UN member state,True,True,False,True,True,True,True,5,6
+UGA,Uganda,UN member state,True,True,False,True,True,True,True,5,6
+ZAF,South Africa,UN member state,True,True,True,True,True,True,True,6,6
+ZMB,Zambia,UN member state,True,True,False,True,True,True,True,5,6
+ZWE,Zimbabwe,UN member state,True,True,True,True,True,True,True,6,6

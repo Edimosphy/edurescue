@@ -1,0 +1,1135 @@
+map_id,iso3,country,feature_type,map_note,status,value,observation_year,indicator_id,mode,requested_year
+E01,ETH,Ethiopia,UN member state,,value,4.3491125,2020.0,lays,exact_year,2020
+E01,SSD,South Sudan,UN member state,,value,2.5113463,2020.0,lays,exact_year,2020
+E01,SOM,Somalia,UN member state,,missing,,,lays,exact_year,2020
+E01,MWI,Malawi,UN member state,,value,5.5056524,2020.0,lays,exact_year,2020
+E01,TZA,Tanzania,UN member state,,value,4.4849176,2020.0,lays,exact_year,2020
+E01,MAR,Morocco,UN member state,,value,6.3176813,2020.0,lays,exact_year,2020
+E01,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,lays,exact_year,2020
+E01,COG,Republic of the Congo,UN member state,,value,5.2851167,2020.0,lays,exact_year,2020
+E01,COD,Democratic Republic of the Congo,UN member state,,value,4.5322757,2020.0,lays,exact_year,2020
+E01,NAM,Namibia,UN member state,,value,6.106065,2020.0,lays,exact_year,2020
+E01,ZAF,South Africa,UN member state,,value,5.603404,2020.0,lays,exact_year,2020
+E01,LBY,Libya,UN member state,,missing,,,lays,exact_year,2020
+E01,TUN,Tunisia,UN member state,,value,6.494052,2020.0,lays,exact_year,2020
+E01,ZMB,Zambia,UN member state,,value,5.036293,2020.0,lays,exact_year,2020
+E01,SLE,Sierra Leone,UN member state,,value,4.8547077,2020.0,lays,exact_year,2020
+E01,GIN,Guinea,UN member state,,value,4.56822,2020.0,lays,exact_year,2020
+E01,LBR,Liberia,UN member state,,value,2.2065024,2020.0,lays,exact_year,2020
+E01,CAF,Central African Republic,UN member state,,value,2.6961548,2020.0,lays,exact_year,2020
+E01,SDN,Sudan,UN member state,,value,4.301438,2020.0,lays,exact_year,2020
+E01,DJI,Djibouti,UN member state,,missing,,,lays,exact_year,2020
+E01,ERI,Eritrea,UN member state,,missing,,,lays,exact_year,2020
+E01,CIV,Ivory Coast,UN member state,,value,4.811591,2020.0,lays,exact_year,2020
+E01,MLI,Mali,UN member state,,value,2.5783932,2020.0,lays,exact_year,2020
+E01,SEN,Senegal,UN member state,,value,4.838319,2020.0,lays,exact_year,2020
+E01,NGA,Nigeria,UN member state,,value,5.0383425,2020.0,lays,exact_year,2020
+E01,BEN,Benin,UN member state,,value,5.6664166,2020.0,lays,exact_year,2020
+E01,AGO,Angola,UN member state,,value,4.2349777,2020.0,lays,exact_year,2020
+E01,BWA,Botswana,UN member state,,value,5.0830455,2020.0,lays,exact_year,2020
+E01,ZWE,Zimbabwe,UN member state,,value,7.0066104,2020.0,lays,exact_year,2020
+E01,TCD,Chad,UN member state,,value,2.830429,2020.0,lays,exact_year,2020
+E01,DZA,Algeria,UN member state,,value,7.0915527,2020.0,lays,exact_year,2020
+E01,MOZ,Mozambique,UN member state,,value,4.471788,2020.0,lays,exact_year,2020
+E01,SWZ,Eswatini,UN member state,,value,4.5254297,2020.0,lays,exact_year,2020
+E01,BDI,Burundi,UN member state,,value,5.1646743,2020.0,lays,exact_year,2020
+E01,RWA,Rwanda,UN member state,,value,3.9257712,2020.0,lays,exact_year,2020
+E01,UGA,Uganda,UN member state,,value,4.335872,2020.0,lays,exact_year,2020
+E01,LSO,Lesotho,UN member state,,value,6.314051,2020.0,lays,exact_year,2020
+E01,CMR,Cameroon,UN member state,,value,5.2868743,2020.0,lays,exact_year,2020
+E01,GAB,Gabon,UN member state,,value,6.024927,2020.0,lays,exact_year,2020
+E01,NER,Niger,UN member state,,value,2.682462,2020.0,lays,exact_year,2020
+E01,BFA,Burkina Faso,UN member state,,value,4.5330615,2020.0,lays,exact_year,2020
+E01,TGO,Togo,UN member state,,value,5.9727387,2020.0,lays,exact_year,2020
+E01,GHA,Ghana,UN member state,,value,5.9587283,2020.0,lays,exact_year,2020
+E01,GNB,Guinea-Bissau,UN member state,,missing,,,lays,exact_year,2020
+E01,EGY,Egypt,UN member state,,value,6.5293627,2020.0,lays,exact_year,2020
+E01,MRT,Mauritania,UN member state,,value,4.2314367,2020.0,lays,exact_year,2020
+E01,KEN,Kenya,UN member state,,value,8.469239,2020.0,lays,exact_year,2020
+E01,GNQ,Equatorial Guinea,UN member state,,missing,,,lays,exact_year,2020
+E01,GMB,The Gambia,UN member state,,value,5.3754196,2020.0,lays,exact_year,2020
+E01,MDG,Madagascar,UN member state,,value,4.713441,2020.0,lays,exact_year,2020
+E01,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,lays,exact_year,2020
+E01,COM,Comoros,UN member state,,value,5.12939,2020.0,lays,exact_year,2020
+E01,STP,São Tomé and Príncipe,UN member state,,missing,,,lays,exact_year,2020
+E01,CPV,Cape Verde,UN member state,,missing,,,lays,exact_year,2020
+E02,ETH,Ethiopia,UN member state,,missing,,,lays,exact_year,2010
+E02,SSD,South Sudan,UN member state,,missing,,,lays,exact_year,2010
+E02,SOM,Somalia,UN member state,,missing,,,lays,exact_year,2010
+E02,MWI,Malawi,UN member state,,value,5.1356025,2010.0,lays,exact_year,2010
+E02,TZA,Tanzania,UN member state,,missing,,,lays,exact_year,2010
+E02,MAR,Morocco,UN member state,,value,5.7517395,2010.0,lays,exact_year,2010
+E02,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,lays,exact_year,2010
+E02,COG,Republic of the Congo,UN member state,,value,5.595566,2010.0,lays,exact_year,2010
+E02,COD,Democratic Republic of the Congo,UN member state,,missing,,,lays,exact_year,2010
+E02,NAM,Namibia,UN member state,,value,5.4058714,2010.0,lays,exact_year,2010
+E02,ZAF,South Africa,UN member state,,value,6.2357073,2010.0,lays,exact_year,2010
+E02,LBY,Libya,UN member state,,missing,,,lays,exact_year,2010
+E02,TUN,Tunisia,UN member state,,value,6.803711,2010.0,lays,exact_year,2010
+E02,ZMB,Zambia,UN member state,,missing,,,lays,exact_year,2010
+E02,SLE,Sierra Leone,UN member state,,missing,,,lays,exact_year,2010
+E02,GIN,Guinea,UN member state,,missing,,,lays,exact_year,2010
+E02,LBR,Liberia,UN member state,,missing,,,lays,exact_year,2010
+E02,CAF,Central African Republic,UN member state,,missing,,,lays,exact_year,2010
+E02,SDN,Sudan,UN member state,,missing,,,lays,exact_year,2010
+E02,DJI,Djibouti,UN member state,,missing,,,lays,exact_year,2010
+E02,ERI,Eritrea,UN member state,,missing,,,lays,exact_year,2010
+E02,CIV,Ivory Coast,UN member state,,value,3.0248766,2010.0,lays,exact_year,2010
+E02,MLI,Mali,UN member state,,missing,,,lays,exact_year,2010
+E02,SEN,Senegal,UN member state,,value,4.5150957,2010.0,lays,exact_year,2010
+E02,NGA,Nigeria,UN member state,,missing,,,lays,exact_year,2010
+E02,BEN,Benin,UN member state,,value,4.9740124,2010.0,lays,exact_year,2010
+E02,AGO,Angola,UN member state,,missing,,,lays,exact_year,2010
+E02,BWA,Botswana,UN member state,,value,5.109524,2010.0,lays,exact_year,2010
+E02,ZWE,Zimbabwe,UN member state,,value,6.8357744,2010.0,lays,exact_year,2010
+E02,TCD,Chad,UN member state,,value,2.7752626,2010.0,lays,exact_year,2010
+E02,DZA,Algeria,UN member state,,value,7.2022004,2010.0,lays,exact_year,2010
+E02,MOZ,Mozambique,UN member state,,missing,,,lays,exact_year,2010
+E02,SWZ,Eswatini,UN member state,,value,4.089244,2010.0,lays,exact_year,2010
+E02,BDI,Burundi,UN member state,,value,4.3617525,2010.0,lays,exact_year,2010
+E02,RWA,Rwanda,UN member state,,missing,,,lays,exact_year,2010
+E02,UGA,Uganda,UN member state,,value,3.9197464,2010.0,lays,exact_year,2010
+E02,LSO,Lesotho,UN member state,,value,5.3775744,2010.0,lays,exact_year,2010
+E02,CMR,Cameroon,UN member state,,value,5.451394,2010.0,lays,exact_year,2010
+E02,GAB,Gabon,UN member state,,missing,,,lays,exact_year,2010
+E02,NER,Niger,UN member state,,missing,,,lays,exact_year,2010
+E02,BFA,Burkina Faso,UN member state,,value,3.1555173,2010.0,lays,exact_year,2010
+E02,TGO,Togo,UN member state,,value,4.5438156,2010.0,lays,exact_year,2010
+E02,GHA,Ghana,UN member state,,missing,,,lays,exact_year,2010
+E02,GNB,Guinea-Bissau,UN member state,,missing,,,lays,exact_year,2010
+E02,EGY,Egypt,UN member state,,value,6.486408,2010.0,lays,exact_year,2010
+E02,MRT,Mauritania,UN member state,,missing,,,lays,exact_year,2010
+E02,KEN,Kenya,UN member state,,missing,,,lays,exact_year,2010
+E02,GNQ,Equatorial Guinea,UN member state,,missing,,,lays,exact_year,2010
+E02,GMB,The Gambia,UN member state,,value,4.263064,2010.0,lays,exact_year,2010
+E02,MDG,Madagascar,UN member state,,value,5.1180897,2010.0,lays,exact_year,2010
+E02,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,lays,exact_year,2010
+E02,COM,Comoros,UN member state,,missing,,,lays,exact_year,2010
+E02,STP,São Tomé and Príncipe,UN member state,,missing,,,lays,exact_year,2010
+E02,CPV,Cape Verde,UN member state,,missing,,,lays,exact_year,2010
+E03,ETH,Ethiopia,UN member state,,value,43.0,2015.0,no_formal_education_share,exact_year,2015
+E03,SSD,South Sudan,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,SOM,Somalia,UN member state,,value,48.0,2015.0,no_formal_education_share,exact_year,2015
+E03,MWI,Malawi,UN member state,,value,21.0,2015.0,no_formal_education_share,exact_year,2015
+E03,TZA,Tanzania,UN member state,,value,15.000001,2015.0,no_formal_education_share,exact_year,2015
+E03,MAR,Morocco,UN member state,,value,39.0,2015.0,no_formal_education_share,exact_year,2015
+E03,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,no_formal_education_share,exact_year,2015
+E03,COG,Republic of the Congo,UN member state,,value,7.0,2015.0,no_formal_education_share,exact_year,2015
+E03,COD,Democratic Republic of the Congo,UN member state,,value,12.0,2015.0,no_formal_education_share,exact_year,2015
+E03,NAM,Namibia,UN member state,,value,8.0,2015.0,no_formal_education_share,exact_year,2015
+E03,ZAF,South Africa,UN member state,,value,5.0,2015.0,no_formal_education_share,exact_year,2015
+E03,LBY,Libya,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,TUN,Tunisia,UN member state,,value,19.0,2015.0,no_formal_education_share,exact_year,2015
+E03,ZMB,Zambia,UN member state,,value,6.0,2015.0,no_formal_education_share,exact_year,2015
+E03,SLE,Sierra Leone,UN member state,,value,52.0,2015.0,no_formal_education_share,exact_year,2015
+E03,GIN,Guinea,UN member state,,value,63.0,2015.0,no_formal_education_share,exact_year,2015
+E03,LBR,Liberia,UN member state,,value,69.0,2015.0,no_formal_education_share,exact_year,2015
+E03,CAF,Central African Republic,UN member state,,value,25.0,2015.0,no_formal_education_share,exact_year,2015
+E03,SDN,Sudan,UN member state,,value,56.0,2015.0,no_formal_education_share,exact_year,2015
+E03,DJI,Djibouti,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,ERI,Eritrea,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,CIV,Ivory Coast,UN member state,,value,40.0,2015.0,no_formal_education_share,exact_year,2015
+E03,MLI,Mali,UN member state,,value,73.0,2015.0,no_formal_education_share,exact_year,2015
+E03,SEN,Senegal,UN member state,,value,52.0,2015.0,no_formal_education_share,exact_year,2015
+E03,NGA,Nigeria,UN member state,,value,28.0,2015.0,no_formal_education_share,exact_year,2015
+E03,BEN,Benin,UN member state,,value,45.0,2015.0,no_formal_education_share,exact_year,2015
+E03,AGO,Angola,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,BWA,Botswana,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,ZWE,Zimbabwe,UN member state,,value,4.0,2015.0,no_formal_education_share,exact_year,2015
+E03,TCD,Chad,UN member state,,value,58.999996,2015.0,no_formal_education_share,exact_year,2015
+E03,DZA,Algeria,UN member state,,value,16.0,2015.0,no_formal_education_share,exact_year,2015
+E03,MOZ,Mozambique,UN member state,,value,58.0,2015.0,no_formal_education_share,exact_year,2015
+E03,SWZ,Eswatini,UN member state,,value,8.0,2015.0,no_formal_education_share,exact_year,2015
+E03,BDI,Burundi,UN member state,,value,37.0,2015.0,no_formal_education_share,exact_year,2015
+E03,RWA,Rwanda,UN member state,,value,24.0,2015.0,no_formal_education_share,exact_year,2015
+E03,UGA,Uganda,UN member state,,value,17.0,2015.0,no_formal_education_share,exact_year,2015
+E03,LSO,Lesotho,UN member state,,value,8.0,2015.0,no_formal_education_share,exact_year,2015
+E03,CMR,Cameroon,UN member state,,value,16.0,2015.0,no_formal_education_share,exact_year,2015
+E03,GAB,Gabon,UN member state,,value,7.0,2015.0,no_formal_education_share,exact_year,2015
+E03,NER,Niger,UN member state,,value,72.0,2015.0,no_formal_education_share,exact_year,2015
+E03,BFA,Burkina Faso,UN member state,,value,69.0,2015.0,no_formal_education_share,exact_year,2015
+E03,TGO,Togo,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,GHA,Ghana,UN member state,,value,33.0,2015.0,no_formal_education_share,exact_year,2015
+E03,GNB,Guinea-Bissau,UN member state,,value,46.0,2015.0,no_formal_education_share,exact_year,2015
+E03,EGY,Egypt,UN member state,,value,27.000002,2015.0,no_formal_education_share,exact_year,2015
+E03,MRT,Mauritania,UN member state,,missing,,,no_formal_education_share,exact_year,2015
+E03,KEN,Kenya,UN member state,,value,9.0,2015.0,no_formal_education_share,exact_year,2015
+E03,GNQ,Equatorial Guinea,UN member state,,value,7.0,2015.0,no_formal_education_share,exact_year,2015
+E03,GMB,The Gambia,UN member state,,value,35.0,2015.0,no_formal_education_share,exact_year,2015
+E03,MDG,Madagascar,UN member state,,value,21.0,2015.0,no_formal_education_share,exact_year,2015
+E03,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,no_formal_education_share,exact_year,2015
+E03,COM,Comoros,UN member state,,value,24.0,2015.0,no_formal_education_share,exact_year,2015
+E03,STP,São Tomé and Príncipe,UN member state,,value,9.0,2015.0,no_formal_education_share,exact_year,2015
+E03,CPV,Cape Verde,UN member state,,value,11.0,2015.0,no_formal_education_share,exact_year,2015
+E04,ETH,Ethiopia,UN member state,,value,38.0,2020.0,no_formal_education_share,exact_year,2020
+E04,SSD,South Sudan,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,SOM,Somalia,UN member state,,value,43.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MWI,Malawi,UN member state,,value,18.0,2020.0,no_formal_education_share,exact_year,2020
+E04,TZA,Tanzania,UN member state,,value,12.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MAR,Morocco,UN member state,,value,34.0,2020.0,no_formal_education_share,exact_year,2020
+E04,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,no_formal_education_share,exact_year,2020
+E04,COG,Republic of the Congo,UN member state,,value,4.0,2020.0,no_formal_education_share,exact_year,2020
+E04,COD,Democratic Republic of the Congo,UN member state,,value,10.0,2020.0,no_formal_education_share,exact_year,2020
+E04,NAM,Namibia,UN member state,,value,7.0,2020.0,no_formal_education_share,exact_year,2020
+E04,ZAF,South Africa,UN member state,,value,4.0,2020.0,no_formal_education_share,exact_year,2020
+E04,LBY,Libya,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,TUN,Tunisia,UN member state,,value,16.0,2020.0,no_formal_education_share,exact_year,2020
+E04,ZMB,Zambia,UN member state,,value,5.0,2020.0,no_formal_education_share,exact_year,2020
+E04,SLE,Sierra Leone,UN member state,,value,49.0,2020.0,no_formal_education_share,exact_year,2020
+E04,GIN,Guinea,UN member state,,value,58.0,2020.0,no_formal_education_share,exact_year,2020
+E04,LBR,Liberia,UN member state,,value,65.0,2020.0,no_formal_education_share,exact_year,2020
+E04,CAF,Central African Republic,UN member state,,value,21.0,2020.0,no_formal_education_share,exact_year,2020
+E04,SDN,Sudan,UN member state,,value,50.0,2020.0,no_formal_education_share,exact_year,2020
+E04,DJI,Djibouti,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,ERI,Eritrea,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,CIV,Ivory Coast,UN member state,,value,35.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MLI,Mali,UN member state,,value,70.0,2020.0,no_formal_education_share,exact_year,2020
+E04,SEN,Senegal,UN member state,,value,47.0,2020.0,no_formal_education_share,exact_year,2020
+E04,NGA,Nigeria,UN member state,,value,23.0,2020.0,no_formal_education_share,exact_year,2020
+E04,BEN,Benin,UN member state,,value,41.0,2020.0,no_formal_education_share,exact_year,2020
+E04,AGO,Angola,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,BWA,Botswana,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,ZWE,Zimbabwe,UN member state,,value,3.0,2020.0,no_formal_education_share,exact_year,2020
+E04,TCD,Chad,UN member state,,value,56.0,2020.0,no_formal_education_share,exact_year,2020
+E04,DZA,Algeria,UN member state,,value,13.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MOZ,Mozambique,UN member state,,value,54.000004,2020.0,no_formal_education_share,exact_year,2020
+E04,SWZ,Eswatini,UN member state,,value,6.0,2020.0,no_formal_education_share,exact_year,2020
+E04,BDI,Burundi,UN member state,,value,34.0,2020.0,no_formal_education_share,exact_year,2020
+E04,RWA,Rwanda,UN member state,,value,20.0,2020.0,no_formal_education_share,exact_year,2020
+E04,UGA,Uganda,UN member state,,value,15.000001,2020.0,no_formal_education_share,exact_year,2020
+E04,LSO,Lesotho,UN member state,,value,6.0,2020.0,no_formal_education_share,exact_year,2020
+E04,CMR,Cameroon,UN member state,,value,12.0,2020.0,no_formal_education_share,exact_year,2020
+E04,GAB,Gabon,UN member state,,value,5.0,2020.0,no_formal_education_share,exact_year,2020
+E04,NER,Niger,UN member state,,value,67.0,2020.0,no_formal_education_share,exact_year,2020
+E04,BFA,Burkina Faso,UN member state,,value,64.0,2020.0,no_formal_education_share,exact_year,2020
+E04,TGO,Togo,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,GHA,Ghana,UN member state,,value,29.0,2020.0,no_formal_education_share,exact_year,2020
+E04,GNB,Guinea-Bissau,UN member state,,value,41.0,2020.0,no_formal_education_share,exact_year,2020
+E04,EGY,Egypt,UN member state,,value,23.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MRT,Mauritania,UN member state,,missing,,,no_formal_education_share,exact_year,2020
+E04,KEN,Kenya,UN member state,,value,6.0,2020.0,no_formal_education_share,exact_year,2020
+E04,GNQ,Equatorial Guinea,UN member state,,value,6.0,2020.0,no_formal_education_share,exact_year,2020
+E04,GMB,The Gambia,UN member state,,value,31.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MDG,Madagascar,UN member state,,value,19.0,2020.0,no_formal_education_share,exact_year,2020
+E04,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,no_formal_education_share,exact_year,2020
+E04,COM,Comoros,UN member state,,value,19.0,2020.0,no_formal_education_share,exact_year,2020
+E04,STP,São Tomé and Príncipe,UN member state,,value,7.0,2020.0,no_formal_education_share,exact_year,2020
+E04,CPV,Cape Verde,UN member state,,value,9.0,2020.0,no_formal_education_share,exact_year,2020
+E05,ETH,Ethiopia,UN member state,,value,34.19589,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,SSD,South Sudan,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,SOM,Somalia,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,MWI,Malawi,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,TZA,Tanzania,UN member state,,value,54.43399,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,MAR,Morocco,UN member state,,value,72.11288,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,COG,Republic of the Congo,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,COD,Democratic Republic of the Congo,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,NAM,Namibia,UN member state,,value,89.49441,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,ZAF,South Africa,UN member state,,value,86.27335,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,LBY,Libya,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,TUN,Tunisia,UN member state,,value,94.97846,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,ZMB,Zambia,UN member state,,value,65.10989,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,SLE,Sierra Leone,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,GIN,Guinea,UN member state,,value,38.03668,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,LBR,Liberia,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,CAF,Central African Republic,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,SDN,Sudan,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,DJI,Djibouti,UN member state,,value,23.27237,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,ERI,Eritrea,UN member state,,value,49.21579,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,CIV,Ivory Coast,UN member state,,value,47.3909,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,MLI,Mali,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,SEN,Senegal,UN member state,,value,54.80801,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,NGA,Nigeria,UN member state,,value,59.17909,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,BEN,Benin,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,AGO,Angola,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,BWA,Botswana,UN member state,,value,87.82856,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,ZWE,Zimbabwe,UN member state,,value,89.00224,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,TCD,Chad,UN member state,,value,40.58358,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,DZA,Algeria,UN member state,,value,87.66998,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,MOZ,Mozambique,UN member state,,value,50.97578,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,SWZ,Eswatini,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,BDI,Burundi,UN member state,,value,37.49217,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,RWA,Rwanda,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,UGA,Uganda,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,LSO,Lesotho,UN member state,,value,77.21418,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,CMR,Cameroon,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,GAB,Gabon,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,NER,Niger,UN member state,,value,21.61453,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,BFA,Burkina Faso,UN member state,,value,29.99879,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,TGO,Togo,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,GHA,Ghana,UN member state,,value,61.53113,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,GNB,Guinea-Bissau,UN member state,,value,40.56695,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,EGY,Egypt,UN member state,,value,84.32374,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,MRT,Mauritania,UN member state,,value,59.06248,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,KEN,Kenya,UN member state,,value,64.41405,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,GNQ,Equatorial Guinea,UN member state,,value,58.41321,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,GMB,The Gambia,UN member state,,value,60.67818,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,MDG,Madagascar,UN member state,,value,66.44846,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,net_enrolment_primary_female,exact_year,2000
+E05,COM,Comoros,UN member state,,value,62.13601,2000.0,net_enrolment_primary_female,exact_year,2000
+E05,STP,São Tomé and Príncipe,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E05,CPV,Cape Verde,UN member state,,missing,,,net_enrolment_primary_female,exact_year,2000
+E06,ETH,Ethiopia,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,SSD,South Sudan,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,SOM,Somalia,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,MWI,Malawi,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,TZA,Tanzania,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,MAR,Morocco,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,COG,Republic of the Congo,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,COD,Democratic Republic of the Congo,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,NAM,Namibia,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,ZAF,South Africa,UN member state,,value,0.02,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,LBY,Libya,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,TUN,Tunisia,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,ZMB,Zambia,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,SLE,Sierra Leone,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,GIN,Guinea,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,LBR,Liberia,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,CAF,Central African Republic,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,SDN,Sudan,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,DJI,Djibouti,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,ERI,Eritrea,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,CIV,Ivory Coast,UN member state,,value,0.02,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,MLI,Mali,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,SEN,Senegal,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,NGA,Nigeria,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,BEN,Benin,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,AGO,Angola,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,BWA,Botswana,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,ZWE,Zimbabwe,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,TCD,Chad,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,DZA,Algeria,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,MOZ,Mozambique,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,SWZ,Eswatini,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,BDI,Burundi,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,RWA,Rwanda,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,UGA,Uganda,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,LSO,Lesotho,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,CMR,Cameroon,UN member state,,value,0.02,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,GAB,Gabon,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,NER,Niger,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,BFA,Burkina Faso,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,TGO,Togo,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,GHA,Ghana,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,GNB,Guinea-Bissau,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,EGY,Egypt,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,MRT,Mauritania,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,KEN,Kenya,UN member state,,value,0.01,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,GNQ,Equatorial Guinea,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,GMB,The Gambia,UN member state,,zero,0.0,1820.0,net_enrolment_primary_female,exact_year,1820
+E06,MDG,Madagascar,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,net_enrolment_primary_female,exact_year,1820
+E06,COM,Comoros,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,STP,São Tomé and Príncipe,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E06,CPV,Cape Verde,UN member state,,missing,,,net_enrolment_primary_female,exact_year,1820
+E07,ETH,Ethiopia,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,SSD,South Sudan,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,SOM,Somalia,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,MWI,Malawi,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,TZA,Tanzania,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,MAR,Morocco,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,COG,Republic of the Congo,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,COD,Democratic Republic of the Congo,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,NAM,Namibia,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,ZAF,South Africa,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,LBY,Libya,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,TUN,Tunisia,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,ZMB,Zambia,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,SLE,Sierra Leone,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,GIN,Guinea,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,LBR,Liberia,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,CAF,Central African Republic,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,SDN,Sudan,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,DJI,Djibouti,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,ERI,Eritrea,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,CIV,Ivory Coast,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,MLI,Mali,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,SEN,Senegal,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,NGA,Nigeria,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,BEN,Benin,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,AGO,Angola,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,BWA,Botswana,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,ZWE,Zimbabwe,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,TCD,Chad,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,DZA,Algeria,UN member state,,value,0.01,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,MOZ,Mozambique,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,SWZ,Eswatini,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,BDI,Burundi,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,RWA,Rwanda,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,UGA,Uganda,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,LSO,Lesotho,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,CMR,Cameroon,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,GAB,Gabon,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,NER,Niger,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,BFA,Burkina Faso,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,TGO,Togo,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,GHA,Ghana,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,GNB,Guinea-Bissau,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,EGY,Egypt,UN member state,,value,0.01,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,MRT,Mauritania,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,KEN,Kenya,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,GNQ,Equatorial Guinea,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,GMB,The Gambia,UN member state,,zero,0.0,1900.0,gross_enrolment_tertiary_female,exact_year,1900
+E07,MDG,Madagascar,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,COM,Comoros,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,STP,São Tomé and Príncipe,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E07,CPV,Cape Verde,UN member state,,missing,,,gross_enrolment_tertiary_female,exact_year,1900
+E08,ETH,Ethiopia,UN member state,,value,10300638.0,2015.0,oos_children_total,exact_year,2015
+E08,SSD,South Sudan,UN member state,,value,2003570.0,2015.0,oos_children_total,exact_year,2015
+E08,SOM,Somalia,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MWI,Malawi,UN member state,,value,799591.0,2015.0,oos_children_total,exact_year,2015
+E08,TZA,Tanzania,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MAR,Morocco,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,oos_children_total,exact_year,2015
+E08,COG,Republic of the Congo,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,COD,Democratic Republic of the Congo,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,NAM,Namibia,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,ZAF,South Africa,UN member state,,value,735203.0,2015.0,oos_children_total,exact_year,2015
+E08,LBY,Libya,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,TUN,Tunisia,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,ZMB,Zambia,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,SLE,Sierra Leone,UN member state,,value,624292.0,2015.0,oos_children_total,exact_year,2015
+E08,GIN,Guinea,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,LBR,Liberia,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,CAF,Central African Republic,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,SDN,Sudan,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,DJI,Djibouti,UN member state,,value,105979.0,2015.0,oos_children_total,exact_year,2015
+E08,ERI,Eritrea,UN member state,,value,380675.0,2015.0,oos_children_total,exact_year,2015
+E08,CIV,Ivory Coast,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MLI,Mali,UN member state,,value,2452716.0,2015.0,oos_children_total,exact_year,2015
+E08,SEN,Senegal,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,NGA,Nigeria,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,BEN,Benin,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,AGO,Angola,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,BWA,Botswana,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,ZWE,Zimbabwe,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,TCD,Chad,UN member state,,value,2104890.0,2015.0,oos_children_total,exact_year,2015
+E08,DZA,Algeria,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MOZ,Mozambique,UN member state,,value,2148321.0,2015.0,oos_children_total,exact_year,2015
+E08,SWZ,Eswatini,UN member state,,value,42391.0,2015.0,oos_children_total,exact_year,2015
+E08,BDI,Burundi,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,RWA,Rwanda,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,UGA,Uganda,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,LSO,Lesotho,UN member state,,value,71691.0,2015.0,oos_children_total,exact_year,2015
+E08,CMR,Cameroon,UN member state,,value,1697032.0,2015.0,oos_children_total,exact_year,2015
+E08,GAB,Gabon,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,NER,Niger,UN member state,,value,3546027.0,2015.0,oos_children_total,exact_year,2015
+E08,BFA,Burkina Faso,UN member state,,value,2472511.0,2015.0,oos_children_total,exact_year,2015
+E08,TGO,Togo,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,GHA,Ghana,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,GNB,Guinea-Bissau,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,EGY,Egypt,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MRT,Mauritania,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,KEN,Kenya,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,GNQ,Equatorial Guinea,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,GMB,The Gambia,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MDG,Madagascar,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,oos_children_total,exact_year,2015
+E08,COM,Comoros,UN member state,,missing,,,oos_children_total,exact_year,2015
+E08,STP,São Tomé and Príncipe,UN member state,,value,7345.0,2015.0,oos_children_total,exact_year,2015
+E08,CPV,Cape Verde,UN member state,,value,15538.0,2015.0,oos_children_total,exact_year,2015
+L01,ETH,Ethiopia,UN member state,,value,38.0,2020.0,no_formal_education_share,latest,
+L01,SSD,South Sudan,UN member state,,missing,,,no_formal_education_share,latest,
+L01,SOM,Somalia,UN member state,,value,43.0,2020.0,no_formal_education_share,latest,
+L01,MWI,Malawi,UN member state,,value,18.0,2020.0,no_formal_education_share,latest,
+L01,TZA,Tanzania,UN member state,,value,12.0,2020.0,no_formal_education_share,latest,
+L01,MAR,Morocco,UN member state,,value,34.0,2020.0,no_formal_education_share,latest,
+L01,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,no_formal_education_share,latest,
+L01,COG,Republic of the Congo,UN member state,,value,4.0,2020.0,no_formal_education_share,latest,
+L01,COD,Democratic Republic of the Congo,UN member state,,value,10.0,2020.0,no_formal_education_share,latest,
+L01,NAM,Namibia,UN member state,,value,7.0,2020.0,no_formal_education_share,latest,
+L01,ZAF,South Africa,UN member state,,value,4.0,2020.0,no_formal_education_share,latest,
+L01,LBY,Libya,UN member state,,missing,,,no_formal_education_share,latest,
+L01,TUN,Tunisia,UN member state,,value,16.0,2020.0,no_formal_education_share,latest,
+L01,ZMB,Zambia,UN member state,,value,5.0,2020.0,no_formal_education_share,latest,
+L01,SLE,Sierra Leone,UN member state,,value,49.0,2020.0,no_formal_education_share,latest,
+L01,GIN,Guinea,UN member state,,value,58.0,2020.0,no_formal_education_share,latest,
+L01,LBR,Liberia,UN member state,,value,65.0,2020.0,no_formal_education_share,latest,
+L01,CAF,Central African Republic,UN member state,,value,21.0,2020.0,no_formal_education_share,latest,
+L01,SDN,Sudan,UN member state,,value,50.0,2020.0,no_formal_education_share,latest,
+L01,DJI,Djibouti,UN member state,,missing,,,no_formal_education_share,latest,
+L01,ERI,Eritrea,UN member state,,missing,,,no_formal_education_share,latest,
+L01,CIV,Ivory Coast,UN member state,,value,35.0,2020.0,no_formal_education_share,latest,
+L01,MLI,Mali,UN member state,,value,70.0,2020.0,no_formal_education_share,latest,
+L01,SEN,Senegal,UN member state,,value,47.0,2020.0,no_formal_education_share,latest,
+L01,NGA,Nigeria,UN member state,,value,23.0,2020.0,no_formal_education_share,latest,
+L01,BEN,Benin,UN member state,,value,41.0,2020.0,no_formal_education_share,latest,
+L01,AGO,Angola,UN member state,,missing,,,no_formal_education_share,latest,
+L01,BWA,Botswana,UN member state,,missing,,,no_formal_education_share,latest,
+L01,ZWE,Zimbabwe,UN member state,,value,3.0,2020.0,no_formal_education_share,latest,
+L01,TCD,Chad,UN member state,,value,56.0,2020.0,no_formal_education_share,latest,
+L01,DZA,Algeria,UN member state,,value,13.0,2020.0,no_formal_education_share,latest,
+L01,MOZ,Mozambique,UN member state,,value,54.000004,2020.0,no_formal_education_share,latest,
+L01,SWZ,Eswatini,UN member state,,value,6.0,2020.0,no_formal_education_share,latest,
+L01,BDI,Burundi,UN member state,,value,34.0,2020.0,no_formal_education_share,latest,
+L01,RWA,Rwanda,UN member state,,value,20.0,2020.0,no_formal_education_share,latest,
+L01,UGA,Uganda,UN member state,,value,15.000001,2020.0,no_formal_education_share,latest,
+L01,LSO,Lesotho,UN member state,,value,6.0,2020.0,no_formal_education_share,latest,
+L01,CMR,Cameroon,UN member state,,value,12.0,2020.0,no_formal_education_share,latest,
+L01,GAB,Gabon,UN member state,,value,5.0,2020.0,no_formal_education_share,latest,
+L01,NER,Niger,UN member state,,value,67.0,2020.0,no_formal_education_share,latest,
+L01,BFA,Burkina Faso,UN member state,,value,64.0,2020.0,no_formal_education_share,latest,
+L01,TGO,Togo,UN member state,,missing,,,no_formal_education_share,latest,
+L01,GHA,Ghana,UN member state,,value,29.0,2020.0,no_formal_education_share,latest,
+L01,GNB,Guinea-Bissau,UN member state,,value,41.0,2020.0,no_formal_education_share,latest,
+L01,EGY,Egypt,UN member state,,value,23.0,2020.0,no_formal_education_share,latest,
+L01,MRT,Mauritania,UN member state,,missing,,,no_formal_education_share,latest,
+L01,KEN,Kenya,UN member state,,value,6.0,2020.0,no_formal_education_share,latest,
+L01,GNQ,Equatorial Guinea,UN member state,,value,6.0,2020.0,no_formal_education_share,latest,
+L01,GMB,The Gambia,UN member state,,value,31.0,2020.0,no_formal_education_share,latest,
+L01,MDG,Madagascar,UN member state,,value,19.0,2020.0,no_formal_education_share,latest,
+L01,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,no_formal_education_share,latest,
+L01,COM,Comoros,UN member state,,value,19.0,2020.0,no_formal_education_share,latest,
+L01,STP,São Tomé and Príncipe,UN member state,,value,7.0,2020.0,no_formal_education_share,latest,
+L01,CPV,Cape Verde,UN member state,,value,9.0,2020.0,no_formal_education_share,latest,
+L02,ETH,Ethiopia,UN member state,,value,62.0,2020.0,some_formal_education_share,latest,
+L02,SSD,South Sudan,UN member state,,missing,,,some_formal_education_share,latest,
+L02,SOM,Somalia,UN member state,,value,57.0,2020.0,some_formal_education_share,latest,
+L02,MWI,Malawi,UN member state,,value,82.0,2020.0,some_formal_education_share,latest,
+L02,TZA,Tanzania,UN member state,,value,88.0,2020.0,some_formal_education_share,latest,
+L02,MAR,Morocco,UN member state,,value,66.0,2020.0,some_formal_education_share,latest,
+L02,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,some_formal_education_share,latest,
+L02,COG,Republic of the Congo,UN member state,,value,96.0,2020.0,some_formal_education_share,latest,
+L02,COD,Democratic Republic of the Congo,UN member state,,value,90.0,2020.0,some_formal_education_share,latest,
+L02,NAM,Namibia,UN member state,,value,93.0,2020.0,some_formal_education_share,latest,
+L02,ZAF,South Africa,UN member state,,value,96.0,2020.0,some_formal_education_share,latest,
+L02,LBY,Libya,UN member state,,missing,,,some_formal_education_share,latest,
+L02,TUN,Tunisia,UN member state,,value,84.0,2020.0,some_formal_education_share,latest,
+L02,ZMB,Zambia,UN member state,,value,95.0,2020.0,some_formal_education_share,latest,
+L02,SLE,Sierra Leone,UN member state,,value,51.0,2020.0,some_formal_education_share,latest,
+L02,GIN,Guinea,UN member state,,value,42.0,2020.0,some_formal_education_share,latest,
+L02,LBR,Liberia,UN member state,,value,35.0,2020.0,some_formal_education_share,latest,
+L02,CAF,Central African Republic,UN member state,,value,79.0,2020.0,some_formal_education_share,latest,
+L02,SDN,Sudan,UN member state,,value,50.0,2020.0,some_formal_education_share,latest,
+L02,DJI,Djibouti,UN member state,,missing,,,some_formal_education_share,latest,
+L02,ERI,Eritrea,UN member state,,missing,,,some_formal_education_share,latest,
+L02,CIV,Ivory Coast,UN member state,,value,65.0,2020.0,some_formal_education_share,latest,
+L02,MLI,Mali,UN member state,,value,30.0,2020.0,some_formal_education_share,latest,
+L02,SEN,Senegal,UN member state,,value,53.0,2020.0,some_formal_education_share,latest,
+L02,NGA,Nigeria,UN member state,,value,77.0,2020.0,some_formal_education_share,latest,
+L02,BEN,Benin,UN member state,,value,59.0,2020.0,some_formal_education_share,latest,
+L02,AGO,Angola,UN member state,,missing,,,some_formal_education_share,latest,
+L02,BWA,Botswana,UN member state,,missing,,,some_formal_education_share,latest,
+L02,ZWE,Zimbabwe,UN member state,,value,97.0,2020.0,some_formal_education_share,latest,
+L02,TCD,Chad,UN member state,,value,44.0,2020.0,some_formal_education_share,latest,
+L02,DZA,Algeria,UN member state,,value,87.0,2020.0,some_formal_education_share,latest,
+L02,MOZ,Mozambique,UN member state,,value,45.999996,2020.0,some_formal_education_share,latest,
+L02,SWZ,Eswatini,UN member state,,value,94.0,2020.0,some_formal_education_share,latest,
+L02,BDI,Burundi,UN member state,,value,66.0,2020.0,some_formal_education_share,latest,
+L02,RWA,Rwanda,UN member state,,value,80.0,2020.0,some_formal_education_share,latest,
+L02,UGA,Uganda,UN member state,,value,85.0,2020.0,some_formal_education_share,latest,
+L02,LSO,Lesotho,UN member state,,value,94.0,2020.0,some_formal_education_share,latest,
+L02,CMR,Cameroon,UN member state,,value,88.0,2020.0,some_formal_education_share,latest,
+L02,GAB,Gabon,UN member state,,value,95.0,2020.0,some_formal_education_share,latest,
+L02,NER,Niger,UN member state,,value,33.0,2020.0,some_formal_education_share,latest,
+L02,BFA,Burkina Faso,UN member state,,value,36.0,2020.0,some_formal_education_share,latest,
+L02,TGO,Togo,UN member state,,missing,,,some_formal_education_share,latest,
+L02,GHA,Ghana,UN member state,,value,71.0,2020.0,some_formal_education_share,latest,
+L02,GNB,Guinea-Bissau,UN member state,,value,59.0,2020.0,some_formal_education_share,latest,
+L02,EGY,Egypt,UN member state,,value,77.0,2020.0,some_formal_education_share,latest,
+L02,MRT,Mauritania,UN member state,,missing,,,some_formal_education_share,latest,
+L02,KEN,Kenya,UN member state,,value,94.0,2020.0,some_formal_education_share,latest,
+L02,GNQ,Equatorial Guinea,UN member state,,value,94.0,2020.0,some_formal_education_share,latest,
+L02,GMB,The Gambia,UN member state,,value,69.0,2020.0,some_formal_education_share,latest,
+L02,MDG,Madagascar,UN member state,,value,81.0,2020.0,some_formal_education_share,latest,
+L02,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,some_formal_education_share,latest,
+L02,COM,Comoros,UN member state,,value,81.0,2020.0,some_formal_education_share,latest,
+L02,STP,São Tomé and Príncipe,UN member state,,value,93.0,2020.0,some_formal_education_share,latest,
+L02,CPV,Cape Verde,UN member state,,value,91.0,2020.0,some_formal_education_share,latest,
+L03,ETH,Ethiopia,UN member state,,value,4.3491125,2020.0,lays,latest,
+L03,SSD,South Sudan,UN member state,,value,2.5113463,2020.0,lays,latest,
+L03,SOM,Somalia,UN member state,,missing,,,lays,latest,
+L03,MWI,Malawi,UN member state,,value,5.5056524,2020.0,lays,latest,
+L03,TZA,Tanzania,UN member state,,value,4.4849176,2020.0,lays,latest,
+L03,MAR,Morocco,UN member state,,value,6.3176813,2020.0,lays,latest,
+L03,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,lays,latest,
+L03,COG,Republic of the Congo,UN member state,,value,5.2851167,2020.0,lays,latest,
+L03,COD,Democratic Republic of the Congo,UN member state,,value,4.5322757,2020.0,lays,latest,
+L03,NAM,Namibia,UN member state,,value,6.106065,2020.0,lays,latest,
+L03,ZAF,South Africa,UN member state,,value,5.603404,2020.0,lays,latest,
+L03,LBY,Libya,UN member state,,missing,,,lays,latest,
+L03,TUN,Tunisia,UN member state,,value,6.494052,2020.0,lays,latest,
+L03,ZMB,Zambia,UN member state,,value,5.036293,2020.0,lays,latest,
+L03,SLE,Sierra Leone,UN member state,,value,4.8547077,2020.0,lays,latest,
+L03,GIN,Guinea,UN member state,,value,4.56822,2020.0,lays,latest,
+L03,LBR,Liberia,UN member state,,value,2.2065024,2020.0,lays,latest,
+L03,CAF,Central African Republic,UN member state,,value,2.6961548,2020.0,lays,latest,
+L03,SDN,Sudan,UN member state,,value,4.301438,2020.0,lays,latest,
+L03,DJI,Djibouti,UN member state,,missing,,,lays,latest,
+L03,ERI,Eritrea,UN member state,,missing,,,lays,latest,
+L03,CIV,Ivory Coast,UN member state,,value,4.811591,2020.0,lays,latest,
+L03,MLI,Mali,UN member state,,value,2.5783932,2020.0,lays,latest,
+L03,SEN,Senegal,UN member state,,value,4.838319,2020.0,lays,latest,
+L03,NGA,Nigeria,UN member state,,value,5.0383425,2020.0,lays,latest,
+L03,BEN,Benin,UN member state,,value,5.6664166,2020.0,lays,latest,
+L03,AGO,Angola,UN member state,,value,4.2349777,2020.0,lays,latest,
+L03,BWA,Botswana,UN member state,,value,5.0830455,2020.0,lays,latest,
+L03,ZWE,Zimbabwe,UN member state,,value,7.0066104,2020.0,lays,latest,
+L03,TCD,Chad,UN member state,,value,2.830429,2020.0,lays,latest,
+L03,DZA,Algeria,UN member state,,value,7.0915527,2020.0,lays,latest,
+L03,MOZ,Mozambique,UN member state,,value,4.471788,2020.0,lays,latest,
+L03,SWZ,Eswatini,UN member state,,value,4.5254297,2020.0,lays,latest,
+L03,BDI,Burundi,UN member state,,value,5.1646743,2020.0,lays,latest,
+L03,RWA,Rwanda,UN member state,,value,3.9257712,2020.0,lays,latest,
+L03,UGA,Uganda,UN member state,,value,4.335872,2020.0,lays,latest,
+L03,LSO,Lesotho,UN member state,,value,6.314051,2020.0,lays,latest,
+L03,CMR,Cameroon,UN member state,,value,5.2868743,2020.0,lays,latest,
+L03,GAB,Gabon,UN member state,,value,6.024927,2020.0,lays,latest,
+L03,NER,Niger,UN member state,,value,2.682462,2020.0,lays,latest,
+L03,BFA,Burkina Faso,UN member state,,value,4.5330615,2020.0,lays,latest,
+L03,TGO,Togo,UN member state,,value,5.9727387,2020.0,lays,latest,
+L03,GHA,Ghana,UN member state,,value,5.9587283,2020.0,lays,latest,
+L03,GNB,Guinea-Bissau,UN member state,,missing,,,lays,latest,
+L03,EGY,Egypt,UN member state,,value,6.5293627,2020.0,lays,latest,
+L03,MRT,Mauritania,UN member state,,value,4.2314367,2020.0,lays,latest,
+L03,KEN,Kenya,UN member state,,value,8.469239,2020.0,lays,latest,
+L03,GNQ,Equatorial Guinea,UN member state,,missing,,,lays,latest,
+L03,GMB,The Gambia,UN member state,,value,5.3754196,2020.0,lays,latest,
+L03,MDG,Madagascar,UN member state,,value,4.713441,2020.0,lays,latest,
+L03,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,lays,latest,
+L03,COM,Comoros,UN member state,,value,5.12939,2020.0,lays,latest,
+L03,STP,São Tomé and Príncipe,UN member state,,missing,,,lays,latest,
+L03,CPV,Cape Verde,UN member state,,missing,,,lays,latest,
+L04,ETH,Ethiopia,UN member state,,value,4822492.0,2015.0,oos_children_male,latest,
+L04,SSD,South Sudan,UN member state,,value,915255.0,2015.0,oos_children_male,latest,
+L04,SOM,Somalia,UN member state,,value,602615.0,1980.0,oos_children_male,latest,
+L04,MWI,Malawi,UN member state,,value,491046.0,2019.0,oos_children_male,latest,
+L04,TZA,Tanzania,UN member state,,missing,,,oos_children_male,latest,
+L04,MAR,Morocco,UN member state,,value,319949.0,2019.0,oos_children_male,latest,
+L04,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,oos_children_male,latest,
+L04,COG,Republic of the Congo,UN member state,,value,25821.0,1976.0,oos_children_male,latest,
+L04,COD,Democratic Republic of the Congo,UN member state,,value,2446191.0,1994.0,oos_children_male,latest,
+L04,NAM,Namibia,UN member state,,value,40961.0,2007.0,oos_children_male,latest,
+L04,ZAF,South Africa,UN member state,,value,926772.0,2018.0,oos_children_male,latest,
+L04,LBY,Libya,UN member state,,missing,,,oos_children_male,latest,
+L04,TUN,Tunisia,UN member state,,missing,,,oos_children_male,latest,
+L04,ZMB,Zambia,UN member state,,missing,,,oos_children_male,latest,
+L04,SLE,Sierra Leone,UN member state,,value,365971.0,2018.0,oos_children_male,latest,
+L04,GIN,Guinea,UN member state,,value,589276.0,2014.0,oos_children_male,latest,
+L04,LBR,Liberia,UN member state,,value,75390.0,2014.0,oos_children_male,latest,
+L04,CAF,Central African Republic,UN member state,,value,311008.0,2012.0,oos_children_male,latest,
+L04,SDN,Sudan,UN member state,,value,2225281.0,2011.0,oos_children_male,latest,
+L04,DJI,Djibouti,UN member state,,value,58868.0,2015.0,oos_children_male,latest,
+L04,ERI,Eritrea,UN member state,,value,224986.0,2018.0,oos_children_male,latest,
+L04,CIV,Ivory Coast,UN member state,,value,957509.0,2019.0,oos_children_male,latest,
+L04,MLI,Mali,UN member state,,value,1402072.0,2018.0,oos_children_male,latest,
+L04,SEN,Senegal,UN member state,,value,889034.0,2006.0,oos_children_male,latest,
+L04,NGA,Nigeria,UN member state,,missing,,,oos_children_male,latest,
+L04,BEN,Benin,UN member state,,value,276931.0,2013.0,oos_children_male,latest,
+L04,AGO,Angola,UN member state,,value,931213.0,2010.0,oos_children_male,latest,
+L04,BWA,Botswana,UN member state,,value,29328.0,2003.0,oos_children_male,latest,
+L04,ZWE,Zimbabwe,UN member state,,value,277406.0,2013.0,oos_children_male,latest,
+L04,TCD,Chad,UN member state,,value,1041447.0,2019.0,oos_children_male,latest,
+L04,DZA,Algeria,UN member state,,value,957435.0,1984.0,oos_children_male,latest,
+L04,MOZ,Mozambique,UN member state,,value,927356.0,2015.0,oos_children_male,latest,
+L04,SWZ,Eswatini,UN member state,,value,20111.0,2015.0,oos_children_male,latest,
+L04,BDI,Burundi,UN member state,,value,451964.0,2019.0,oos_children_male,latest,
+L04,RWA,Rwanda,UN member state,,value,283222.0,2019.0,oos_children_male,latest,
+L04,UGA,Uganda,UN member state,,missing,,,oos_children_male,latest,
+L04,LSO,Lesotho,UN member state,,value,40321.0,2016.0,oos_children_male,latest,
+L04,CMR,Cameroon,UN member state,,value,695517.0,2015.0,oos_children_male,latest,
+L04,GAB,Gabon,UN member state,,missing,,,oos_children_male,latest,
+L04,NER,Niger,UN member state,,value,1690609.0,2017.0,oos_children_male,latest,
+L04,BFA,Burkina Faso,UN member state,,value,1291645.0,2019.0,oos_children_male,latest,
+L04,TGO,Togo,UN member state,,value,192353.0,2017.0,oos_children_male,latest,
+L04,GHA,Ghana,UN member state,,value,418221.0,2019.0,oos_children_male,latest,
+L04,GNB,Guinea-Bissau,UN member state,,value,74083.0,2000.0,oos_children_male,latest,
+L04,EGY,Egypt,UN member state,,value,780760.0,2019.0,oos_children_male,latest,
+L04,MRT,Mauritania,UN member state,,value,232506.0,2019.0,oos_children_male,latest,
+L04,KEN,Kenya,UN member state,,value,837895.0,2009.0,oos_children_male,latest,
+L04,GNQ,Equatorial Guinea,UN member state,,missing,,,oos_children_male,latest,
+L04,GMB,The Gambia,UN member state,,missing,,,oos_children_male,latest,
+L04,MDG,Madagascar,UN member state,,value,1039626.0,2019.0,oos_children_male,latest,
+L04,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,oos_children_male,latest,
+L04,COM,Comoros,UN member state,,value,32280.0,2018.0,oos_children_male,latest,
+L04,STP,São Tomé and Príncipe,UN member state,,value,3861.0,2015.0,oos_children_male,latest,
+L04,CPV,Cape Verde,UN member state,,value,8281.0,2018.0,oos_children_male,latest,
+L05,ETH,Ethiopia,UN member state,,value,5478146.0,2015.0,oos_children_female,latest,
+L05,SSD,South Sudan,UN member state,,value,1088315.0,2015.0,oos_children_female,latest,
+L05,SOM,Somalia,UN member state,,value,655523.0,1980.0,oos_children_female,latest,
+L05,MWI,Malawi,UN member state,,value,480930.0,2019.0,oos_children_female,latest,
+L05,TZA,Tanzania,UN member state,,missing,,,oos_children_female,latest,
+L05,MAR,Morocco,UN member state,,value,362544.0,2019.0,oos_children_female,latest,
+L05,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,oos_children_female,latest,
+L05,COG,Republic of the Congo,UN member state,,value,69259.0,1976.0,oos_children_female,latest,
+L05,COD,Democratic Republic of the Congo,UN member state,,value,3436165.0,1994.0,oos_children_female,latest,
+L05,NAM,Namibia,UN member state,,value,32276.0,2007.0,oos_children_female,latest,
+L05,ZAF,South Africa,UN member state,,value,797795.0,2018.0,oos_children_female,latest,
+L05,LBY,Libya,UN member state,,missing,,,oos_children_female,latest,
+L05,TUN,Tunisia,UN member state,,missing,,,oos_children_female,latest,
+L05,ZMB,Zambia,UN member state,,missing,,,oos_children_female,latest,
+L05,SLE,Sierra Leone,UN member state,,value,353779.0,2018.0,oos_children_female,latest,
+L05,GIN,Guinea,UN member state,,value,842734.0,2014.0,oos_children_female,latest,
+L05,LBR,Liberia,UN member state,,value,106675.0,2014.0,oos_children_female,latest,
+L05,CAF,Central African Republic,UN member state,,value,427369.0,2012.0,oos_children_female,latest,
+L05,SDN,Sudan,UN member state,,value,2434313.0,2011.0,oos_children_female,latest,
+L05,DJI,Djibouti,UN member state,,value,47111.0,2015.0,oos_children_female,latest,
+L05,ERI,Eritrea,UN member state,,value,249653.0,2018.0,oos_children_female,latest,
+L05,CIV,Ivory Coast,UN member state,,value,1284320.0,2019.0,oos_children_female,latest,
+L05,MLI,Mali,UN member state,,value,1552808.0,2018.0,oos_children_female,latest,
+L05,SEN,Senegal,UN member state,,value,935590.0,2006.0,oos_children_female,latest,
+L05,NGA,Nigeria,UN member state,,missing,,,oos_children_female,latest,
+L05,BEN,Benin,UN member state,,value,475346.0,2013.0,oos_children_female,latest,
+L05,AGO,Angola,UN member state,,value,1469212.0,2010.0,oos_children_female,latest,
+L05,BWA,Botswana,UN member state,,value,22310.0,2003.0,oos_children_female,latest,
+L05,ZWE,Zimbabwe,UN member state,,value,320425.0,2013.0,oos_children_female,latest,
+L05,TCD,Chad,UN member state,,value,1472056.0,2019.0,oos_children_female,latest,
+L05,DZA,Algeria,UN member state,,value,1537060.0,1984.0,oos_children_female,latest,
+L05,MOZ,Mozambique,UN member state,,value,1220965.0,2015.0,oos_children_female,latest,
+L05,SWZ,Eswatini,UN member state,,value,22280.0,2015.0,oos_children_female,latest,
+L05,BDI,Burundi,UN member state,,value,385769.0,2019.0,oos_children_female,latest,
+L05,RWA,Rwanda,UN member state,,value,264054.0,2019.0,oos_children_female,latest,
+L05,UGA,Uganda,UN member state,,missing,,,oos_children_female,latest,
+L05,LSO,Lesotho,UN member state,,value,28565.0,2016.0,oos_children_female,latest,
+L05,CMR,Cameroon,UN member state,,value,1001515.0,2015.0,oos_children_female,latest,
+L05,GAB,Gabon,UN member state,,missing,,,oos_children_female,latest,
+L05,NER,Niger,UN member state,,value,1924405.0,2017.0,oos_children_female,latest,
+L05,BFA,Burkina Faso,UN member state,,value,1213740.0,2019.0,oos_children_female,latest,
+L05,TGO,Togo,UN member state,,value,314972.0,2017.0,oos_children_female,latest,
+L05,GHA,Ghana,UN member state,,value,342031.0,2019.0,oos_children_female,latest,
+L05,GNB,Guinea-Bissau,UN member state,,value,109064.0,2000.0,oos_children_female,latest,
+L05,EGY,Egypt,UN member state,,value,646941.0,2019.0,oos_children_female,latest,
+L05,MRT,Mauritania,UN member state,,value,197743.0,2019.0,oos_children_female,latest,
+L05,KEN,Kenya,UN member state,,value,1086070.0,2009.0,oos_children_female,latest,
+L05,GNQ,Equatorial Guinea,UN member state,,missing,,,oos_children_female,latest,
+L05,GMB,The Gambia,UN member state,,missing,,,oos_children_female,latest,
+L05,MDG,Madagascar,UN member state,,value,937437.0,2019.0,oos_children_female,latest,
+L05,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,oos_children_female,latest,
+L05,COM,Comoros,UN member state,,value,29705.0,2018.0,oos_children_female,latest,
+L05,STP,São Tomé and Príncipe,UN member state,,value,3484.0,2015.0,oos_children_female,latest,
+L05,CPV,Cape Verde,UN member state,,value,7782.0,2018.0,oos_children_female,latest,
+L06,ETH,Ethiopia,UN member state,,value,81.45238,2015.0,net_enrolment_primary_female,latest,
+L06,SSD,South Sudan,UN member state,,value,30.38834,2015.0,net_enrolment_primary_female,latest,
+L06,SOM,Somalia,UN member state,,missing,,,net_enrolment_primary_female,latest,
+L06,MWI,Malawi,UN member state,,value,97.08693,2007.0,net_enrolment_primary_female,latest,
+L06,TZA,Tanzania,UN member state,,value,82.84537,2018.0,net_enrolment_primary_female,latest,
+L06,MAR,Morocco,UN member state,,value,96.96158,2017.0,net_enrolment_primary_female,latest,
+L06,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,net_enrolment_primary_female,latest,
+L06,COG,Republic of the Congo,UN member state,,value,91.64617,2012.0,net_enrolment_primary_female,latest,
+L06,COD,Democratic Republic of the Congo,UN member state,,value,35.88598,1999.0,net_enrolment_primary_female,latest,
+L06,NAM,Namibia,UN member state,,value,96.14792,2012.0,net_enrolment_primary_female,latest,
+L06,ZAF,South Africa,UN member state,,value,86.70383,2017.0,net_enrolment_primary_female,latest,
+L06,LBY,Libya,UN member state,,value,80.66,1980.0,net_enrolment_primary_female,latest,
+L06,TUN,Tunisia,UN member state,,value,98.60494,2009.0,net_enrolment_primary_female,latest,
+L06,ZMB,Zambia,UN member state,,value,84.92941,2017.0,net_enrolment_primary_female,latest,
+L06,SLE,Sierra Leone,UN member state,,value,95.49615,2015.0,net_enrolment_primary_female,latest,
+L06,GIN,Guinea,UN member state,,value,68.77121,2016.0,net_enrolment_primary_female,latest,
+L06,LBR,Liberia,UN member state,,value,44.40058,2017.0,net_enrolment_primary_female,latest,
+L06,CAF,Central African Republic,UN member state,,value,58.95938,2012.0,net_enrolment_primary_female,latest,
+L06,SDN,Sudan,UN member state,,value,58.91671,2017.0,net_enrolment_primary_female,latest,
+L06,DJI,Djibouti,UN member state,,value,66.478,2019.0,net_enrolment_primary_female,latest,
+L06,ERI,Eritrea,UN member state,,value,48.97839,2018.0,net_enrolment_primary_female,latest,
+L06,CIV,Ivory Coast,UN member state,,value,86.60521,2018.0,net_enrolment_primary_female,latest,
+L06,MLI,Mali,UN member state,,value,55.75683,2018.0,net_enrolment_primary_female,latest,
+L06,SEN,Senegal,UN member state,,value,79.59276,2017.0,net_enrolment_primary_female,latest,
+L06,NGA,Nigeria,UN member state,,value,58.10557,2010.0,net_enrolment_primary_female,latest,
+L06,BEN,Benin,UN member state,,value,83.58132,2008.0,net_enrolment_primary_female,latest,
+L06,AGO,Angola,UN member state,,value,67.27698,2011.0,net_enrolment_primary_female,latest,
+L06,BWA,Botswana,UN member state,,value,88.10205,2014.0,net_enrolment_primary_female,latest,
+L06,ZWE,Zimbabwe,UN member state,,value,89.42919,2003.0,net_enrolment_primary_female,latest,
+L06,TCD,Chad,UN member state,,value,64.07191,2016.0,net_enrolment_primary_female,latest,
+L06,DZA,Algeria,UN member state,,value,95.52681,2008.0,net_enrolment_primary_female,latest,
+L06,MOZ,Mozambique,UN member state,,value,92.4766,2018.0,net_enrolment_primary_female,latest,
+L06,SWZ,Eswatini,UN member state,,value,82.37601,2017.0,net_enrolment_primary_female,latest,
+L06,BDI,Burundi,UN member state,,value,94.09198,2018.0,net_enrolment_primary_female,latest,
+L06,RWA,Rwanda,UN member state,,value,95.13837,2018.0,net_enrolment_primary_female,latest,
+L06,UGA,Uganda,UN member state,,value,96.90298,2013.0,net_enrolment_primary_female,latest,
+L06,LSO,Lesotho,UN member state,,value,93.38934,2017.0,net_enrolment_primary_female,latest,
+L06,CMR,Cameroon,UN member state,,value,88.71914,2017.0,net_enrolment_primary_female,latest,
+L06,GAB,Gabon,UN member state,,value,90.83163,1997.0,net_enrolment_primary_female,latest,
+L06,NER,Niger,UN member state,,value,60.19768,2017.0,net_enrolment_primary_female,latest,
+L06,BFA,Burkina Faso,UN member state,,value,77.69237,2018.0,net_enrolment_primary_female,latest,
+L06,TGO,Togo,UN member state,,value,88.30915,2018.0,net_enrolment_primary_female,latest,
+L06,GHA,Ghana,UN member state,,value,86.60582,2019.0,net_enrolment_primary_female,latest,
+L06,GNB,Guinea-Bissau,UN member state,,value,69.51317,2010.0,net_enrolment_primary_female,latest,
+L06,EGY,Egypt,UN member state,,value,98.77074,2012.0,net_enrolment_primary_female,latest,
+L06,MRT,Mauritania,UN member state,,value,80.85963,2018.0,net_enrolment_primary_female,latest,
+L06,KEN,Kenya,UN member state,,value,81.68963,2012.0,net_enrolment_primary_female,latest,
+L06,GNQ,Equatorial Guinea,UN member state,,value,44.00494,2015.0,net_enrolment_primary_female,latest,
+L06,GMB,The Gambia,UN member state,,value,80.63495,2018.0,net_enrolment_primary_female,latest,
+L06,MDG,Madagascar,UN member state,,value,77.78632,2003.0,net_enrolment_primary_female,latest,
+L06,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,net_enrolment_primary_female,latest,
+L06,COM,Comoros,UN member state,,value,80.68777,2018.0,net_enrolment_primary_female,latest,
+L06,STP,São Tomé and Príncipe,UN member state,,value,93.00099,2017.0,net_enrolment_primary_female,latest,
+L06,CPV,Cape Verde,UN member state,,value,92.55145,2018.0,net_enrolment_primary_female,latest,
+L07,ETH,Ethiopia,UN member state,,value,87.73222,2015.0,net_enrolment_primary_male,latest,
+L07,SSD,South Sudan,UN member state,,value,39.91466,2015.0,net_enrolment_primary_male,latest,
+L07,SOM,Somalia,UN member state,,missing,,,net_enrolment_primary_male,latest,
+L07,MWI,Malawi,UN member state,,value,91.94948,2007.0,net_enrolment_primary_male,latest,
+L07,TZA,Tanzania,UN member state,,value,79.84613,2018.0,net_enrolment_primary_male,latest,
+L07,MAR,Morocco,UN member state,,value,96.83048,2017.0,net_enrolment_primary_male,latest,
+L07,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,net_enrolment_primary_male,latest,
+L07,COG,Republic of the Congo,UN member state,,value,84.16448,2012.0,net_enrolment_primary_male,latest,
+L07,COD,Democratic Republic of the Congo,UN member state,,value,37.71416,1999.0,net_enrolment_primary_male,latest,
+L07,NAM,Namibia,UN member state,,value,94.28818,2012.0,net_enrolment_primary_male,latest,
+L07,ZAF,South Africa,UN member state,,value,87.31522,2017.0,net_enrolment_primary_male,latest,
+L07,LBY,Libya,UN member state,,value,99.99,1980.0,net_enrolment_primary_male,latest,
+L07,TUN,Tunisia,UN member state,,value,96.53894,2009.0,net_enrolment_primary_male,latest,
+L07,ZMB,Zambia,UN member state,,value,81.42986,2017.0,net_enrolment_primary_male,latest,
+L07,SLE,Sierra Leone,UN member state,,value,94.74157,2015.0,net_enrolment_primary_male,latest,
+L07,GIN,Guinea,UN member state,,value,83.15577,2016.0,net_enrolment_primary_male,latest,
+L07,LBR,Liberia,UN member state,,value,44.11589,2017.0,net_enrolment_primary_male,latest,
+L07,CAF,Central African Republic,UN member state,,value,73.58041,2012.0,net_enrolment_primary_male,latest,
+L07,SDN,Sudan,UN member state,,value,61.06519,2017.0,net_enrolment_primary_male,latest,
+L07,DJI,Djibouti,UN member state,,value,66.48243,2019.0,net_enrolment_primary_male,latest,
+L07,ERI,Eritrea,UN member state,,value,53.82856,2018.0,net_enrolment_primary_male,latest,
+L07,CIV,Ivory Coast,UN member state,,value,94.02388,2018.0,net_enrolment_primary_male,latest,
+L07,MLI,Mali,UN member state,,value,62.02415,2018.0,net_enrolment_primary_male,latest,
+L07,SEN,Senegal,UN member state,,value,71.27036,2017.0,net_enrolment_primary_male,latest,
+L07,NGA,Nigeria,UN member state,,value,69.94699,2010.0,net_enrolment_primary_male,latest,
+L07,BEN,Benin,UN member state,,value,96.51784,2008.0,net_enrolment_primary_male,latest,
+L07,AGO,Angola,UN member state,,value,88.90347,2011.0,net_enrolment_primary_male,latest,
+L07,BWA,Botswana,UN member state,,value,87.22083,2014.0,net_enrolment_primary_male,latest,
+L07,ZWE,Zimbabwe,UN member state,,value,88.45444,2003.0,net_enrolment_primary_male,latest,
+L07,TCD,Chad,UN member state,,value,82.19736,2016.0,net_enrolment_primary_male,latest,
+L07,DZA,Algeria,UN member state,,value,97.16469,2008.0,net_enrolment_primary_male,latest,
+L07,MOZ,Mozambique,UN member state,,value,95.37994,2018.0,net_enrolment_primary_male,latest,
+L07,SWZ,Eswatini,UN member state,,value,82.66946,2017.0,net_enrolment_primary_male,latest,
+L07,BDI,Burundi,UN member state,,value,91.52725,2018.0,net_enrolment_primary_male,latest,
+L07,RWA,Rwanda,UN member state,,value,94.44055,2018.0,net_enrolment_primary_male,latest,
+L07,UGA,Uganda,UN member state,,value,94.10053,2013.0,net_enrolment_primary_male,latest,
+L07,LSO,Lesotho,UN member state,,value,93.23133,2017.0,net_enrolment_primary_male,latest,
+L07,CMR,Cameroon,UN member state,,value,96.96492,2017.0,net_enrolment_primary_male,latest,
+L07,GAB,Gabon,UN member state,,value,90.98443,1997.0,net_enrolment_primary_male,latest,
+L07,NER,Niger,UN member state,,value,69.89238,2017.0,net_enrolment_primary_male,latest,
+L07,BFA,Burkina Faso,UN member state,,value,79.56541,2018.0,net_enrolment_primary_male,latest,
+L07,TGO,Togo,UN member state,,value,93.13954,2018.0,net_enrolment_primary_male,latest,
+L07,GHA,Ghana,UN member state,,value,85.72872,2019.0,net_enrolment_primary_male,latest,
+L07,GNB,Guinea-Bissau,UN member state,,value,73.00194,2010.0,net_enrolment_primary_male,latest,
+L07,EGY,Egypt,UN member state,,value,98.31666,2012.0,net_enrolment_primary_male,latest,
+L07,MRT,Mauritania,UN member state,,value,78.32501,2018.0,net_enrolment_primary_male,latest,
+L07,KEN,Kenya,UN member state,,value,78.2704,2012.0,net_enrolment_primary_male,latest,
+L07,GNQ,Equatorial Guinea,UN member state,,value,42.97704,2015.0,net_enrolment_primary_male,latest,
+L07,GMB,The Gambia,UN member state,,value,73.06389,2018.0,net_enrolment_primary_male,latest,
+L07,MDG,Madagascar,UN member state,,value,77.65787,2003.0,net_enrolment_primary_male,latest,
+L07,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,net_enrolment_primary_male,latest,
+L07,COM,Comoros,UN member state,,value,80.81761,2018.0,net_enrolment_primary_male,latest,
+L07,STP,São Tomé and Príncipe,UN member state,,value,93.15014,2017.0,net_enrolment_primary_male,latest,
+L07,CPV,Cape Verde,UN member state,,value,94.27525,2018.0,net_enrolment_primary_male,latest,
+L08,ETH,Ethiopia,UN member state,,value,30.3126,2015.0,net_enrolment_secondary_female,latest,
+L08,SSD,South Sudan,UN member state,,value,4.49366,2015.0,net_enrolment_secondary_female,latest,
+L08,SOM,Somalia,UN member state,,missing,,,net_enrolment_secondary_female,latest,
+L08,MWI,Malawi,UN member state,,value,34.76096,2018.0,net_enrolment_secondary_female,latest,
+L08,TZA,Tanzania,UN member state,,value,27.31307,2018.0,net_enrolment_secondary_female,latest,
+L08,MAR,Morocco,UN member state,,value,64.49911,2018.0,net_enrolment_secondary_female,latest,
+L08,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,net_enrolment_secondary_female,latest,
+L08,COG,Republic of the Congo,UN member state,,missing,,,net_enrolment_secondary_female,latest,
+L08,COD,Democratic Republic of the Congo,UN member state,,value,12.35144,1994.0,net_enrolment_secondary_female,latest,
+L08,NAM,Namibia,UN member state,,value,57.81182,2007.0,net_enrolment_secondary_female,latest,
+L08,ZAF,South Africa,UN member state,,value,78.52272,2017.0,net_enrolment_secondary_female,latest,
+L08,LBY,Libya,UN member state,,value,27.47,1980.0,net_enrolment_secondary_female,latest,
+L08,TUN,Tunisia,UN member state,,value,26.18833,1985.0,net_enrolment_secondary_female,latest,
+L08,ZMB,Zambia,UN member state,,value,10.29,1980.0,net_enrolment_secondary_female,latest,
+L08,SLE,Sierra Leone,UN member state,,value,41.00903,2018.0,net_enrolment_secondary_female,latest,
+L08,GIN,Guinea,UN member state,,value,25.56081,2014.0,net_enrolment_secondary_female,latest,
+L08,LBR,Liberia,UN member state,,value,14.61057,2015.0,net_enrolment_secondary_female,latest,
+L08,CAF,Central African Republic,UN member state,,value,9.70857,2017.0,net_enrolment_secondary_female,latest,
+L08,SDN,Sudan,UN member state,,value,30.72621,2011.0,net_enrolment_secondary_female,latest,
+L08,DJI,Djibouti,UN member state,,value,37.27547,2015.0,net_enrolment_secondary_female,latest,
+L08,ERI,Eritrea,UN member state,,value,40.25675,2018.0,net_enrolment_secondary_female,latest,
+L08,CIV,Ivory Coast,UN member state,,value,35.05883,2018.0,net_enrolment_secondary_female,latest,
+L08,MLI,Mali,UN member state,,value,26.81248,2018.0,net_enrolment_secondary_female,latest,
+L08,SEN,Senegal,UN member state,,value,39.42459,2017.0,net_enrolment_secondary_female,latest,
+L08,NGA,Nigeria,UN member state,,missing,,,net_enrolment_secondary_female,latest,
+L08,BEN,Benin,UN member state,,value,39.81058,2015.0,net_enrolment_secondary_female,latest,
+L08,AGO,Angola,UN member state,,value,10.07569,2010.0,net_enrolment_secondary_female,latest,
+L08,BWA,Botswana,UN member state,,value,63.7512,2003.0,net_enrolment_secondary_female,latest,
+L08,ZWE,Zimbabwe,UN member state,,value,48.51255,2013.0,net_enrolment_secondary_female,latest,
+L08,TCD,Chad,UN member state,,value,12.28557,2016.0,net_enrolment_secondary_female,latest,
+L08,DZA,Algeria,UN member state,,value,51.31181,1997.0,net_enrolment_secondary_female,latest,
+L08,MOZ,Mozambique,UN member state,,value,19.3244,2015.0,net_enrolment_secondary_female,latest,
+L08,SWZ,Eswatini,UN member state,,value,47.09057,2015.0,net_enrolment_secondary_female,latest,
+L08,BDI,Burundi,UN member state,,value,31.01462,2018.0,net_enrolment_secondary_female,latest,
+L08,RWA,Rwanda,UN member state,,value,38.78909,2018.0,net_enrolment_secondary_female,latest,
+L08,UGA,Uganda,UN member state,,value,21.04045,2008.0,net_enrolment_secondary_female,latest,
+L08,LSO,Lesotho,UN member state,,value,50.02598,2016.0,net_enrolment_secondary_female,latest,
+L08,CMR,Cameroon,UN member state,,value,43.0281,2016.0,net_enrolment_secondary_female,latest,
+L08,GAB,Gabon,UN member state,,missing,,,net_enrolment_secondary_female,latest,
+L08,NER,Niger,UN member state,,value,17.06071,2017.0,net_enrolment_secondary_female,latest,
+L08,BFA,Burkina Faso,UN member state,,value,31.69258,2018.0,net_enrolment_secondary_female,latest,
+L08,TGO,Togo,UN member state,,value,33.45215,2017.0,net_enrolment_secondary_female,latest,
+L08,GHA,Ghana,UN member state,,value,57.88249,2019.0,net_enrolment_secondary_female,latest,
+L08,GNB,Guinea-Bissau,UN member state,,value,6.12355,2000.0,net_enrolment_secondary_female,latest,
+L08,EGY,Egypt,UN member state,,value,83.12511,2018.0,net_enrolment_secondary_female,latest,
+L08,MRT,Mauritania,UN member state,,value,31.72382,2018.0,net_enrolment_secondary_female,latest,
+L08,KEN,Kenya,UN member state,,value,45.79807,2009.0,net_enrolment_secondary_female,latest,
+L08,GNQ,Equatorial Guinea,UN member state,,value,17.87846,2005.0,net_enrolment_secondary_female,latest,
+L08,GMB,The Gambia,UN member state,,value,8.91362,1986.0,net_enrolment_secondary_female,latest,
+L08,MDG,Madagascar,UN member state,,value,31.03119,2018.0,net_enrolment_secondary_female,latest,
+L08,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,net_enrolment_secondary_female,latest,
+L08,COM,Comoros,UN member state,,value,51.66721,2018.0,net_enrolment_secondary_female,latest,
+L08,STP,São Tomé and Príncipe,UN member state,,value,68.83567,2015.0,net_enrolment_secondary_female,latest,
+L08,CPV,Cape Verde,UN member state,,value,74.47218,2018.0,net_enrolment_secondary_female,latest,
+L09,ETH,Ethiopia,UN member state,,value,31.30377,2015.0,net_enrolment_secondary_male,latest,
+L09,SSD,South Sudan,UN member state,,value,6.45559,2015.0,net_enrolment_secondary_male,latest,
+L09,SOM,Somalia,UN member state,,missing,,,net_enrolment_secondary_male,latest,
+L09,MWI,Malawi,UN member state,,value,33.7171,2018.0,net_enrolment_secondary_male,latest,
+L09,TZA,Tanzania,UN member state,,value,25.79293,2018.0,net_enrolment_secondary_male,latest,
+L09,MAR,Morocco,UN member state,,value,64.48602,2018.0,net_enrolment_secondary_male,latest,
+L09,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,net_enrolment_secondary_male,latest,
+L09,COG,Republic of the Congo,UN member state,,missing,,,net_enrolment_secondary_male,latest,
+L09,COD,Democratic Republic of the Congo,UN member state,,value,24.23003,1994.0,net_enrolment_secondary_male,latest,
+L09,NAM,Namibia,UN member state,,value,46.12255,2007.0,net_enrolment_secondary_male,latest,
+L09,ZAF,South Africa,UN member state,,value,65.42324,2017.0,net_enrolment_secondary_male,latest,
+L09,LBY,Libya,UN member state,,value,85.92,1980.0,net_enrolment_secondary_male,latest,
+L09,TUN,Tunisia,UN member state,,value,38.35517,1985.0,net_enrolment_secondary_male,latest,
+L09,ZMB,Zambia,UN member state,,value,16.92,1980.0,net_enrolment_secondary_male,latest,
+L09,SLE,Sierra Leone,UN member state,,value,42.52242,2018.0,net_enrolment_secondary_male,latest,
+L09,GIN,Guinea,UN member state,,value,38.73981,2014.0,net_enrolment_secondary_male,latest,
+L09,LBR,Liberia,UN member state,,value,16.74498,2015.0,net_enrolment_secondary_male,latest,
+L09,CAF,Central African Republic,UN member state,,value,15.72045,2017.0,net_enrolment_secondary_male,latest,
+L09,SDN,Sudan,UN member state,,value,32.25343,2011.0,net_enrolment_secondary_male,latest,
+L09,DJI,Djibouti,UN member state,,value,38.26583,2015.0,net_enrolment_secondary_male,latest,
+L09,ERI,Eritrea,UN member state,,value,42.8463,2018.0,net_enrolment_secondary_male,latest,
+L09,CIV,Ivory Coast,UN member state,,value,45.34263,2018.0,net_enrolment_secondary_male,latest,
+L09,MLI,Mali,UN member state,,value,32.95999,2018.0,net_enrolment_secondary_male,latest,
+L09,SEN,Senegal,UN member state,,value,35.9396,2017.0,net_enrolment_secondary_male,latest,
+L09,NGA,Nigeria,UN member state,,missing,,,net_enrolment_secondary_male,latest,
+L09,BEN,Benin,UN member state,,value,53.18202,2015.0,net_enrolment_secondary_male,latest,
+L09,AGO,Angola,UN member state,,value,12.52422,2010.0,net_enrolment_secondary_male,latest,
+L09,BWA,Botswana,UN member state,,value,55.83538,2003.0,net_enrolment_secondary_male,latest,
+L09,ZWE,Zimbabwe,UN member state,,value,48.96004,2013.0,net_enrolment_secondary_male,latest,
+L09,TCD,Chad,UN member state,,value,25.37613,2016.0,net_enrolment_secondary_male,latest,
+L09,DZA,Algeria,UN member state,,value,54.49118,1997.0,net_enrolment_secondary_male,latest,
+L09,MOZ,Mozambique,UN member state,,value,19.23149,2015.0,net_enrolment_secondary_male,latest,
+L09,SWZ,Eswatini,UN member state,,value,36.35775,2015.0,net_enrolment_secondary_male,latest,
+L09,BDI,Burundi,UN member state,,value,24.03288,2018.0,net_enrolment_secondary_male,latest,
+L09,RWA,Rwanda,UN member state,,value,32.92642,2018.0,net_enrolment_secondary_male,latest,
+L09,UGA,Uganda,UN member state,,value,23.74499,2008.0,net_enrolment_secondary_male,latest,
+L09,LSO,Lesotho,UN member state,,value,32.73142,2016.0,net_enrolment_secondary_male,latest,
+L09,CMR,Cameroon,UN member state,,value,48.92577,2016.0,net_enrolment_secondary_male,latest,
+L09,GAB,Gabon,UN member state,,missing,,,net_enrolment_secondary_male,latest,
+L09,NER,Niger,UN member state,,value,22.96816,2017.0,net_enrolment_secondary_male,latest,
+L09,BFA,Burkina Faso,UN member state,,value,30.33627,2018.0,net_enrolment_secondary_male,latest,
+L09,TGO,Togo,UN member state,,value,48.52573,2017.0,net_enrolment_secondary_male,latest,
+L09,GHA,Ghana,UN member state,,value,56.6328,2019.0,net_enrolment_secondary_male,latest,
+L09,GNB,Guinea-Bissau,UN member state,,value,11.04925,2000.0,net_enrolment_secondary_male,latest,
+L09,EGY,Egypt,UN member state,,value,82.44713,2018.0,net_enrolment_secondary_male,latest,
+L09,MRT,Mauritania,UN member state,,value,30.24987,2018.0,net_enrolment_secondary_male,latest,
+L09,KEN,Kenya,UN member state,,value,49.04343,2009.0,net_enrolment_secondary_male,latest,
+L09,GNQ,Equatorial Guinea,UN member state,,value,22.77325,2005.0,net_enrolment_secondary_male,latest,
+L09,GMB,The Gambia,UN member state,,value,20.36067,1986.0,net_enrolment_secondary_male,latest,
+L09,MDG,Madagascar,UN member state,,value,28.66958,2018.0,net_enrolment_secondary_male,latest,
+L09,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,net_enrolment_secondary_male,latest,
+L09,COM,Comoros,UN member state,,value,49.09022,2018.0,net_enrolment_secondary_male,latest,
+L09,STP,São Tomé and Príncipe,UN member state,,value,61.7004,2015.0,net_enrolment_secondary_male,latest,
+L09,CPV,Cape Verde,UN member state,,value,66.42105,2018.0,net_enrolment_secondary_male,latest,
+L10,ETH,Ethiopia,UN member state,,value,7.76219,2018.0,gross_enrolment_tertiary_female,latest,
+L10,SSD,South Sudan,UN member state,,value,0.34375,2018.0,gross_enrolment_tertiary_female,latest,
+L10,SOM,Somalia,UN member state,,value,0.97591,1987.0,gross_enrolment_tertiary_female,latest,
+L10,MWI,Malawi,UN member state,,value,1.28562,2018.0,gross_enrolment_tertiary_female,latest,
+L10,TZA,Tanzania,UN member state,,value,7.12773,2020.0,gross_enrolment_tertiary_female,latest,
+L10,MAR,Morocco,UN member state,,value,45.81198,2021.0,gross_enrolment_tertiary_female,latest,
+L10,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,gross_enrolment_tertiary_female,latest,
+L10,COG,Republic of the Congo,UN member state,,value,10.1462,2017.0,gross_enrolment_tertiary_female,latest,
+L10,COD,Democratic Republic of the Congo,UN member state,,value,5.23194,2020.0,gross_enrolment_tertiary_female,latest,
+L10,NAM,Namibia,UN member state,,value,35.55529,2020.0,gross_enrolment_tertiary_female,latest,
+L10,ZAF,South Africa,UN member state,,value,29.60361,2020.0,gross_enrolment_tertiary_female,latest,
+L10,LBY,Libya,UN member state,,value,63.63853,2003.0,gross_enrolment_tertiary_female,latest,
+L10,TUN,Tunisia,UN member state,,value,43.04579,2020.0,gross_enrolment_tertiary_female,latest,
+L10,ZMB,Zambia,UN member state,,value,3.50167,2012.0,gross_enrolment_tertiary_female,latest,
+L10,SLE,Sierra Leone,UN member state,,value,1.14281,2002.0,gross_enrolment_tertiary_female,latest,
+L10,GIN,Guinea,UN member state,,value,4.2093744,2021.0,gross_enrolment_tertiary_female,latest,
+L10,LBR,Liberia,UN member state,,value,9.15192,2012.0,gross_enrolment_tertiary_female,latest,
+L10,CAF,Central African Republic,UN member state,,value,1.60102,2012.0,gross_enrolment_tertiary_female,latest,
+L10,SDN,Sudan,UN member state,,value,17.06071,2015.0,gross_enrolment_tertiary_female,latest,
+L10,DJI,Djibouti,UN member state,,value,4.56802,2011.0,gross_enrolment_tertiary_female,latest,
+L10,ERI,Eritrea,UN member state,,value,2.78561,2016.0,gross_enrolment_tertiary_female,latest,
+L10,CIV,Ivory Coast,UN member state,,value,8.71262,2020.0,gross_enrolment_tertiary_female,latest,
+L10,MLI,Mali,UN member state,,value,3.2689745,2019.0,gross_enrolment_tertiary_female,latest,
+L10,SEN,Senegal,UN member state,,value,14.934,2021.0,gross_enrolment_tertiary_female,latest,
+L10,NGA,Nigeria,UN member state,,value,10.13487,2018.0,gross_enrolment_tertiary_female,latest,
+L10,BEN,Benin,UN member state,,value,7.50968,2020.0,gross_enrolment_tertiary_female,latest,
+L10,AGO,Angola,UN member state,,value,10.012447,2019.0,gross_enrolment_tertiary_female,latest,
+L10,BWA,Botswana,UN member state,,value,30.34745,2021.0,gross_enrolment_tertiary_female,latest,
+L10,ZWE,Zimbabwe,UN member state,,value,9.68927,2017.0,gross_enrolment_tertiary_female,latest,
+L10,TCD,Chad,UN member state,,value,1.45916,2015.0,gross_enrolment_tertiary_female,latest,
+L10,DZA,Algeria,UN member state,,value,67.41158,2021.0,gross_enrolment_tertiary_female,latest,
+L10,MOZ,Mozambique,UN member state,,value,6.53364,2018.0,gross_enrolment_tertiary_female,latest,
+L10,SWZ,Eswatini,UN member state,,value,6.56377,2013.0,gross_enrolment_tertiary_female,latest,
+L10,BDI,Burundi,UN member state,,value,5.1876144,2021.0,gross_enrolment_tertiary_female,latest,
+L10,RWA,Rwanda,UN member state,,value,6.473346,2021.0,gross_enrolment_tertiary_female,latest,
+L10,UGA,Uganda,UN member state,,value,4.32645,2016.0,gross_enrolment_tertiary_female,latest,
+L10,LSO,Lesotho,UN member state,,value,12.39755,2018.0,gross_enrolment_tertiary_female,latest,
+L10,CMR,Cameroon,UN member state,,value,13.40384,2018.0,gross_enrolment_tertiary_female,latest,
+L10,GAB,Gabon,UN member state,,value,23.36967,2019.0,gross_enrolment_tertiary_female,latest,
+L10,NER,Niger,UN member state,,value,2.82232,2020.0,gross_enrolment_tertiary_female,latest,
+L10,BFA,Burkina Faso,UN member state,,value,7.10178,2021.0,gross_enrolment_tertiary_female,latest,
+L10,TGO,Togo,UN member state,,value,11.05786,2020.0,gross_enrolment_tertiary_female,latest,
+L10,GHA,Ghana,UN member state,,value,17.71556,2020.0,gross_enrolment_tertiary_female,latest,
+L10,GNB,Guinea-Bissau,UN member state,,value,0.06071,1989.0,gross_enrolment_tertiary_female,latest,
+L10,EGY,Egypt,UN member state,,value,39.81048,2018.0,gross_enrolment_tertiary_female,latest,
+L10,MRT,Mauritania,UN member state,,value,4.4849,2020.0,gross_enrolment_tertiary_female,latest,
+L10,KEN,Kenya,UN member state,,value,9.73054,2017.0,gross_enrolment_tertiary_female,latest,
+L10,GNQ,Equatorial Guinea,UN member state,,value,1.22457,2000.0,gross_enrolment_tertiary_female,latest,
+L10,GMB,The Gambia,UN member state,,value,2.24482,2012.0,gross_enrolment_tertiary_female,latest,
+L10,MDG,Madagascar,UN member state,,value,5.43273,2020.0,gross_enrolment_tertiary_female,latest,
+L10,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,gross_enrolment_tertiary_female,latest,
+L10,COM,Comoros,UN member state,,value,8.04879,2014.0,gross_enrolment_tertiary_female,latest,
+L10,STP,São Tomé and Príncipe,UN member state,,value,19.34273,2016.0,gross_enrolment_tertiary_female,latest,
+L10,CPV,Cape Verde,UN member state,,value,28.34652,2018.0,gross_enrolment_tertiary_female,latest,
+L11,ETH,Ethiopia,UN member state,,value,13.03159,2018.0,gross_enrolment_tertiary_male,latest,
+L11,SSD,South Sudan,UN member state,,value,1.15057,2018.0,gross_enrolment_tertiary_male,latest,
+L11,SOM,Somalia,UN member state,,value,3.93056,1987.0,gross_enrolment_tertiary_male,latest,
+L11,MWI,Malawi,UN member state,,value,2.16699,2018.0,gross_enrolment_tertiary_male,latest,
+L11,TZA,Tanzania,UN member state,,value,8.52907,2020.0,gross_enrolment_tertiary_male,latest,
+L11,MAR,Morocco,UN member state,,value,41.17854,2021.0,gross_enrolment_tertiary_male,latest,
+L11,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,gross_enrolment_tertiary_male,latest,
+L11,COG,Republic of the Congo,UN member state,,value,15.17202,2017.0,gross_enrolment_tertiary_male,latest,
+L11,COD,Democratic Republic of the Congo,UN member state,,value,8.76297,2020.0,gross_enrolment_tertiary_male,latest,
+L11,NAM,Namibia,UN member state,,value,18.78235,2020.0,gross_enrolment_tertiary_male,latest,
+L11,ZAF,South Africa,UN member state,,value,18.93135,2020.0,gross_enrolment_tertiary_male,latest,
+L11,LBY,Libya,UN member state,,value,57.49722,2003.0,gross_enrolment_tertiary_male,latest,
+L11,TUN,Tunisia,UN member state,,value,23.2106,2020.0,gross_enrolment_tertiary_male,latest,
+L11,ZMB,Zambia,UN member state,,value,4.75029,2012.0,gross_enrolment_tertiary_male,latest,
+L11,SLE,Sierra Leone,UN member state,,value,2.75314,2002.0,gross_enrolment_tertiary_male,latest,
+L11,GIN,Guinea,UN member state,,value,9.180296,2021.0,gross_enrolment_tertiary_male,latest,
+L11,LBR,Liberia,UN member state,,value,14.65242,2012.0,gross_enrolment_tertiary_male,latest,
+L11,CAF,Central African Republic,UN member state,,value,4.36418,2012.0,gross_enrolment_tertiary_male,latest,
+L11,SDN,Sudan,UN member state,,value,16.78053,2015.0,gross_enrolment_tertiary_male,latest,
+L11,DJI,Djibouti,UN member state,,value,6.02587,2011.0,gross_enrolment_tertiary_male,latest,
+L11,ERI,Eritrea,UN member state,,value,3.92878,2016.0,gross_enrolment_tertiary_male,latest,
+L11,CIV,Ivory Coast,UN member state,,value,11.12261,2020.0,gross_enrolment_tertiary_male,latest,
+L11,MLI,Mali,UN member state,,value,6.511772,2019.0,gross_enrolment_tertiary_male,latest,
+L11,SEN,Senegal,UN member state,,value,16.3146,2021.0,gross_enrolment_tertiary_male,latest,
+L11,NGA,Nigeria,UN member state,,value,14.00782,2018.0,gross_enrolment_tertiary_male,latest,
+L11,BEN,Benin,UN member state,,value,14.59722,2020.0,gross_enrolment_tertiary_male,latest,
+L11,AGO,Angola,UN member state,,value,11.261231,2019.0,gross_enrolment_tertiary_male,latest,
+L11,BWA,Botswana,UN member state,,value,19.23387,2021.0,gross_enrolment_tertiary_male,latest,
+L11,ZWE,Zimbabwe,UN member state,,value,8.00596,2017.0,gross_enrolment_tertiary_male,latest,
+L11,TCD,Chad,UN member state,,value,5.03183,2015.0,gross_enrolment_tertiary_male,latest,
+L11,DZA,Algeria,UN member state,,value,40.64025,2021.0,gross_enrolment_tertiary_male,latest,
+L11,MOZ,Mozambique,UN member state,,value,8.10823,2018.0,gross_enrolment_tertiary_male,latest,
+L11,SWZ,Eswatini,UN member state,,value,6.95045,2013.0,gross_enrolment_tertiary_male,latest,
+L11,BDI,Burundi,UN member state,,value,6.7198544,2021.0,gross_enrolment_tertiary_male,latest,
+L11,RWA,Rwanda,UN member state,,value,8.070774,2021.0,gross_enrolment_tertiary_male,latest,
+L11,UGA,Uganda,UN member state,,value,5.84143,2016.0,gross_enrolment_tertiary_male,latest,
+L11,LSO,Lesotho,UN member state,,value,8.01804,2018.0,gross_enrolment_tertiary_male,latest,
+L11,CMR,Cameroon,UN member state,,value,15.12481,2018.0,gross_enrolment_tertiary_male,latest,
+L11,GAB,Gabon,UN member state,,value,18.79263,2019.0,gross_enrolment_tertiary_male,latest,
+L11,NER,Niger,UN member state,,value,5.86553,2020.0,gross_enrolment_tertiary_male,latest,
+L11,BFA,Burkina Faso,UN member state,,value,11.90295,2021.0,gross_enrolment_tertiary_male,latest,
+L11,TGO,Togo,UN member state,,value,19.71367,2020.0,gross_enrolment_tertiary_male,latest,
+L11,GHA,Ghana,UN member state,,value,19.61675,2020.0,gross_enrolment_tertiary_male,latest,
+L11,GNB,Guinea-Bissau,UN member state,,value,0.97378,1989.0,gross_enrolment_tertiary_male,latest,
+L11,EGY,Egypt,UN member state,,value,38.04088,2018.0,gross_enrolment_tertiary_male,latest,
+L11,MRT,Mauritania,UN member state,,value,7.2271,2020.0,gross_enrolment_tertiary_male,latest,
+L11,KEN,Kenya,UN member state,,value,13.20053,2017.0,gross_enrolment_tertiary_male,latest,
+L11,GNQ,Equatorial Guinea,UN member state,,value,2.3851,2000.0,gross_enrolment_tertiary_male,latest,
+L11,GMB,The Gambia,UN member state,,value,3.20948,2012.0,gross_enrolment_tertiary_male,latest,
+L11,MDG,Madagascar,UN member state,,value,5.62195,2020.0,gross_enrolment_tertiary_male,latest,
+L11,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,gross_enrolment_tertiary_male,latest,
+L11,COM,Comoros,UN member state,,value,9.91274,2014.0,gross_enrolment_tertiary_male,latest,
+L11,STP,São Tomé and Príncipe,UN member state,,value,16.88543,2016.0,gross_enrolment_tertiary_male,latest,
+L11,CPV,Cape Verde,UN member state,,value,19.04477,2018.0,gross_enrolment_tertiary_male,latest,
+L12,ETH,Ethiopia,UN member state,,value,37.410145,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,SSD,South Sudan,UN member state,,value,90.54765,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,SOM,Somalia,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,MWI,Malawi,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,TZA,Tanzania,UN member state,,value,32.034325,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,MAR,Morocco,UN member state,,value,12.4578285,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,COG,Republic of the Congo,UN member state,,value,95.96867,2023.0,pre_primary_age_UNVERIFIED,latest,
+L12,COD,Democratic Republic of the Congo,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,NAM,Namibia,UN member state,,value,7.197276,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,ZAF,South Africa,UN member state,,value,21.220095,2023.0,pre_primary_age_UNVERIFIED,latest,
+L12,LBY,Libya,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,TUN,Tunisia,UN member state,,value,58.87258,2002.0,pre_primary_age_UNVERIFIED,latest,
+L12,ZMB,Zambia,UN member state,,value,53.39283,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,SLE,Sierra Leone,UN member state,,value,37.18146,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,GIN,Guinea,UN member state,,value,53.13165,2020.0,pre_primary_age_UNVERIFIED,latest,
+L12,LBR,Liberia,UN member state,,value,34.80123,2022.0,pre_primary_age_UNVERIFIED,latest,
+L12,CAF,Central African Republic,UN member state,,value,94.16714,2011.0,pre_primary_age_UNVERIFIED,latest,
+L12,SDN,Sudan,UN member state,,value,62.03894,2019.0,pre_primary_age_UNVERIFIED,latest,
+L12,DJI,Djibouti,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,ERI,Eritrea,UN member state,,value,62.21358,2022.0,pre_primary_age_UNVERIFIED,latest,
+L12,CIV,Ivory Coast,UN member state,,value,79.380974,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,MLI,Mali,UN member state,,value,70.963135,2023.0,pre_primary_age_UNVERIFIED,latest,
+L12,SEN,Senegal,UN member state,,value,74.60711,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,NGA,Nigeria,UN member state,,value,42.74806,2023.0,pre_primary_age_UNVERIFIED,latest,
+L12,BEN,Benin,UN member state,,value,23.47216,2018.0,pre_primary_age_UNVERIFIED,latest,
+L12,AGO,Angola,UN member state,,value,48.464355,2023.0,pre_primary_age_UNVERIFIED,latest,
+L12,BWA,Botswana,UN member state,,value,44.105255,2022.0,pre_primary_age_UNVERIFIED,latest,
+L12,ZWE,Zimbabwe,UN member state,,value,43.498768,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,TCD,Chad,UN member state,,value,81.6551,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,DZA,Algeria,UN member state,,value,24.06079,2025.0,pre_primary_age_UNVERIFIED,latest,
+L12,MOZ,Mozambique,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,SWZ,Eswatini,UN member state,,value,81.31773,2011.0,pre_primary_age_UNVERIFIED,latest,
+L12,BDI,Burundi,UN member state,,value,71.79744,2025.0,pre_primary_age_UNVERIFIED,latest,
+L12,RWA,Rwanda,UN member state,,value,19.649307,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,UGA,Uganda,UN member state,,value,65.57758,2010.0,pre_primary_age_UNVERIFIED,latest,
+L12,LSO,Lesotho,UN member state,,value,69.485344,2020.0,pre_primary_age_UNVERIFIED,latest,
+L12,CMR,Cameroon,UN member state,,value,58.972008,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,GAB,Gabon,UN member state,,value,46.46916,2019.0,pre_primary_age_UNVERIFIED,latest,
+L12,NER,Niger,UN member state,,value,79.98047,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,BFA,Burkina Faso,UN member state,,value,83.967926,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,TGO,Togo,UN member state,,value,33.523964,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,GHA,Ghana,UN member state,,value,0.96394,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,GNB,Guinea-Bissau,UN member state,,value,72.61562,2010.0,pre_primary_age_UNVERIFIED,latest,
+L12,EGY,Egypt,UN member state,,value,62.151928,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,MRT,Mauritania,UN member state,,missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,KEN,Kenya,UN member state,,value,7.8786035,2023.0,pre_primary_age_UNVERIFIED,latest,
+L12,GNQ,Equatorial Guinea,UN member state,,value,66.44269,2015.0,pre_primary_age_UNVERIFIED,latest,
+L12,GMB,The Gambia,UN member state,,value,37.309265,2025.0,pre_primary_age_UNVERIFIED,latest,
+L12,MDG,Madagascar,UN member state,,value,34.097042,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,pre_primary_age_UNVERIFIED,latest,
+L12,COM,Comoros,UN member state,,value,59.31466,2024.0,pre_primary_age_UNVERIFIED,latest,
+L12,STP,São Tomé and Príncipe,UN member state,,value,45.18272,2015.0,pre_primary_age_UNVERIFIED,latest,
+L12,CPV,Cape Verde,UN member state,,value,15.55668,2022.0,pre_primary_age_UNVERIFIED,latest,
+L13,ETH,Ethiopia,UN member state,,value,10300638.0,2015.0,oos_children_total,latest,
+L13,SSD,South Sudan,UN member state,,value,2003570.0,2015.0,oos_children_total,latest,
+L13,SOM,Somalia,UN member state,,value,1258138.0,1980.0,oos_children_total,latest,
+L13,MWI,Malawi,UN member state,,value,971976.0,2019.0,oos_children_total,latest,
+L13,TZA,Tanzania,UN member state,,missing,,,oos_children_total,latest,
+L13,MAR,Morocco,UN member state,,value,682493.0,2019.0,oos_children_total,latest,
+L13,ESH,Western Sahara,Additional geographic feature (not a UN member state),Western Sahara: disputed territory.,missing,,,oos_children_total,latest,
+L13,COG,Republic of the Congo,UN member state,,value,95080.0,1976.0,oos_children_total,latest,
+L13,COD,Democratic Republic of the Congo,UN member state,,value,5882356.0,1994.0,oos_children_total,latest,
+L13,NAM,Namibia,UN member state,,value,73237.0,2007.0,oos_children_total,latest,
+L13,ZAF,South Africa,UN member state,,value,1724567.0,2018.0,oos_children_total,latest,
+L13,LBY,Libya,UN member state,,missing,,,oos_children_total,latest,
+L13,TUN,Tunisia,UN member state,,missing,,,oos_children_total,latest,
+L13,ZMB,Zambia,UN member state,,missing,,,oos_children_total,latest,
+L13,SLE,Sierra Leone,UN member state,,value,719750.0,2018.0,oos_children_total,latest,
+L13,GIN,Guinea,UN member state,,value,1432010.0,2014.0,oos_children_total,latest,
+L13,LBR,Liberia,UN member state,,value,182065.0,2014.0,oos_children_total,latest,
+L13,CAF,Central African Republic,UN member state,,value,738377.0,2012.0,oos_children_total,latest,
+L13,SDN,Sudan,UN member state,,value,4659594.0,2011.0,oos_children_total,latest,
+L13,DJI,Djibouti,UN member state,,value,105979.0,2015.0,oos_children_total,latest,
+L13,ERI,Eritrea,UN member state,,value,474639.0,2018.0,oos_children_total,latest,
+L13,CIV,Ivory Coast,UN member state,,value,2241829.0,2019.0,oos_children_total,latest,
+L13,MLI,Mali,UN member state,,value,2954880.0,2018.0,oos_children_total,latest,
+L13,SEN,Senegal,UN member state,,value,1824624.0,2006.0,oos_children_total,latest,
+L13,NGA,Nigeria,UN member state,,missing,,,oos_children_total,latest,
+L13,BEN,Benin,UN member state,,value,752277.0,2013.0,oos_children_total,latest,
+L13,AGO,Angola,UN member state,,value,2400425.0,2010.0,oos_children_total,latest,
+L13,BWA,Botswana,UN member state,,value,51638.0,2003.0,oos_children_total,latest,
+L13,ZWE,Zimbabwe,UN member state,,value,597831.0,2013.0,oos_children_total,latest,
+L13,TCD,Chad,UN member state,,value,2513503.0,2019.0,oos_children_total,latest,
+L13,DZA,Algeria,UN member state,,value,2494495.0,1984.0,oos_children_total,latest,
+L13,MOZ,Mozambique,UN member state,,value,2148321.0,2015.0,oos_children_total,latest,
+L13,SWZ,Eswatini,UN member state,,value,42391.0,2015.0,oos_children_total,latest,
+L13,BDI,Burundi,UN member state,,value,837733.0,2019.0,oos_children_total,latest,
+L13,RWA,Rwanda,UN member state,,value,547276.0,2019.0,oos_children_total,latest,
+L13,UGA,Uganda,UN member state,,missing,,,oos_children_total,latest,
+L13,LSO,Lesotho,UN member state,,value,68886.0,2016.0,oos_children_total,latest,
+L13,CMR,Cameroon,UN member state,,value,1697032.0,2015.0,oos_children_total,latest,
+L13,GAB,Gabon,UN member state,,missing,,,oos_children_total,latest,
+L13,NER,Niger,UN member state,,value,3615014.0,2017.0,oos_children_total,latest,
+L13,BFA,Burkina Faso,UN member state,,value,2505385.0,2019.0,oos_children_total,latest,
+L13,TGO,Togo,UN member state,,value,507325.0,2017.0,oos_children_total,latest,
+L13,GHA,Ghana,UN member state,,value,760252.0,2019.0,oos_children_total,latest,
+L13,GNB,Guinea-Bissau,UN member state,,value,183147.0,2000.0,oos_children_total,latest,
+L13,EGY,Egypt,UN member state,,value,1427701.0,2019.0,oos_children_total,latest,
+L13,MRT,Mauritania,UN member state,,value,430249.0,2019.0,oos_children_total,latest,
+L13,KEN,Kenya,UN member state,,value,1923965.0,2009.0,oos_children_total,latest,
+L13,GNQ,Equatorial Guinea,UN member state,,missing,,,oos_children_total,latest,
+L13,GMB,The Gambia,UN member state,,missing,,,oos_children_total,latest,
+L13,MDG,Madagascar,UN member state,,value,1977063.0,2019.0,oos_children_total,latest,
+L13,MYT,Mayotte,Additional geographic feature (not a UN member state),"Mayotte: French overseas department, claimed by Comoros.",missing,,,oos_children_total,latest,
+L13,COM,Comoros,UN member state,,value,61985.0,2018.0,oos_children_total,latest,
+L13,STP,São Tomé and Príncipe,UN member state,,value,7345.0,2015.0,oos_children_total,latest,
+L13,CPV,Cape Verde,UN member state,,value,16063.0,2018.0,oos_children_total,latest,

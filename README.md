@@ -414,8 +414,8 @@ changes:
 ## Project links
 
 -   **GitHub repository:** https://github.com/Edimosphy/edurescue
--   **Live application:** Add the verified Streamlit deployment URL
-    here.
+-   **Live application:** [Add the verified Streamlit deployment URL
+    here](https://edurescue-champion.streamlit.app/).
 -   **Project:** EduRescue
 -   **Hackathon:** Tenalytics Global Hackathon 2026 --- Education Track
 
